@@ -1,556 +1,418 @@
 {
  "Hell Express": {
   "igdb_id": 340274,
-  "name": "Hell Express",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/hell-express"
+  "confidence": "notion"
  },
  "Anomaly Inspector Simulator": {
   "igdb_id": 409646,
-  "name": "Anomaly Inspector Simulator",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/anomaly-inspector-simulator"
+  "confidence": "notion"
  },
  "NEVER LOOK BACK": {
   "igdb_id": 407699,
-  "name": "Never Look Back",
-  "year": 2026,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/never-look-back"
+  "confidence": "notion"
  },
  "Tiny Hero Courier": {
   "igdb_id": 330140,
-  "name": "Tiny Hero Courier",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/tiny-hero-courier"
+  "confidence": "notion"
  },
  "From Dust": {
   "igdb_id": 3160,
-  "name": "From Dust",
-  "year": 2011,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/from-dust"
+  "confidence": "notion"
  },
  "Light No Fire": {
   "igdb_id": 279655,
-  "name": "Light No Fire",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/light-no-fire"
+  "confidence": "notion"
  },
  "Dead Format": {
   "igdb_id": 340143,
-  "name": "Dead Format",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/dead-format"
+  "confidence": "notion"
  },
  "Midnight Scenes: From the Woods": {
   "igdb_id": 226475,
-  "name": "Midnight Scenes: From the Woods",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/midnight-scenes-from-the-woods"
+  "confidence": "notion"
  },
  "World of Anterra": {
   "igdb_id": 215413,
-  "name": "World of Anterra",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/world-of-anterra"
+  "confidence": "notion"
  },
  "Midnight Scenes: A Safe Place": {
   "igdb_id": 257261,
-  "name": "Midnight Scenes: A Safe Place",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/midnight-scenes-a-safe-place"
+  "confidence": "notion"
  },
  "NODE": {
   "igdb_id": 287726,
-  "name": "Node: The Last Favor of the Antarii",
-  "year": 2025,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/node-the-last-favor-of-the-antarii"
+  "confidence": "notion"
  },
  "Hopetown": {
   "igdb_id": 329296,
-  "name": "Hopetown",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/hopetown"
+  "confidence": "notion"
  },
  "Cart Life": {
   "igdb_id": 252496,
-  "name": "Cart Life",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cart-life--1"
+  "confidence": "notion"
  },
  "Farsight": {
   "igdb_id": 403852,
-  "name": "Farsight",
-  "year": 2027,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/farsight"
+  "confidence": "notion"
  },
  "RECUR": {
   "igdb_id": 325277,
-  "name": "Recur",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/recur"
+  "confidence": "notion"
  },
  "Quite a Ride": {
   "igdb_id": 336891,
-  "name": "Quite a Ride",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/quite-a-ride"
+  "confidence": "notion"
  },
  "ExeKiller": {
   "igdb_id": 165229,
-  "name": "ExeKiller",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/exekiller"
+  "confidence": "notion"
  },
  "Borderlands": {
   "igdb_id": 498,
-  "name": "Borderlands",
-  "year": 2009,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/borderlands"
+  "confidence": "notion"
  },
  "Among Trees": {
   "igdb_id": 106279,
-  "name": "Among Trees",
-  "year": 2020,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/among-trees"
+  "confidence": "notion"
  },
  "Occupy White Walls": {
   "igdb_id": 105594,
-  "name": "Occupy White Walls",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/occupy-white-walls"
+  "confidence": "notion"
  },
  "Midnight Scenes: The Nanny": {
   "igdb_id": 178317,
-  "name": "Midnight Scenes: The Nanny",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/midnight-scenes-the-nanny"
+  "confidence": "notion"
  },
  "The Librarian": {
   "igdb_id": 96203,
-  "name": "The Librarian",
-  "year": 2018,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/the-librarian"
+  "confidence": "notion"
  },
  "Crop": {
   "igdb_id": 397809,
-  "name": "Crop",
-  "year": 2027,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/crop"
+  "confidence": "notion"
  },
  "Security 51": {
   "igdb_id": 386228,
-  "name": "Security 51",
-  "year": 2026,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/security-51"
+  "confidence": "notion"
  },
  "Beyond The Plastic Wall": {
   "igdb_id": 249901,
-  "name": "Beyond the Plastic Wall",
-  "year": 2027,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/beyond-the-plastic-wall"
+  "confidence": "notion"
  },
  "GNOG": {
   "igdb_id": 26102,
-  "name": "Gnog",
-  "year": 2017,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/gnog"
+  "confidence": "notion"
  },
  "Kenshō": {
   "igdb_id": 81732,
-  "name": "Kenshō",
-  "year": 2017,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/kensho"
+  "confidence": "notion"
  },
  "SUPER BUILD": {
   "igdb_id": 120727,
-  "name": "Super Build",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/super-build"
+  "confidence": "notion"
  },
  "Bring You Home": {
   "igdb_id": 87031,
-  "name": "Bring You Home",
-  "year": 2018,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/bring-you-home"
+  "confidence": "notion"
  },
  "ISLANDS: Non-Places": {
   "igdb_id": 26032,
-  "name": "Islands: Non-Places",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/islands-non-places"
+  "confidence": "notion"
  },
  "Starman": {
   "igdb_id": 88061,
-  "name": "Starman",
-  "year": 2017,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/starman"
+  "confidence": "notion"
  },
  "PAKO 4": {
   "igdb_id": 339925,
-  "name": "Pako 4",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pako-4"
+  "confidence": "notion"
  },
  "Mushroom 11": {
   "igdb_id": 15549,
-  "name": "Mushroom 11",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/mushroom-11"
+  "confidence": "notion"
  },
  "PAKO 3": {
   "igdb_id": 188261,
-  "name": "Pako 3",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pako-3"
+  "confidence": "notion"
  },
  "Rinthine": {
   "igdb_id": 394658,
-  "name": "Rinthine",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/rinthine"
+  "confidence": "notion"
  },
  "The Frostrune": {
   "igdb_id": 18751,
-  "name": "The Frostrune",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-frostrune"
+  "confidence": "notion"
  },
  "Wild n Chill": {
   "igdb_id": 403353,
-  "name": "Wild N Chill",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/wild-n-chill"
+  "confidence": "notion"
  },
  "Return to Monkey Island": {
   "igdb_id": 195517,
-  "name": "Return to Monkey Island",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/return-to-monkey-island"
+  "confidence": "notion"
  },
  "Project Shadowglass": {
   "igdb_id": 370008,
-  "name": "Project Shadowglass",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/project-shadowglass"
+  "confidence": "notion"
  },
  "Alien Hominid": {
   "igdb_id": 2690,
-  "name": "Alien Hominid",
-  "year": 2004,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/alien-hominid"
+  "confidence": "notion"
  },
  "Age of Empires II: The Age of Kings": {
   "igdb_id": 327,
-  "name": "Age of Empires II: The Age of Kings",
-  "year": 1999,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/age-of-empires-ii-the-age-of-kings"
+  "confidence": "notion"
  },
  "FIFA 98": {
   "igdb_id": 705,
   "name": "FIFA: Road to World Cup 98",
   "year": 1997,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98"
+  "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98",
+  "candidates": [
+   {
+    "igdb_id": 705,
+    "name": "FIFA: Road to World Cup 98",
+    "year": 1997,
+    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98"
+   },
+   {
+    "igdb_id": 228796,
+    "name": "FIFA: Road to World Cup 98",
+    "year": 1997,
+    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98--3"
+   },
+   {
+    "igdb_id": 228794,
+    "name": "FIFA: Road to World Cup 98",
+    "year": 1997,
+    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98--1"
+   },
+   {
+    "igdb_id": 228795,
+    "name": "FIFA: Road to World Cup 98",
+    "year": 1997,
+    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98--2"
+   }
+  ]
  },
  "Quake III Arena": {
   "igdb_id": 355,
-  "name": "Quake III Arena",
-  "year": 1999,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/quake-iii-arena"
+  "confidence": "notion"
  },
  "World Cup 98": {
   "igdb_id": 3641,
-  "name": "World Cup 98",
-  "year": 1998,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/world-cup-98"
+  "confidence": "notion"
  },
  "NBA Live 98": {
   "igdb_id": 26013,
-  "name": "NBA Live 98",
-  "year": 1997,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/nba-live-98"
+  "confidence": "notion"
  },
  "Warcraft II: Tides of Darkness": {
   "igdb_id": 130,
-  "name": "Warcraft II: Tides of Darkness",
-  "year": 1995,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/warcraft-ii-tides-of-darkness"
+  "confidence": "notion"
  },
  "Dino Crisis": {
   "igdb_id": 3027,
-  "name": "Dino Crisis",
-  "year": 1999,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/dino-crisis"
+  "confidence": "notion"
  },
  "SimCity 3000": {
   "igdb_id": 237,
-  "name": "SimCity 3000",
-  "year": 1999,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/simcity-3000"
+  "confidence": "notion"
  },
  "FIFA 99": {
   "igdb_id": 699,
-  "name": "FIFA 99",
-  "year": 1998,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/fifa-99"
+  "confidence": "notion"
  },
  "Timelie": {
   "igdb_id": 122385,
-  "name": "Timelie",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/timelie"
+  "confidence": "notion"
  },
  "Mark of the Deep": {
   "igdb_id": 251771,
-  "name": "Mark of the Deep",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/mark-of-the-deep"
+  "confidence": "notion"
  },
  "STALZONE": {
   "igdb_id": 133748,
-  "name": "Stalzone",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/stalzone"
+  "confidence": "notion"
  },
  "Home": {
   "igdb_id": 123322,
   "name": "Home Sheep Home: Farmageddon Party Edition",
   "year": 2019,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/home-sheep-home-farmageddon-party-edition"
+  "url": "https://www.igdb.com/games/home-sheep-home-farmageddon-party-edition",
+  "candidates": [
+   {
+    "igdb_id": 123322,
+    "name": "Home Sheep Home: Farmageddon Party Edition",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/home-sheep-home-farmageddon-party-edition"
+   },
+   {
+    "igdb_id": 170838,
+    "name": "Home Designer: Home Sweet Home",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/home-designer-home-sweet-home"
+   },
+   {
+    "igdb_id": 141627,
+    "name": "Home Again Home Again",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/home-again-home-again"
+   },
+   {
+    "igdb_id": 10415,
+    "name": "Home Sheep Home 2",
+    "year": 2014,
+    "url": "https://www.igdb.com/games/home-sheep-home-2"
+   },
+   {
+    "igdb_id": 121331,
+    "name": "Home Sweet Home: Episode 2",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/home-sweet-home-episode-2"
+   }
+  ]
  },
  "Nobody Wants to Die": {
   "igdb_id": 290911,
-  "name": "Nobody Wants to Die",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/nobody-wants-to-die"
+  "confidence": "notion"
  },
  "Sable": {
   "igdb_id": 79995,
-  "name": "Sable",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/sable"
+  "confidence": "notion"
  },
  "Intergalactic: The Heretic Prophet": {
   "igdb_id": 325611,
-  "name": "Intergalactic: The Heretic Prophet",
-  "year": 2027,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/intergalactic-the-heretic-prophet"
+  "confidence": "notion"
  },
  "Final Fantasy VII Remake": {
   "igdb_id": 11169,
-  "name": "Final Fantasy VII Remake",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/final-fantasy-vii-remake"
+  "confidence": "notion"
  },
  "Final Fantasy VII Rebirth": {
   "igdb_id": 133236,
-  "name": "Final Fantasy VII Rebirth",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/final-fantasy-vii-rebirth"
+  "confidence": "notion"
  },
  "Holstin": {
   "igdb_id": 229035,
-  "name": "Holstin",
-  "year": 2027,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/holstin"
+  "confidence": "notion"
  },
  "Last Harbor": {
   "igdb_id": 404696,
-  "name": "Last Harbor",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/last-harbor"
+  "confidence": "notion"
  },
  "Twelve Minutes": {
   "igdb_id": 16612,
-  "name": "Twelve Minutes",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/twelve-minutes"
+  "confidence": "notion"
  },
  "Prey": {
   "igdb_id": 19531,
-  "name": "Prey",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/prey--1"
+  "confidence": "notion"
  },
  "Marvel’s Spider-Man": {
-  "igdb_id": 109419,
-  "name": "Marvel's Spider-Man: The Heist",
+  "igdb_id": 109421,
+  "name": "Marvel's Spider-Man: Turf Wars",
   "year": 2018,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/marvels-spider-man-the-heist"
+  "url": "https://www.igdb.com/games/marvels-spider-man-turf-wars",
+  "candidates": [
+   {
+    "igdb_id": 109421,
+    "name": "Marvel's Spider-Man: Turf Wars",
+    "year": 2018,
+    "url": "https://www.igdb.com/games/marvels-spider-man-turf-wars"
+   },
+   {
+    "igdb_id": 109419,
+    "name": "Marvel's Spider-Man: The Heist",
+    "year": 2018,
+    "url": "https://www.igdb.com/games/marvels-spider-man-the-heist"
+   },
+   {
+    "igdb_id": 109422,
+    "name": "Marvel's Spider-Man: Silver Lining",
+    "year": 2018,
+    "url": "https://www.igdb.com/games/marvels-spider-man-silver-lining"
+   },
+   {
+    "igdb_id": 89103,
+    "name": "Marvel Spider-Man Unlimited",
+    "year": 2014,
+    "url": "https://www.igdb.com/games/marvel-spider-man-unlimited"
+   },
+   {
+    "igdb_id": 198900,
+    "name": "Marvel Spider-Man",
+    "year": 1991,
+    "url": "https://www.igdb.com/games/marvel-spider-man"
+   }
+  ]
  },
  "Once Human": {
   "igdb_id": 204538,
-  "name": "Once Human",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/once-human"
+  "confidence": "notion"
  },
  "End of Abyss": {
   "igdb_id": 347637,
-  "name": "End of Abyss",
-  "year": 2026,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/end-of-abyss"
+  "confidence": "notion"
  },
  "Observation": {
   "igdb_id": 110807,
-  "name": "Observation",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/observation"
+  "confidence": "notion"
  },
  "ONTOS": {
   "igdb_id": 381219,
-  "name": "Ontos",
-  "year": 2027,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/ontos"
+  "confidence": "notion"
  },
  "Lofsöng": {
   "igdb_id": 399232,
-  "name": "Lofsöng",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/lofsong"
+  "confidence": "notion"
  },
  "NO LAW": {
   "igdb_id": 381205,
-  "name": "No Law",
-  "year": 2027,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/no-law"
+  "confidence": "notion"
  },
  "The Lost Wild": {
   "igdb_id": 182290,
-  "name": "The Lost Wild",
-  "year": 2027,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-lost-wild"
+  "confidence": "notion"
  },
  "Somerville": {
   "igdb_id": 41025,
-  "name": "Somerville",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/somerville"
+  "confidence": "notion"
  },
  "Minute Of Islands": {
   "igdb_id": 121524,
-  "name": "Minute of Islands",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/minute-of-islands"
+  "confidence": "notion"
  },
  "gen ATLAS": {
   "igdb_id": 325593,
-  "name": "Gen Atlas",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/gen-atlas"
+  "confidence": "notion"
  },
  "Haex": {
   "igdb_id": 404685,
-  "name": "Haex",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/haex"
+  "confidence": "notion"
  },
  "The Lift": {
   "igdb_id": 367776,
-  "name": "The Lift",
-  "year": 2027,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-lift--1"
+  "confidence": "notion"
  },
  "Hoarder": {
   "igdb_id": 395392,
-  "name": "Hoarder",
-  "year": 2027,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/hoarder"
+  "confidence": "notion"
  },
  "Luto": {
   "igdb_id": 150241,
-  "name": "Luto",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/luto"
+  "confidence": "notion"
  },
  "Pretentious Game": {
   "igdb_id": 10719,
-  "name": "Pretentious Game",
-  "year": 2014,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/pretentious-game"
+  "confidence": "notion"
  },
  "Chess.com": {
   "igdb_id": 121957,
-  "name": "Chess.com",
-  "year": 2007,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/chess-dot-com"
+  "confidence": "notion"
  },
  "Nomi Cose Città": {
   "igdb_id": null,
@@ -558,101 +420,164 @@
  },
  "Trivia Crack": {
   "igdb_id": 39204,
-  "name": "Trivia Crack",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/trivia-crack"
+  "confidence": "notion"
  },
  "Dumb Ways to Die 2: The Games": {
   "igdb_id": 57455,
-  "name": "Dumb Ways to Die 2: The Games",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/dumb-ways-to-die-2-the-games"
+  "confidence": "notion"
  },
  "Peak": {
   "igdb_id": 349524,
   "name": "Peak",
   "year": 2025,
   "confidence": "media",
-  "url": "https://www.igdb.com/games/peak--1"
+  "url": "https://www.igdb.com/games/peak--1",
+  "candidates": [
+   {
+    "igdb_id": 349524,
+    "name": "Peak",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/peak--1"
+   },
+   {
+    "igdb_id": 184150,
+    "name": "Peak",
+    "year": null,
+    "url": "https://www.igdb.com/games/peak"
+   },
+   {
+    "igdb_id": 360757,
+    "name": "Peak",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/peak--3"
+   },
+   {
+    "igdb_id": 147837,
+    "name": "Dragon Peak",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/dragon-peak"
+   },
+   {
+    "igdb_id": 358988,
+    "name": "No Road to Peak: Together",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/no-road-to-peak-together"
+   }
+  ]
  },
  "2 Dreams": {
   "igdb_id": 382927,
   "name": "Tower Dream 2",
   "year": 1998,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/tower-dream-2"
+  "url": "https://www.igdb.com/games/tower-dream-2",
+  "candidates": [
+   {
+    "igdb_id": 382927,
+    "name": "Tower Dream 2",
+    "year": 1998,
+    "url": "https://www.igdb.com/games/tower-dream-2"
+   },
+   {
+    "igdb_id": 419694,
+    "name": "My Home Dream 2",
+    "year": 1999,
+    "url": "https://www.igdb.com/games/my-home-dream-2"
+   },
+   {
+    "igdb_id": 224118,
+    "name": "How 2 Dreams",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/how-2-dreams"
+   },
+   {
+    "igdb_id": 397567,
+    "name": "Dare to Dream 2",
+    "year": null,
+    "url": "https://www.igdb.com/games/dare-to-dream-2"
+   },
+   {
+    "igdb_id": 272121,
+    "name": "A Dream 2",
+    "year": 2009,
+    "url": "https://www.igdb.com/games/a-dream-2"
+   }
+  ]
  },
  "Amazing Breaker": {
   "igdb_id": 65493,
-  "name": "Amazing Breaker",
-  "year": 2021,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/amazing-breaker"
+  "confidence": "notion"
  },
  "Smash Hit": {
   "igdb_id": 39239,
-  "name": "Smash Hit",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/smash-hit"
+  "confidence": "notion"
  },
  "LEGO Star Wars: La Saga Completa": {
   "igdb_id": 2682,
-  "name": "LEGO Star Wars: The Complete Saga",
-  "year": 2007,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/lego-star-wars-the-complete-saga"
+  "confidence": "notion"
  },
  "Pixel People": {
   "igdb_id": 22178,
-  "name": "Pixel People",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pixel-people"
+  "confidence": "notion"
  },
  "Virtual City Playground": {
   "igdb_id": 88634,
-  "name": "Virtual City Playground",
-  "year": 2011,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/virtual-city-playground"
+  "confidence": "notion"
  },
  "The Sandbox": {
   "igdb_id": 16872,
-  "name": "The Sandbox",
-  "year": 2012,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-sandbox"
+  "confidence": "notion"
  },
  "Words By Post": {
   "igdb_id": 92578,
-  "name": "Words By Post",
-  "year": null,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/words-by-post"
+  "confidence": "notion"
  },
  "Logos Quiz": {
   "igdb_id": 254425,
-  "name": "Logos Quiz",
-  "year": 2012,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/logos-quiz"
+  "confidence": "notion"
  },
  "Feist": {
   "igdb_id": 16608,
-  "name": "Feist",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/feist"
+  "confidence": "notion"
  },
  "Dots": {
   "igdb_id": 206234,
   "name": "Dot Kareshi: We're 8bit Lovers! II - Tenku no Kissu",
   "year": 2013,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu"
+  "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu",
+  "candidates": [
+   {
+    "igdb_id": 206234,
+    "name": "Dot Kareshi: We're 8bit Lovers! II - Tenku no Kissu",
+    "year": 2013,
+    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu"
+   },
+   {
+    "igdb_id": 206232,
+    "name": "Dot Kareshi: We're 8bit Lovers! III - Yami no Hanayome",
+    "year": 2013,
+    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-iii-yami-no-hanayome"
+   },
+   {
+    "igdb_id": 206242,
+    "name": "Dot Kareshi: We're 8bit Lovers! I - Densetsu no Otome",
+    "year": 2013,
+    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-i-densetsu-no-otome"
+   },
+   {
+    "igdb_id": 97186,
+    "name": "Dot to Dot: Connect the Dots",
+    "year": null,
+    "url": "https://www.igdb.com/games/dot-to-dot-connect-the-dots"
+   },
+   {
+    "igdb_id": 295766,
+    "name": "Dot & Dot Dungeons",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/dot-and-dot-dungeons"
+   }
+  ]
  },
  "Jelly Splash": {
   "igdb_id": null,
@@ -660,45 +585,27 @@
  },
  "Two Dots": {
   "igdb_id": 14047,
-  "name": "Two Dots",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/two-dots"
+  "confidence": "notion"
  },
  "Godus": {
   "igdb_id": 3115,
-  "name": "Godus",
-  "year": 2014,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/godus"
+  "confidence": "notion"
  },
  "SimCity BuildIt": {
   "igdb_id": 20053,
-  "name": "SimCity BuildIt",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/simcity-buildit"
+  "confidence": "notion"
  },
  "Ingress": {
   "igdb_id": 9253,
-  "name": "Ingress",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/ingress"
+  "confidence": "notion"
  },
  "Burn It Down": {
   "igdb_id": 47991,
-  "name": "Burn It Down",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/burn-it-down"
+  "confidence": "notion"
  },
  "Ruzzle": {
   "igdb_id": 58212,
-  "name": "Ruzzle",
-  "year": null,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/ruzzle"
+  "confidence": "notion"
  },
  "EA SPORTS FC Mobile": {
   "igdb_id": null,
@@ -710,31 +617,19 @@
  },
  "Into the Dim": {
   "igdb_id": 16475,
-  "name": "Into the Dim",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/into-the-dim"
+  "confidence": "notion"
  },
  "Super Dangerous Dungeons": {
   "igdb_id": 103419,
-  "name": "Super Dangerous Dungeons",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/super-dangerous-dungeons"
+  "confidence": "notion"
  },
  "Tower Fortress": {
   "igdb_id": 75968,
-  "name": "Tower Fortress",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/tower-fortress"
+  "confidence": "notion"
  },
  "Leap Day": {
   "igdb_id": 57759,
-  "name": "Leap Day",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/leap-day"
+  "confidence": "notion"
  },
  "PAKO Lite": {
   "igdb_id": null,
@@ -742,178 +637,138 @@
  },
  "Rust Bucket": {
   "igdb_id": 59281,
-  "name": "Rust Bucket",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/rust-bucket"
+  "confidence": "notion"
  },
  "Platform Panic": {
   "igdb_id": 257224,
-  "name": "Platform Panic",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/platform-panic"
+  "confidence": "notion"
  },
  "Flat Pack": {
   "igdb_id": 83287,
-  "name": "Flat Pack",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/flat-pack"
+  "confidence": "notion"
  },
  "Once Upon a Tower": {
   "igdb_id": 239397,
-  "name": "Once Upon a Tower",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/once-upon-a-tower"
+  "confidence": "notion"
  },
  "Bit City": {
   "igdb_id": 174681,
-  "name": "Bit City",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/bit-city"
+  "confidence": "notion"
  },
  "PAKO Forever": {
   "igdb_id": 111151,
-  "name": "Pako Forever",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pako-forever"
+  "confidence": "notion"
  },
  "Last Voyage": {
   "igdb_id": 14875,
-  "name": "Last Voyage",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/last-voyage"
+  "confidence": "notion"
  },
  "Cube Escape: The Cave": {
   "igdb_id": 75131,
-  "name": "Cube Escape: The Cave",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cube-escape-the-cave"
+  "confidence": "notion"
  },
  "Cube Escape: Seasons": {
   "igdb_id": 75092,
-  "name": "Cube Escape: Seasons",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cube-escape-seasons"
+  "confidence": "notion"
  },
  "Cube Escape: Birthday": {
   "igdb_id": 75129,
-  "name": "Cube Escape: Birthday",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cube-escape-birthday"
+  "confidence": "notion"
  },
  "Cube Escape: Case 23": {
   "igdb_id": 75127,
-  "name": "Cube Escape: Case 23",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cube-escape-case-23"
+  "confidence": "notion"
  },
  "Cube Escape: Arles": {
   "igdb_id": 75125,
-  "name": "Cube Escape: Arles",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cube-escape-arles"
+  "confidence": "notion"
  },
  "Cube Escape: The Lake": {
   "igdb_id": 75124,
-  "name": "Cube Escape: The Lake",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cube-escape-the-lake"
+  "confidence": "notion"
  },
  "Cube Escape: Harvey’s Box": {
   "igdb_id": 75126,
-  "name": "Cube Escape: Harvey's Box",
-  "year": 2015,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/cube-escape-harveys-box"
+  "confidence": "notion"
  },
  "Cube Escape: The Mill": {
   "igdb_id": 75128,
-  "name": "Cube Escape: The Mill",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cube-escape-the-mill"
+  "confidence": "notion"
  },
  "Cube Escape: Theatre": {
   "igdb_id": 75130,
-  "name": "Cube Escape: Theatre",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cube-escape-theatre"
+  "confidence": "notion"
  },
  "Cube Escape: Paradox": {
   "igdb_id": 100667,
-  "name": "Cube Escape: Paradox",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cube-escape-paradox"
+  "confidence": "notion"
  },
  "KAMI 2": {
   "igdb_id": 26498,
-  "name": "Kami 2",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/kami-2"
+  "confidence": "notion"
  },
  "Faraway 3": {
   "igdb_id": 102700,
-  "name": "Faraway 3: Arctic Escape",
-  "year": 2018,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/faraway-3-arctic-escape"
+  "confidence": "notion"
  },
  "Through Abandoned": {
   "igdb_id": 343778,
   "name": "Abandoned",
   "year": 2018,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/abandoned--5"
+  "url": "https://www.igdb.com/games/abandoned--5",
+  "candidates": [
+   {
+    "igdb_id": 343778,
+    "name": "Abandoned",
+    "year": 2018,
+    "url": "https://www.igdb.com/games/abandoned--5"
+   },
+   {
+    "igdb_id": 115225,
+    "name": "Through Abandoned: The Refuge",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/through-abandoned-the-refuge"
+   },
+   {
+    "igdb_id": 268033,
+    "name": "Abandon: The Town",
+    "year": 2015,
+    "url": "https://www.igdb.com/games/abandon-the-town"
+   },
+   {
+    "igdb_id": 31779,
+    "name": "Through Abandoned 2: The Forest",
+    "year": 2016,
+    "url": "https://www.igdb.com/games/through-abandoned-2-the-forest"
+   },
+   {
+    "igdb_id": 315182,
+    "name": "The Abandoned",
+    "year": null,
+    "url": "https://www.igdb.com/games/the-abandoned--2"
+   }
+  ]
  },
  "Get aCC_e55": {
   "igdb_id": 186586,
-  "name": "Get Acc_E55",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/get-acc-e55"
+  "confidence": "notion"
  },
  "Faraway: Puzzle Escape": {
   "igdb_id": 101737,
-  "name": "Faraway: Puzzle Escape",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/faraway-puzzle-escape"
+  "confidence": "notion"
  },
  "Faraway 2": {
   "igdb_id": 95645,
-  "name": "Faraway 2: Jungle Escape",
-  "year": 2018,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/faraway-2-jungle-escape"
+  "confidence": "notion"
  },
  "Faraway 4": {
   "igdb_id": 115052,
-  "name": "Faraway 4: Ancient Escape",
-  "year": 2018,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/faraway-4-ancient-escape"
+  "confidence": "notion"
  },
  "Faraway: Tropic Escape": {
   "igdb_id": 132015,
-  "name": "Faraway 5: Tropic Escape",
-  "year": 2019,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/faraway-5-tropic-escape"
+  "confidence": "notion"
  },
  "Dreamcage Escape: Two Towers": {
   "igdb_id": null,
@@ -921,24 +776,26 @@
  },
  "Faraway 6: Galactic Escape": {
   "igdb_id": 140391,
-  "name": "Faraway 6: Galactic Escape",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/faraway-6-galactic-escape"
+  "confidence": "notion"
  },
  "Escape Machine City": {
   "igdb_id": 144824,
   "name": "Escape Machine City: Airborne",
   "year": 2021,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/escape-machine-city-airborne"
+  "url": "https://www.igdb.com/games/escape-machine-city-airborne",
+  "candidates": [
+   {
+    "igdb_id": 144824,
+    "name": "Escape Machine City: Airborne",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/escape-machine-city-airborne"
+   }
+  ]
  },
  "Stranger Cases": {
   "igdb_id": 107567,
-  "name": "Stranger Cases",
-  "year": null,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/stranger-cases"
+  "confidence": "notion"
  },
  "Mindsweeper: Puzzle Adventure": {
   "igdb_id": null,
@@ -946,59 +803,140 @@
  },
  "Tiny Thief": {
   "igdb_id": 7554,
-  "name": "Tiny Thief",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/tiny-thief"
+  "confidence": "notion"
  },
  "forma.8 GO": {
   "igdb_id": 103121,
-  "name": "forma.8 GO",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/forma-dot-8-go"
+  "confidence": "notion"
  },
  "Only One": {
   "igdb_id": 69833,
   "name": "One on One: Dr. J vs. Larry Bird",
   "year": 1983,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird"
+  "url": "https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird",
+  "candidates": [
+   {
+    "igdb_id": 69833,
+    "name": "One on One: Dr. J vs. Larry Bird",
+    "year": 1983,
+    "url": "https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird"
+   },
+   {
+    "igdb_id": 198783,
+    "name": "Jordan vs. Bird: One on One",
+    "year": 1989,
+    "url": "https://www.igdb.com/games/jordan-vs-bird-one-on-one--1"
+   },
+   {
+    "igdb_id": 325771,
+    "name": "DCS World: F/A-18C Raven One Сampaign by Baltic Dragon",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/dcs-world-f-slash-a-18c-raven-one-sampaign-by-baltic-dragon"
+   },
+   {
+    "igdb_id": 325777,
+    "name": "DCS World: F/A-18C Raven One: Dominant Fury Campaign by Baltic Dragon",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/dcs-world-f-slash-a-18c-raven-one-dominant-fury-campaign-by-baltic-dragon"
+   },
+   {
+    "igdb_id": 251159,
+    "name": "One.",
+    "year": 2023,
+    "url": "https://www.igdb.com/games/one--6"
+   }
+  ]
  },
  "JELLIES!": {
   "igdb_id": 221430,
-  "name": "Jellies!",
-  "year": null,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/jellies"
+  "confidence": "notion"
  },
  "RGB Express": {
   "igdb_id": 87892,
-  "name": "RGB Express",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/rgb-express"
+  "confidence": "notion"
  },
  "Triple Town": {
   "igdb_id": 14405,
-  "name": "Triple Town",
-  "year": 2012,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/triple-town"
+  "confidence": "notion"
  },
  "The Trail": {
   "igdb_id": 63611,
   "name": "The Oregon Trail: American Settler",
   "year": 2011,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/the-oregon-trail-american-settler"
+  "url": "https://www.igdb.com/games/the-oregon-trail-american-settler",
+  "candidates": [
+   {
+    "igdb_id": 63611,
+    "name": "The Oregon Trail: American Settler",
+    "year": 2011,
+    "url": "https://www.igdb.com/games/the-oregon-trail-american-settler"
+   },
+   {
+    "igdb_id": 188913,
+    "name": "Trail Out",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/trail-out"
+   },
+   {
+    "igdb_id": 39996,
+    "name": "Vapor Trail",
+    "year": 1989,
+    "url": "https://www.igdb.com/games/vapor-trail"
+   },
+   {
+    "igdb_id": 206588,
+    "name": "Ronin Trail",
+    "year": null,
+    "url": "https://www.igdb.com/games/ronin-trail"
+   },
+   {
+    "igdb_id": 267628,
+    "name": "The Legend of Heroes: Trails of Cold Steel III / The Legend of Heroes: Trails of Cold Steel IV",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/the-legend-of-heroes-trails-of-cold-steel-iii-slash-the-legend-of-heroes-trails-of-cold-steel-iv"
+   }
+  ]
  },
  "Full of Stars": {
   "igdb_id": 76033,
   "name": "A Sky Full of Stars",
   "year": 2017,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/a-sky-full-of-stars"
+  "url": "https://www.igdb.com/games/a-sky-full-of-stars",
+  "candidates": [
+   {
+    "igdb_id": 76033,
+    "name": "A Sky Full of Stars",
+    "year": 2017,
+    "url": "https://www.igdb.com/games/a-sky-full-of-stars"
+   },
+   {
+    "igdb_id": 74384,
+    "name": "Star Ocean: The Last Hope - 4K & Full HD Remaster",
+    "year": 2017,
+    "url": "https://www.igdb.com/games/star-ocean-the-last-hope-4k-and-full-hd-remaster"
+   },
+   {
+    "igdb_id": 150234,
+    "name": "A Sky Full of Stars Fine Days",
+    "year": 2016,
+    "url": "https://www.igdb.com/games/a-sky-full-of-stars-fine-days"
+   },
+   {
+    "igdb_id": 150590,
+    "name": "A Sky Full of Stars Interstellar Focus",
+    "year": 2018,
+    "url": "https://www.igdb.com/games/a-sky-full-of-stars-interstellar-focus"
+   },
+   {
+    "igdb_id": 204098,
+    "name": "It's Full of Stars",
+    "year": null,
+    "url": "https://www.igdb.com/games/its-full-of-stars"
+   }
+  ]
  },
  "Mr. Square": {
   "igdb_id": null,
@@ -1006,66 +944,74 @@
  },
  "Tomb of the Mask": {
   "igdb_id": 58348,
-  "name": "Tomb of the Mask",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/tomb-of-the-mask"
+  "confidence": "notion"
  },
  "Super Mario Run": {
   "igdb_id": 23796,
-  "name": "Super Mario Run",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/super-mario-run"
+  "confidence": "notion"
  },
  "Mario Kart Tour": {
   "igdb_id": 338478,
   "name": "Mario Kart Tour: Holiday Tour",
   "year": 2019,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/mario-kart-tour-holiday-tour"
+  "url": "https://www.igdb.com/games/mario-kart-tour-holiday-tour",
+  "candidates": [
+   {
+    "igdb_id": 338478,
+    "name": "Mario Kart Tour: Holiday Tour",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/mario-kart-tour-holiday-tour"
+   },
+   {
+    "igdb_id": 338476,
+    "name": "Mario Kart Tour: Winter Tour",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/mario-kart-tour-winter-tour"
+   },
+   {
+    "igdb_id": 338475,
+    "name": "Mario Kart Tour: Paris Tour",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/mario-kart-tour-paris-tour"
+   },
+   {
+    "igdb_id": 338473,
+    "name": "Mario Kart Tour: Tokyo Tour",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/mario-kart-tour-tokyo-tour"
+   },
+   {
+    "igdb_id": 338477,
+    "name": "Mario Kart Tour: London Tour",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/mario-kart-tour-london-tour"
+   }
+  ]
  },
  "Grand Theft Auto VI": {
   "igdb_id": 52189,
-  "name": "Grand Theft Auto VI",
-  "year": 2026,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/grand-theft-auto-vi"
+  "confidence": "notion"
  },
  "Banana Kong": {
   "igdb_id": 63881,
-  "name": "Banana Kong",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/banana-kong"
+  "confidence": "notion"
  },
  "Doodle God": {
   "igdb_id": 18528,
-  "name": "Doodle God",
-  "year": 2010,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/doodle-god"
+  "confidence": "notion"
  },
  "Redungeon": {
   "igdb_id": 38943,
-  "name": "ReDungeon",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/redungeon"
+  "confidence": "notion"
  },
  "Mars: Mars": {
   "igdb_id": 99293,
-  "name": "Mars: Mars",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/mars-mars"
+  "confidence": "notion"
  },
  "Seashine": {
   "igdb_id": 143091,
-  "name": "Seashine",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/seashine"
+  "confidence": "notion"
  },
  "Escape Funky Island": {
   "igdb_id": null,
@@ -1073,38 +1019,23 @@
  },
  "Escape Logan Estate": {
   "igdb_id": 190127,
-  "name": "Escape Logan Estate",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/escape-logan-estate"
+  "confidence": "notion"
  },
  "Yeah Bunny 2": {
   "igdb_id": 337091,
-  "name": "Yeah Bunny 2",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/yeah-bunny-2"
+  "confidence": "notion"
  },
  "The Birdcage": {
   "igdb_id": 105800,
-  "name": "The Birdcage",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-birdcage"
+  "confidence": "notion"
  },
  "Samorost 1": {
   "igdb_id": 148352,
-  "name": "Samorost 1",
-  "year": 2021,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/samorost-1"
+  "confidence": "notion"
  },
  "Pako Highway": {
   "igdb_id": 212448,
-  "name": "Pako Highway",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pako-highway"
+  "confidence": "notion"
  },
  "Linea: Illuminazione interior": {
   "igdb_id": null,
@@ -1112,52 +1043,31 @@
  },
  "Monument Valley 3": {
   "igdb_id": 121277,
-  "name": "Monument Valley III",
-  "year": 2025,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/monument-valley-iii"
+  "confidence": "notion"
  },
  "HELI 100": {
   "igdb_id": 119417,
-  "name": "Heli 100",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/heli-100"
+  "confidence": "notion"
  },
  "PRAGMATA": {
   "igdb_id": 134612,
-  "name": "Pragmata",
-  "year": 2026,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pragmata"
+  "confidence": "notion"
  },
  "DREDGE": {
   "igdb_id": 164867,
-  "name": "Dredge",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/dredge"
+  "confidence": "notion"
  },
  "Resident Evil Revelations 2": {
   "igdb_id": 7725,
-  "name": "Resident Evil: Revelations 2",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/resident-evil-revelations-2"
+  "confidence": "notion"
  },
  "Boxes: Lost Fragments": {
   "igdb_id": 219729,
-  "name": "Boxes: Lost Fragments",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/boxes-lost-fragments"
+  "confidence": "notion"
  },
  "Directive 8020": {
   "igdb_id": 237780,
-  "name": "Directive 8020",
-  "year": 2026,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/directive-8020"
+  "confidence": "notion"
  },
  "Red Dead Redemption: Terrore dall’Oltretomba": {
   "igdb_id": null,
@@ -1165,52 +1075,48 @@
  },
  "Void Bastards": {
   "igdb_id": 111846,
-  "name": "Void Bastards",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/void-bastards"
+  "confidence": "notion"
  },
  "Avatar: Frontiers of Pandora": {
   "igdb_id": 152202,
-  "name": "Avatar: Frontiers of Pandora",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/avatar-frontiers-of-pandora"
+  "confidence": "notion"
  },
  "ARC Raiders": {
   "igdb_id": 185258,
-  "name": "ARC Raiders",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/arc-raiders"
+  "confidence": "notion"
  },
  "CONTROL Resonant": {
   "igdb_id": 225582,
-  "name": "Control Resonant",
-  "year": 2026,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/control-resonant--1"
+  "confidence": "notion"
  },
  "Tomb Raider: Legacy of Atlantis": {
   "igdb_id": 381235,
-  "name": "Tomb Raider: Legacy of Atlantis",
-  "year": 2027,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/tomb-raider-legacy-of-atlantis"
+  "confidence": "notion"
  },
  "Final Fantasy VII Rebirth Twin Pack": {
   "igdb_id": 266737,
   "name": "Final Fantasy VII Remake & Rebirth: Twin Pack",
   "year": 2024,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack"
+  "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack",
+  "candidates": [
+   {
+    "igdb_id": 266737,
+    "name": "Final Fantasy VII Remake & Rebirth: Twin Pack",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack"
+   },
+   {
+    "igdb_id": 266738,
+    "name": "Final Fantasy VII Remake & Rebirth: Digital Deluxe Twin Pack",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-digital-deluxe-twin-pack"
+   }
+  ]
  },
  "Batman: The Telltale Series": {
   "igdb_id": 14746,
-  "name": "Batman: The Telltale Series",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/batman-the-telltale-series"
+  "confidence": "notion"
  },
  "Batman: The Telltale Series - The Enemy Within": {
   "igdb_id": null,
@@ -1218,171 +1124,157 @@
  },
  "Cult of the Lamb": {
   "igdb_id": 165351,
-  "name": "Cult of the Lamb",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cult-of-the-lamb"
+  "confidence": "notion"
  },
  "Down in Bermuda": {
   "igdb_id": 124396,
-  "name": "Down in Bermuda",
-  "year": 2019,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/down-in-bermuda"
+  "confidence": "notion"
  },
  "Tomb Raider III": {
   "igdb_id": 266699,
   "name": "Tomb Raider III",
   "year": 2024,
   "confidence": "media",
-  "url": "https://www.igdb.com/games/tomb-raider-iii"
+  "url": "https://www.igdb.com/games/tomb-raider-iii",
+  "candidates": [
+   {
+    "igdb_id": 266699,
+    "name": "Tomb Raider III",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/tomb-raider-iii"
+   },
+   {
+    "igdb_id": 1157,
+    "name": "Tomb Raider III: Adventures of Lara Croft",
+    "year": 1998,
+    "url": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft"
+   },
+   {
+    "igdb_id": 43689,
+    "name": "Tomb Raider III: Adventures of Lara Croft - Collector's Edition",
+    "year": 2012,
+    "url": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft-collectors-edition"
+   }
+  ]
  },
  "Tomb Raider II": {
   "igdb_id": 1156,
-  "name": "Tomb Raider II",
-  "year": 1997,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/tomb-raider-ii"
+  "confidence": "notion"
  },
  "Tomb Raider I": {
   "igdb_id": 912,
   "name": "Tomb Raider",
   "year": 1996,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/tomb-raider"
+  "url": "https://www.igdb.com/games/tomb-raider",
+  "candidates": [
+   {
+    "igdb_id": 912,
+    "name": "Tomb Raider",
+    "year": 1996,
+    "url": "https://www.igdb.com/games/tomb-raider"
+   },
+   {
+    "igdb_id": 154439,
+    "name": "Tomb Raider 1+2+3",
+    "year": 2012,
+    "url": "https://www.igdb.com/games/tomb-raider-1-plus-2-plus-3"
+   },
+   {
+    "igdb_id": 299439,
+    "name": "Tomb Raider Collection 1",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/tomb-raider-collection-1"
+   },
+   {
+    "igdb_id": 331905,
+    "name": "Tomb Raider I-VI Remastered",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/tomb-raider-i-vi-remastered"
+   },
+   {
+    "igdb_id": 266683,
+    "name": "Tomb Raider I•II•III Remastered",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/tomb-raider-i-star-ii-star-iii-remastered"
+   }
+  ]
  },
  "Little Nightmares": {
   "igdb_id": 9174,
-  "name": "Little Nightmares",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/little-nightmares"
+  "confidence": "notion"
  },
  "Rise of the Tomb Raider: 20 Years Celebration": {
   "igdb_id": 23331,
-  "name": "Rise of the Tomb Raider: 20 Year Celebration",
-  "year": 2016,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration"
+  "confidence": "notion"
  },
  "Starfield": {
   "igdb_id": 96437,
-  "name": "Starfield",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/starfield"
+  "confidence": "notion"
  },
  "The Stone of Madness": {
   "igdb_id": 138097,
-  "name": "The Stone of Madness",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-stone-of-madness"
+  "confidence": "notion"
  },
  "Let It Die": {
   "igdb_id": 18854,
-  "name": "Let It Die",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/let-it-die"
+  "confidence": "notion"
  },
  "Palia": {
   "igdb_id": 151467,
-  "name": "Palia",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/palia"
+  "confidence": "notion"
  },
  "Unravel Two": {
   "igdb_id": 19241,
-  "name": "Unravel Two",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/unravel-two"
+  "confidence": "notion"
  },
  "Mass Effect 3": {
   "igdb_id": 75,
-  "name": "Mass Effect 3",
-  "year": 2012,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/mass-effect-3"
+  "confidence": "notion"
  },
  "Mass Effect 2": {
   "igdb_id": 74,
-  "name": "Mass Effect 2",
-  "year": 2010,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/mass-effect-2"
+  "confidence": "notion"
  },
  "Mass Effect": {
   "igdb_id": 73,
-  "name": "Mass Effect",
-  "year": 2007,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/mass-effect"
+  "confidence": "notion"
  },
  "The Invincible": {
   "igdb_id": 138906,
-  "name": "The Invincible",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-invincible"
+  "confidence": "notion"
  },
  "Horizon Zero Dawn": {
   "igdb_id": 11156,
-  "name": "Horizon Zero Dawn",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/horizon-zero-dawn"
+  "confidence": "notion"
  },
  "Returnal": {
   "igdb_id": 134584,
-  "name": "Returnal",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/returnal"
+  "confidence": "notion"
  },
  "GRIS + Neva Bundle": {
   "igdb_id": 320697,
-  "name": "Gris + Neva Bundle",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/gris-plus-neva-bundle"
+  "confidence": "notion"
  },
  "GRIS": {
   "igdb_id": 22917,
-  "name": "Gris",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/gris"
+  "confidence": "notion"
  },
  "Neva: Prologue": {
   "igdb_id": 389430,
-  "name": "Neva: Prologue",
-  "year": 2026,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/neva-prologue"
+  "confidence": "notion"
  },
  "Neva": {
   "igdb_id": 250621,
-  "name": "Neva",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/neva"
+  "confidence": "notion"
  },
  "Cozy Grove": {
   "igdb_id": 144800,
-  "name": "Cozy Grove",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cozy-grove"
+  "confidence": "notion"
  },
  "Final Fantasy VII": {
   "igdb_id": 207026,
-  "name": "Final Fantasy VII",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/final-fantasy-vii--6"
+  "confidence": "notion"
  },
  "BELOW": {
   "igdb_id": null,
@@ -1390,52 +1282,31 @@
  },
  "Road 96": {
   "igdb_id": 141543,
-  "name": "Road 96",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/road-96"
+  "confidence": "notion"
  },
  "LET IT DIE": {
   "igdb_id": 304376,
-  "name": "Let It Die",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/let-it-die--1"
+  "confidence": "notion"
  },
  "Mega Zombie": {
   "igdb_id": 146875,
-  "name": "Mega Zombie",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/mega-zombie"
+  "confidence": "notion"
  },
  "KID A MNESIA EXHIBITION": {
   "igdb_id": 180960,
-  "name": "Kid A Mnesia Exhibition",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/kid-a-mnesia-exhibition"
+  "confidence": "notion"
  },
  "Moving Out": {
   "igdb_id": 113866,
-  "name": "Moving Out",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/moving-out"
+  "confidence": "notion"
  },
  "Moving Out 2": {
   "igdb_id": 214397,
-  "name": "Moving Out 2",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/moving-out-2"
+  "confidence": "notion"
  },
  "Pode": {
   "igdb_id": 94054,
-  "name": "Pode",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pode"
+  "confidence": "notion"
  },
  "Sackboy: una grande avventura": {
   "igdb_id": null,
@@ -1443,94 +1314,55 @@
  },
  "MIO: Memories in Orbit": {
   "igdb_id": 306141,
-  "name": "Mio: Memories in Orbit",
-  "year": 2026,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/mio-memories-in-orbit"
+  "confidence": "notion"
  },
  "Haven": {
   "igdb_id": 403429,
-  "name": "Haven",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/haven--4"
+  "confidence": "notion"
  },
  "RiME": {
   "igdb_id": 7621,
-  "name": "RiME",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/rime"
+  "confidence": "notion"
  },
  "Lifeless Planet": {
   "igdb_id": 8433,
-  "name": "Lifeless Planet",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/lifeless-planet"
+  "confidence": "notion"
  },
  "Planet of Lana": {
   "igdb_id": 152071,
-  "name": "Planet of Lana",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/planet-of-lana"
+  "confidence": "notion"
  },
  "Splitgate": {
   "igdb_id": 114684,
-  "name": "Splitgate",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/splitgate"
+  "confidence": "notion"
  },
  "Viewfinder": {
   "igdb_id": 142549,
-  "name": "Viewfinder",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/viewfinder"
+  "confidence": "notion"
  },
  "Unravel": {
   "igdb_id": 11170,
-  "name": "Unravel",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/unravel"
+  "confidence": "notion"
  },
  "Disney Speedstorm": {
   "igdb_id": 191402,
-  "name": "Disney Speedstorm",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/disney-speedstorm"
+  "confidence": "notion"
  },
  "Control": {
   "igdb_id": 89823,
-  "name": "Galaxy Control: Arena Station",
-  "year": 2018,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/galaxy-control-arena-station"
+  "confidence": "notion"
  },
  "In Sound Mind": {
   "igdb_id": 121084,
-  "name": "In Sound Mind",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/in-sound-mind"
+  "confidence": "notion"
  },
  "STALCRAFT: X": {
   "igdb_id": 325586,
-  "name": "Stalcraft: X - Operations",
-  "year": 2025,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/stalcraft-x-operations"
+  "confidence": "notion"
  },
  "The Darkside Detective: A Fumble in the Dark": {
   "igdb_id": 109650,
-  "name": "The Darkside Detective: A Fumble in the Dark",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-darkside-detective-a-fumble-in-the-dark"
+  "confidence": "notion"
  },
  "Ghost’n Brothers 1-Bit": {
   "igdb_id": null,
@@ -1538,45 +1370,27 @@
  },
  "Hades II": {
   "igdb_id": 228525,
-  "name": "Hades II",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/hades-ii"
+  "confidence": "notion"
  },
  "Styx: Shards of Darkness": {
   "igdb_id": 13554,
-  "name": "Styx: Shards of Darkness",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/styx-shards-of-darkness"
+  "confidence": "notion"
  },
  "Styx: Master of Shadows": {
   "igdb_id": 6072,
-  "name": "Styx: Master of Shadows",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/styx-master-of-shadows"
+  "confidence": "notion"
  },
  "Death Stranding": {
   "igdb_id": 19564,
-  "name": "Death Stranding",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/death-stranding"
+  "confidence": "notion"
  },
  "Death Stranding 2: on the Beach": {
   "igdb_id": 228530,
-  "name": "Death Stranding 2: On the Beach",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/death-stranding-2-on-the-beach"
+  "confidence": "notion"
  },
  "Little Nightmares II": {
   "igdb_id": 121760,
-  "name": "Little Nightmares II",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/little-nightmares-ii"
+  "confidence": "notion"
  },
  "Little Nightmares I & II Bundle": {
   "igdb_id": null,
@@ -1584,59 +1398,35 @@
  },
  "Little Nightmares III": {
   "igdb_id": 262529,
-  "name": "Little Nightmares III",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/little-nightmares-iii--1"
+  "confidence": "notion"
  },
  "Towers of Aghasba": {
   "igdb_id": 250636,
-  "name": "Towers of Aghasba",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/towers-of-aghasba"
+  "confidence": "notion"
  },
  "The Midnight Walk": {
   "igdb_id": 317621,
-  "name": "The Midnight Walk",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-midnight-walk"
+  "confidence": "notion"
  },
  "Sword of the Sea": {
   "igdb_id": 250620,
-  "name": "Sword of the Sea",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/sword-of-the-sea"
+  "confidence": "notion"
  },
  "Hyper Light Drifter": {
   "igdb_id": 9806,
-  "name": "Hyper Light Drifter",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/hyper-light-drifter"
+  "confidence": "notion"
  },
  "The Last of Us Parte I": {
   "igdb_id": 204350,
-  "name": "The Last of Us Part I",
-  "year": 2022,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/the-last-of-us-part-i"
+  "confidence": "notion"
  },
  "Marvel’s Spider-Man 2": {
   "igdb_id": 127044,
-  "name": "Marvel's Spider-Man 2",
-  "year": 2023,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/marvels-spider-man-2"
+  "confidence": "notion"
  },
  "Braid": {
   "igdb_id": 2853,
-  "name": "Braid",
-  "year": 2008,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/braid"
+  "confidence": "notion"
  },
  "JETT: La Sponda Lontana + Con il Tempo": {
   "igdb_id": null,
@@ -1644,213 +1434,123 @@
  },
  "SUPERHOT": {
   "igdb_id": 7205,
-  "name": "SuperHot",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/superhot"
+  "confidence": "notion"
  },
  "Hades": {
   "igdb_id": 80529,
-  "name": "Hades",
-  "year": 1995,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/hades"
+  "confidence": "notion"
  },
  "Lorelei and the Laser Eyes": {
   "igdb_id": 206806,
-  "name": "Lorelei and the Laser Eyes",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/lorelei-and-the-laser-eyes"
+  "confidence": "notion"
  },
  "COCOON": {
   "igdb_id": 204627,
-  "name": "Cocoon",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cocoon"
+  "confidence": "notion"
  },
  "Untitled Goose Game": {
   "igdb_id": 72813,
-  "name": "Untitled Goose Game",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/untitled-goose-game"
+  "confidence": "notion"
  },
  "WHAT THE GOLF?": {
   "igdb_id": 64369,
-  "name": "WGT Golf",
-  "year": 2013,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/wgt-golf"
+  "confidence": "notion"
  },
  "Bad North": {
   "igdb_id": 78550,
-  "name": "Bad North",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/bad-north"
+  "confidence": "notion"
  },
  "Cyberpunk 2077": {
   "igdb_id": 1877,
-  "name": "Cyberpunk 2077",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cyberpunk-2077"
+  "confidence": "notion"
  },
  "Extreme Exorcism": {
   "igdb_id": 20026,
-  "name": "Extreme Exorcism",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/extreme-exorcism"
+  "confidence": "notion"
  },
  "Firewatch": {
   "igdb_id": 9730,
-  "name": "Firewatch",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/firewatch"
+  "confidence": "notion"
  },
  "Mixtape": {
   "igdb_id": 305157,
-  "name": "Mixtape",
-  "year": 2026,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/mixtape--1"
+  "confidence": "notion"
  },
  "No Man’s Sky": {
   "igdb_id": 3225,
-  "name": "No Man's Sky",
-  "year": 2016,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/no-man-s-sky"
+  "confidence": "notion"
  },
  "ASTRO BOT": {
   "igdb_id": 303811,
-  "name": "Astro Bot",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/astro-bot"
+  "confidence": "notion"
  },
  "Alba: A Wildlife Adventure": {
   "igdb_id": 135919,
-  "name": "Alba: A Wildlife Adventure",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/alba-a-wildlife-adventure"
+  "confidence": "notion"
  },
  "After Us": {
   "igdb_id": 228524,
-  "name": "After Us",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/after-us"
+  "confidence": "notion"
  },
  "A Short Hike": {
   "igdb_id": 116753,
-  "name": "A Short Hike",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/a-short-hike"
+  "confidence": "notion"
  },
  "The Last of Us Complete": {
   "igdb_id": 340213,
-  "name": "The Last of Us Complete",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-last-of-us-complete"
+  "confidence": "notion"
  },
  "Marvel’s Spider-Man: Miles Morales": {
   "igdb_id": 134581,
-  "name": "Marvel's Spider-Man: Miles Morales",
-  "year": 2020,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales"
+  "confidence": "notion"
  },
  "Horizon Forbidden West": {
   "igdb_id": 112874,
-  "name": "Horizon Forbidden West",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/horizon-forbidden-west"
+  "confidence": "notion"
  },
  "Gibbon: Beyond the Trees": {
   "igdb_id": 190877,
-  "name": "Gibbon: Beyond the Trees",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/gibbon-beyond-the-trees"
+  "confidence": "notion"
  },
  "Little Devil Inside": {
   "igdb_id": 9687,
-  "name": "Little Devil Inside",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/little-devil-inside"
+  "confidence": "notion"
  },
  "Lifeless Moon": {
   "igdb_id": 27933,
-  "name": "Lifeless Moon",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/lifeless-moon"
+  "confidence": "notion"
  },
  "Tomb Raider": {
   "igdb_id": 1164,
-  "name": "Tomb Raider",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/tomb-raider--2"
+  "confidence": "notion"
  },
  "SPLITGATE: Arena Reloaded": {
   "igdb_id": 308978,
-  "name": "Splitgate: Arena Reloaded",
-  "year": 2025,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/splitgate-arena-reloaded"
+  "confidence": "notion"
  },
  "My First Gran Turismo": {
   "igdb_id": 324502,
-  "name": "My First Gran Turismo",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/my-first-gran-turismo"
+  "confidence": "notion"
  },
  "Life Is Strange": {
   "igdb_id": 7599,
-  "name": "Life Is Strange",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/life-is-strange"
+  "confidence": "notion"
  },
  "Life is Strange 2": {
   "igdb_id": 62151,
-  "name": "Life Is Strange 2",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/life-is-strange-2"
+  "confidence": "notion"
  },
  "ASTRO’s PLAYROOM": {
   "igdb_id": 134597,
-  "name": "Astro's Playroom",
-  "year": 2020,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/astros-playroom"
+  "confidence": "notion"
  },
  "Horizon Call of the Mountain": {
   "igdb_id": 186309,
-  "name": "Horizon Call of the Mountain",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/horizon-call-of-the-mountain"
+  "confidence": "notion"
  },
  "Destiny": {
   "igdb_id": 1939,
-  "name": "Destiny",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/destiny"
+  "confidence": "notion"
  },
  "Draw With Buddies": {
   "igdb_id": null,
@@ -1858,10 +1558,7 @@
  },
  "Hogwarts Legacy": {
   "igdb_id": 136625,
-  "name": "Hogwarts Legacy",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/hogwarts-legacy"
+  "confidence": "notion"
  },
  "Il Detective del lato Oscuro": {
   "igdb_id": null,
@@ -1869,59 +1566,35 @@
  },
  "El Hijo - A Wild West Tale": {
   "igdb_id": 25227,
-  "name": "El Hijo: A Wild West Tale",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/el-hijo-a-wild-west-tale"
+  "confidence": "notion"
  },
  "Alto’s Adventure": {
   "igdb_id": 18130,
-  "name": "Alto's Adventure",
-  "year": 2015,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/altos-adventure"
+  "confidence": "notion"
  },
  "Overland": {
   "igdb_id": 16607,
-  "name": "Overland",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/overland"
+  "confidence": "notion"
  },
  "Risk of Rain 2": {
   "igdb_id": 28512,
-  "name": "Risk of Rain 2",
-  "year": 2020,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/risk-of-rain-2"
+  "confidence": "notion"
  },
  "Red Dead Redemption 2": {
   "igdb_id": 25076,
-  "name": "Red Dead Redemption 2",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/red-dead-redemption-2"
+  "confidence": "notion"
  },
  "It Takes Two": {
   "igdb_id": 135243,
-  "name": "It Takes Two",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/it-takes-two"
+  "confidence": "notion"
  },
  "ABZÛ": {
   "igdb_id": 7352,
-  "name": "Abzu",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/abzu"
+  "confidence": "notion"
  },
  "Celeste": {
   "igdb_id": 26226,
-  "name": "Celeste",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/celeste"
+  "confidence": "notion"
  },
  "Beyond: Due Anime": {
   "igdb_id": null,
@@ -1929,136 +1602,79 @@
  },
  "Marvel’s Spider-Man: Miles Morales Ultimate Edition": {
   "igdb_id": 138947,
-  "name": "Marvel's Spider-Man: Miles Morales - Ultimate Edition",
-  "year": 2020,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition"
+  "confidence": "notion"
  },
  "Grand Theft Auto V": {
   "igdb_id": 1020,
-  "name": "Grand Theft Auto V",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/grand-theft-auto-v"
+  "confidence": "notion"
  },
  "Grand Theft Auto: The Trilogy": {
   "igdb_id": 5850,
-  "name": "Grand Theft Auto: The Trilogy",
-  "year": 2005,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/grand-theft-auto-the-trilogy"
+  "confidence": "notion"
  },
  "The Last of Us Parte II": {
   "igdb_id": 26192,
-  "name": "The Last of Us Part II",
-  "year": 2020,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/the-last-of-us-part-ii"
+  "confidence": "notion"
  },
  "Subnautica: Below Zero": {
   "igdb_id": 107315,
-  "name": "Subnautica: Below Zero",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/subnautica-below-zero"
+  "confidence": "notion"
  },
  "Subnautica": {
   "igdb_id": 9254,
-  "name": "Subnautica",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/subnautica"
+  "confidence": "notion"
  },
  "Outer Wilds": {
   "igdb_id": 11737,
-  "name": "Outer Wilds",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/outer-wilds"
+  "confidence": "notion"
  },
  "Pacific Drive": {
   "igdb_id": 217592,
-  "name": "Pacific Drive",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pacific-drive"
+  "confidence": "notion"
  },
  "Final Fantasy VII Remake & Rebirth Twin Pack": {
   "igdb_id": 266737,
-  "name": "Final Fantasy VII Remake & Rebirth: Twin Pack",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack"
+  "confidence": "notion"
  },
  "Dead Cells": {
   "igdb_id": 351296,
-  "name": "Dead Cells+",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/dead-cells-plus"
+  "confidence": "notion"
  },
  "Prince of Persia The Lost Crown": {
   "igdb_id": 252476,
-  "name": "Prince of Persia: The Lost Crown",
-  "year": 2024,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/prince-of-persia-the-lost-crown"
+  "confidence": "notion"
  },
  "Universe for Sale": {
   "igdb_id": 151593,
-  "name": "Universe for Sale",
-  "year": 2023,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/universe-for-sale"
+  "confidence": "notion"
  },
  "Oxenfree II: Lost Signals": {
   "igdb_id": 145784,
-  "name": "Oxenfree II: Lost Signals",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/oxenfree-ii-lost-signals"
+  "confidence": "notion"
  },
  "Planet of Lana II": {
   "igdb_id": 348200,
-  "name": "Planet of Lana II: Children of the Leaf",
-  "year": 2026,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/planet-of-lana-ii-children-of-the-leaf"
+  "confidence": "notion"
  },
  "ScourgeBringer": {
   "igdb_id": 115899,
-  "name": "ScourgeBringer",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/scourgebringer"
+  "confidence": "notion"
  },
  "Five Nights at Freddy’s: Into the Pit": {
   "igdb_id": 283679,
-  "name": "Five Nights at Freddy's: Into the Pit",
-  "year": 2024,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/five-nights-at-freddys-into-the-pit"
+  "confidence": "notion"
  },
  "Amnesia: The Bunker": {
   "igdb_id": 228258,
-  "name": "Amnesia: The Bunker",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/amnesia-the-bunker"
+  "confidence": "notion"
  },
  "Gravity Circuit": {
   "igdb_id": 106534,
-  "name": "Gravity Circuit",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/gravity-circuit"
+  "confidence": "notion"
  },
  "Samorost 2": {
   "igdb_id": 8621,
-  "name": "Samorost 2",
-  "year": 2005,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/samorost-2"
+  "confidence": "notion"
  },
  "Project Winter 2.0: Cabin Fever": {
   "igdb_id": null,
@@ -2066,80 +1682,47 @@
  },
  "The Battle of Polytopia": {
   "igdb_id": 57153,
-  "name": "The Battle of Polytopia",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-battle-of-polytopia"
+  "confidence": "notion"
  },
  "Pilgrims": {
   "igdb_id": 122766,
-  "name": "Pilgrims",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pilgrims"
+  "confidence": "notion"
  },
  "Sid Meier’s Civilization VI": {
   "igdb_id": 19130,
-  "name": "Sid Meier's Civilization VI",
-  "year": 2016,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/sid-meiers-civilization-vi"
+  "confidence": "notion"
  },
  "Happy Game": {
   "igdb_id": 141681,
-  "name": "Happy Game",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/happy-game"
+  "confidence": "notion"
  },
  "Dead Island 2": {
   "igdb_id": 7329,
-  "name": "Dead Island 2",
-  "year": 2023,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/dead-island-2"
+  "confidence": "notion"
  },
  "Super Space Club": {
   "igdb_id": 119363,
-  "name": "Super Space Club",
-  "year": 2024,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/super-space-club"
+  "confidence": "notion"
  },
  "Chuchel": {
   "igdb_id": 57263,
-  "name": "Chuchel",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/chuchel"
+  "confidence": "notion"
  },
  "Jurassic World Evolution 2": {
   "igdb_id": 152064,
-  "name": "Jurassic World Evolution 2",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/jurassic-world-evolution-2"
+  "confidence": "notion"
  },
  "HUMANKIND": {
   "igdb_id": 121731,
-  "name": "Humankind",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/humankind"
+  "confidence": "notion"
  },
  "Kingdom Come: Deliverance": {
   "igdb_id": 4843,
-  "name": "Kingdom Come: Deliverance",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/kingdom-come-deliverance"
+  "confidence": "notion"
  },
  "Ghostrunner 2": {
   "igdb_id": 250617,
-  "name": "Ghostrunner II",
-  "year": 2023,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/ghostrunner-ii"
+  "confidence": "notion"
  },
  "Sky: Figli della Luce": {
   "igdb_id": null,
@@ -2147,269 +1730,190 @@
  },
  "Unturned": {
   "igdb_id": 7878,
-  "name": "Unturned",
-  "year": 2017,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/unturned--1"
+  "confidence": "notion"
  },
  "Robocraft": {
   "igdb_id": 7871,
-  "name": "Robocraft",
-  "year": 2017,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/robocraft"
+  "confidence": "notion"
  },
  "Brawlhalla": {
   "igdb_id": 10233,
-  "name": "Brawlhalla",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/brawlhalla"
+  "confidence": "notion"
  },
  "What Never Was": {
   "igdb_id": 113512,
-  "name": "What Never Was",
-  "year": 2019,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/what-never-was"
+  "confidence": "notion"
  },
  "forma.8": {
   "igdb_id": 27277,
-  "name": "Forma.8",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/forma-dot-8"
+  "confidence": "notion"
  },
  "Beholder": {
   "igdb_id": 24905,
-  "name": "Beholder",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/beholder"
+  "confidence": "notion"
  },
  "Castlevania Anniversary Collection": {
   "igdb_id": 116138,
-  "name": "Castlevania Anniversary Collection",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/castlevania-anniversary-collection"
+  "confidence": "notion"
  },
  "SimCity Societies": {
   "igdb_id": 1491,
-  "name": "SimCity Societies",
-  "year": 2007,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/simcity-societies"
+  "confidence": "notion"
  },
  "Amnesia: Rebirth": {
   "igdb_id": 131785,
-  "name": "Amnesia: Rebirth",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/amnesia-rebirth"
+  "confidence": "notion"
  },
  "BioShock Infinite": {
   "igdb_id": 538,
-  "name": "BioShock Infinite",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/bioshock-infinite"
+  "confidence": "notion"
  },
  "BioShock 2": {
   "igdb_id": 21,
-  "name": "BioShock 2",
-  "year": 2010,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/bioshock-2"
+  "confidence": "notion"
  },
  "Brothers - A Tale of Two Sons": {
   "igdb_id": 1334,
-  "name": "Brothers: A Tale of Two Sons",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/brothers-a-tale-of-two-sons"
+  "confidence": "notion"
  },
  "Shadow of the Tomb Raider": {
   "igdb_id": 37777,
-  "name": "Shadow of the Tomb Raider",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/shadow-of-the-tomb-raider"
+  "confidence": "notion"
  },
  "Fallout 3": {
   "igdb_id": 15,
-  "name": "Fallout 3",
-  "year": 2008,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/fallout-3"
+  "confidence": "notion"
  },
  "Filament": {
   "igdb_id": 121885,
-  "name": "Filament",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/filament"
+  "confidence": "notion"
  },
  "Rising Storm 2: Vietnam": {
   "igdb_id": 18166,
-  "name": "Rising Storm 2: Vietnam",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/rising-storm-2-vietnam"
+  "confidence": "notion"
  },
  "Unrailed!": {
   "igdb_id": 115201,
-  "name": "Unrailed!",
-  "year": 2019,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/unrailed"
+  "confidence": "notion"
  },
  "BioShock": {
   "igdb_id": 214791,
-  "name": "BioShock",
-  "year": 2014,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/bioshock--3"
+  "confidence": "notion"
  },
  "STAR WARS: Squadrons": {
   "igdb_id": 134706,
-  "name": "Star Wars: Squadrons",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/star-wars-squadrons"
+  "confidence": "notion"
  },
  "LEGO Builder’s Journey": {
   "igdb_id": 127985,
-  "name": "LEGO Builder's Journey",
-  "year": 2019,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/lego-builders-journey"
+  "confidence": "notion"
  },
  "First Class Trouble": {
   "igdb_id": 121898,
-  "name": "First Class Trouble",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/first-class-trouble"
+  "confidence": "notion"
  },
  "Chess Ultra": {
   "igdb_id": 31561,
-  "name": "Chess Ultra",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/chess-ultra"
+  "confidence": "notion"
  },
  "Call of the Sea": {
   "igdb_id": 133306,
-  "name": "Call of the Sea",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/call-of-the-sea"
+  "confidence": "notion"
  },
  "Breathedge": {
   "igdb_id": 89326,
-  "name": "Breathedge",
-  "year": 2018,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/breathedge"
+  "confidence": "notion"
  },
  "Midnight Ghost Hunt": {
   "igdb_id": 108048,
-  "name": "Midnight Ghost Hunt",
-  "year": 2024,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/midnight-ghost-hunt"
+  "confidence": "notion"
  },
  "Just Die Already": {
   "igdb_id": 134784,
-  "name": "Just Die Already",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/just-die-already"
+  "confidence": "notion"
  },
  "City of Brass": {
   "igdb_id": 44122,
-  "name": "City of Brass",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/city-of-brass"
+  "confidence": "notion"
  },
  "Insurmountable": {
   "igdb_id": 133846,
-  "name": "Insurmountable",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/insurmountable"
+  "confidence": "notion"
  },
  "Maneater": {
   "igdb_id": 46800,
-  "name": "Maneater",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/maneater"
+  "confidence": "notion"
  },
  "Supraland": {
   "igdb_id": 89354,
-  "name": "Supraland",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/supraland"
+  "confidence": "notion"
  },
  "Cave Story+": {
   "igdb_id": 339021,
-  "name": "Cave Story",
-  "year": 2004,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/cave-story--1"
+  "confidence": "notion"
  },
  "Homeworld: Deserts of Kharak": {
   "igdb_id": 15444,
-  "name": "Homeworld: Deserts of Kharak",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/homeworld-deserts-of-kharak"
+  "confidence": "notion"
  },
  "Guacamelee! Super Turbo Championship Edition": {
   "igdb_id": 8862,
-  "name": "Guacamelee! Super Turbo Championship Edition",
-  "year": 2014,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/guacamelee-super-turbo-championship-edition"
+  "confidence": "notion"
  },
  "Monument Valley 2": {
   "igdb_id": 210764,
-  "name": "Monument Valley 2+",
-  "year": 2022,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/monument-valley-2-plus--1"
+  "confidence": "notion"
  },
  "Spirit of the North": {
   "igdb_id": 107141,
-  "name": "Spirit of the North",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/spirit-of-the-north"
+  "confidence": "notion"
  },
  "Out of Line": {
   "igdb_id": 324654,
   "name": "JR East Train Simulator: Nambu Line (Kawasaki to Tachikawa) E233-8000 series Nambu Branchi Line (Hamakawasaki to Shitte) 205-1000 series Tsurumi Line (Tsurumi to Ogimachi,Okawa,Umi-Shibaura) 205-1100 series",
   "year": 2023,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/jr-east-train-simulator-nambu-line-kawasaki-to-tachikawa-e233-8000-series-nambu-branchi-line-hamakawasaki-to-shitte-205-1000-series-tsurumi-line-tsurumi-to-ogimachi-okawa-umi-shibaura-205-1100-series"
+  "url": "https://www.igdb.com/games/jr-east-train-simulator-nambu-line-kawasaki-to-tachikawa-e233-8000-series-nambu-branchi-line-hamakawasaki-to-shitte-205-1000-series-tsurumi-line-tsurumi-to-ogimachi-okawa-umi-shibaura-205-1100-series",
+  "candidates": [
+   {
+    "igdb_id": 324654,
+    "name": "JR East Train Simulator: Nambu Line (Kawasaki to Tachikawa) E233-8000 series Nambu Branchi Line (Hamakawasaki to Shitte) 205-1000 series Tsurumi Line (Tsurumi to Ogimachi,Okawa,Umi-Shibaura) 205-1100 series",
+    "year": 2023,
+    "url": "https://www.igdb.com/games/jr-east-train-simulator-nambu-line-kawasaki-to-tachikawa-e233-8000-series-nambu-branchi-line-hamakawasaki-to-shitte-205-1000-series-tsurumi-line-tsurumi-to-ogimachi-okawa-umi-shibaura-205-1100-series"
+   },
+   {
+    "igdb_id": 54772,
+    "name": "A Clockwork Ley-Line: Flowers Falling in the Morning Mist",
+    "year": 2015,
+    "url": "https://www.igdb.com/games/a-clockwork-ley-line-flowers-falling-in-the-morning-mist"
+   },
+   {
+    "igdb_id": 63134,
+    "name": "Line Drop: Spirit Catcher",
+    "year": 2013,
+    "url": "https://www.igdb.com/games/line-drop-spirit-catcher"
+   },
+   {
+    "igdb_id": 75744,
+    "name": "One Piece: Maboroshi no Grand Line Boukenki!",
+    "year": 2002,
+    "url": "https://www.igdb.com/games/one-piece-maboroshi-no-grand-line-boukenki--1"
+   },
+   {
+    "igdb_id": 23780,
+    "name": "Thomas & Friends: Building the New Line",
+    "year": 2002,
+    "url": "https://www.igdb.com/games/thomas-and-friends-building-the-new-line"
+   }
+  ]
  },
  "The Vanishing of Ethan Carter": {
   "igdb_id": 2939,
-  "name": "The Vanishing of Ethan Carter",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-vanishing-of-ethan-carter"
+  "confidence": "notion"
  },
  "Fallout Tactics: Brotherhood of Steel": {
   "igdb_id": 17,
-  "name": "Fallout Tactics: Brotherhood of Steel",
-  "year": 2001,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/fallout-tactics-brotherhood-of-steel"
+  "confidence": "notion"
  },
  "Fallout 2: A Post Nuclear Role Playing Game": {
   "igdb_id": null,
@@ -2417,339 +1921,329 @@
  },
  "Borderlands 2": {
   "igdb_id": 1011,
-  "name": "Borderlands 2",
-  "year": 2012,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/borderlands-2"
+  "confidence": "notion"
  },
  "The Forest Quartet": {
   "igdb_id": 159958,
-  "name": "The Forest Quartet",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-forest-quartet"
+  "confidence": "notion"
  },
  "Sail Forth": {
   "igdb_id": 115491,
-  "name": "Sail Forth",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/sail-forth"
+  "confidence": "notion"
  },
  "LOVE": {
   "igdb_id": 284242,
   "name": "Love Love Love",
   "year": 2019,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/love-love-love"
+  "url": "https://www.igdb.com/games/love-love-love",
+  "candidates": [
+   {
+    "igdb_id": 284242,
+    "name": "Love Love Love",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/love-love-love"
+   },
+   {
+    "igdb_id": 186660,
+    "name": "My Candy Love: Love Life",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/my-candy-love-love-life"
+   },
+   {
+    "igdb_id": 64508,
+    "name": "Kid Klown in Crazy Chase 2: Love Love Hani Soudatsusen",
+    "year": 1996,
+    "url": "https://www.igdb.com/games/kid-klown-in-crazy-chase-2-love-love-hani-soudatsusen"
+   },
+   {
+    "igdb_id": 150239,
+    "name": "OshiRabu: Waifus Over Husbandos - Love or Die",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/oshirabu-waifus-over-husbandos-love-or-die"
+   },
+   {
+    "igdb_id": 172713,
+    "name": "Love of Renai Koutei of Love!",
+    "year": 2013,
+    "url": "https://www.igdb.com/games/love-of-renai-koutei-of-love"
+   }
+  ]
  },
  "Doors: Paradox": {
   "igdb_id": 174803,
-  "name": "Doors: Paradox",
-  "year": 2021,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/doors-paradox"
+  "confidence": "notion"
  },
  "Dakar Desert Rally": {
   "igdb_id": 202590,
-  "name": "Dakar Desert Rally",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/dakar-desert-rally"
+  "confidence": "notion"
  },
  "Fallout: A Post Nuclear Role Playing Game": {
   "igdb_id": 13,
-  "name": "Fallout: A Post Nuclear Role Playing Game",
-  "year": 1997,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/fallout-a-post-nuclear-role-playing-game"
+  "confidence": "notion"
  },
  "Super Meat Boy Forever": {
   "igdb_id": 44129,
-  "name": "Super Meat Boy Forever",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/super-meat-boy-forever"
+  "confidence": "notion"
  },
  "Islets": {
   "igdb_id": 180154,
-  "name": "Islets",
-  "year": 2022,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/islets"
+  "confidence": "notion"
  },
  "The Last Stand: Aftermath": {
   "igdb_id": 133375,
-  "name": "The Last Stand: Aftermath",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-last-stand-aftermath"
+  "confidence": "notion"
  },
  "TOEM": {
   "igdb_id": 118193,
-  "name": "Toem",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/toem"
+  "confidence": "notion"
  },
  "Pathfinder: Kingmaker": {
   "igdb_id": 36929,
-  "name": "Pathfinder: Kingmaker",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pathfinder-kingmaker"
+  "confidence": "notion"
  },
  "Pathway": {
   "igdb_id": 26597,
-  "name": "Pathway",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pathway"
+  "confidence": "notion"
  },
  "InnerSpace": {
   "igdb_id": 35844,
-  "name": "InnerSpace",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/innerspace"
+  "confidence": "notion"
  },
  "Darkwood": {
   "igdb_id": 17032,
-  "name": "Darkwood",
-  "year": 2017,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/darkwood"
+  "confidence": "notion"
  },
  "She Remembered Caterpillars": {
   "igdb_id": 26808,
-  "name": "She Remembered Caterpillars",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/she-remembered-caterpillars"
+  "confidence": "notion"
  },
  "Pavilion": {
   "igdb_id": 24963,
-  "name": "Pavilion",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pavilion"
+  "confidence": "notion"
  },
  "Monument Valley": {
   "igdb_id": 8900,
-  "name": "Monument Valley",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/monument-valley"
+  "confidence": "notion"
  },
  "Guacamelee! 2": {
   "igdb_id": 75234,
-  "name": "Guacamelee! 2",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/guacamelee-2"
+  "confidence": "notion"
  },
  "Dead Island: Riptide": {
   "igdb_id": 1833,
-  "name": "Dead Island: Riptide",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/dead-island-riptide"
+  "confidence": "notion"
  },
  "To the Moon": {
   "igdb_id": 339932,
-  "name": "To the Moon",
-  "year": 2025,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/to-the-moon--1"
+  "confidence": "notion"
  },
  "The Supper": {
   "igdb_id": 128289,
-  "name": "The Supper",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-supper"
+  "confidence": "notion"
  },
  "Samorost 3": {
   "igdb_id": 15537,
-  "name": "Samorost 3",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/samorost-3"
+  "confidence": "notion"
  },
  "Destiny 2": {
   "igdb_id": 25657,
-  "name": "Destiny 2",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/destiny-2"
+  "confidence": "notion"
  },
  "The Cave": {
   "igdb_id": 2175,
-  "name": "The Cave",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-cave"
+  "confidence": "notion"
  },
  "The Bridge": {
   "igdb_id": 8440,
-  "name": "The Bridge",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-bridge"
+  "confidence": "notion"
  },
  "Black Book": {
   "igdb_id": 121894,
-  "name": "Black Book",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/black-book"
+  "confidence": "notion"
  },
  "Kingdom Two Crowns": {
   "igdb_id": 27436,
-  "name": "Kingdom Two Crowns",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/kingdom-two-crowns"
+  "confidence": "notion"
  },
  "Tom Clancy’s Ghost Recon Advanced Warfighter 2": {
   "igdb_id": 1301,
-  "name": "Tom Clancy's Ghost Recon Advanced Warfighter 2",
-  "year": 2007,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/tom-clancy-s-ghost-recon-advanced-warfighter-2"
+  "confidence": "notion"
  },
  "The Last of Us": {
   "igdb_id": 1009,
-  "name": "The Last of Us",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-last-of-us"
+  "confidence": "notion"
  },
  "Gran Turismo 5": {
   "igdb_id": 1602,
-  "name": "Gran Turismo 5",
-  "year": 2010,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/gran-turismo-5"
+  "confidence": "notion"
  },
  "FIFA 10": {
   "igdb_id": 3133,
   "name": "FIFA Soccer 10",
   "year": 2009,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/fifa-soccer-10"
+  "url": "https://www.igdb.com/games/fifa-soccer-10",
+  "candidates": [
+   {
+    "igdb_id": 3133,
+    "name": "FIFA Soccer 10",
+    "year": 2009,
+    "url": "https://www.igdb.com/games/fifa-soccer-10"
+   },
+   {
+    "igdb_id": 240335,
+    "name": "FIFA Soccer 10",
+    "year": 2009,
+    "url": "https://www.igdb.com/games/fifa-soccer-10--5"
+   },
+   {
+    "igdb_id": 240332,
+    "name": "FIFA Soccer 10",
+    "year": 2009,
+    "url": "https://www.igdb.com/games/fifa-soccer-10--2"
+   },
+   {
+    "igdb_id": 240333,
+    "name": "FIFA Soccer 10",
+    "year": 2009,
+    "url": "https://www.igdb.com/games/fifa-soccer-10--3"
+   },
+   {
+    "igdb_id": 240336,
+    "name": "FIFA Soccer 10",
+    "year": 2009,
+    "url": "https://www.igdb.com/games/fifa-soccer-10--6"
+   }
+  ]
  },
  "FIFA 09": {
   "igdb_id": 240317,
-  "name": "FIFA 09",
-  "year": 2009,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/fifa-09"
+  "confidence": "notion"
  },
  "FIFA 08": {
   "igdb_id": 240320,
   "name": "FIFA Soccer 08",
   "year": 2007,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/fifa-soccer-08--7"
+  "url": "https://www.igdb.com/games/fifa-soccer-08--7",
+  "candidates": [
+   {
+    "igdb_id": 240320,
+    "name": "FIFA Soccer 08",
+    "year": 2007,
+    "url": "https://www.igdb.com/games/fifa-soccer-08--7"
+   },
+   {
+    "igdb_id": 240319,
+    "name": "FIFA Soccer 08",
+    "year": 2007,
+    "url": "https://www.igdb.com/games/fifa-soccer-08--6"
+   },
+   {
+    "igdb_id": 240316,
+    "name": "FIFA Soccer 08",
+    "year": 2007,
+    "url": "https://www.igdb.com/games/fifa-soccer-08--4"
+   },
+   {
+    "igdb_id": 229182,
+    "name": "FIFA Soccer 08",
+    "year": 2007,
+    "url": "https://www.igdb.com/games/fifa-soccer-08--1"
+   },
+   {
+    "igdb_id": 3135,
+    "name": "FIFA Soccer 08",
+    "year": 2007,
+    "url": "https://www.igdb.com/games/fifa-soccer-08"
+   }
+  ]
  },
  "Far Cry 2": {
   "igdb_id": 317303,
-  "name": "Far Cry 2",
-  "year": 2008,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/far-cry-2--1"
+  "confidence": "notion"
  },
  "Crash Team Racing": {
   "igdb_id": 1192,
-  "name": "Crash Team Racing",
-  "year": 1999,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/crash-team-racing"
+  "confidence": "notion"
  },
  "Brink": {
   "igdb_id": 502,
-  "name": "Brink",
-  "year": 2011,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/brink"
+  "confidence": "notion"
  },
  "Rain": {
   "igdb_id": 2969,
-  "name": "Rain",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/rain"
+  "confidence": "notion"
  },
  "METAL SLUG 3": {
   "igdb_id": 1408,
-  "name": "Metal Slug 3",
-  "year": 2000,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/metal-slug-3"
+  "confidence": "notion"
  },
  "METAL SLUG 2": {
   "igdb_id": 1407,
-  "name": "Metal Slug 2",
-  "year": 1998,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/metal-slug-2"
+  "confidence": "notion"
  },
  "inFAMOUS 2": {
   "igdb_id": 515,
-  "name": "Infamous 2",
-  "year": 2011,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/infamous-2"
+  "confidence": "notion"
  },
  "inFAMOUS": {
   "igdb_id": 523,
-  "name": "Infamous",
-  "year": 2009,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/infamous"
+  "confidence": "notion"
  },
  "Far Cry Classic": {
   "igdb_id": 95013,
   "name": "Far Cry Classic",
   "year": 2014,
   "confidence": "media",
-  "url": "https://www.igdb.com/games/far-cry-classic"
+  "url": "https://www.igdb.com/games/far-cry-classic",
+  "candidates": [
+   {
+    "igdb_id": 95013,
+    "name": "Far Cry Classic",
+    "year": 2014,
+    "url": "https://www.igdb.com/games/far-cry-classic"
+   },
+   {
+    "igdb_id": 86389,
+    "name": "Far Cry 3: Classic Edition",
+    "year": 2018,
+    "url": "https://www.igdb.com/games/far-cry-3-classic-edition"
+   },
+   {
+    "igdb_id": 188063,
+    "name": "Far Cry 3: Blood Dragon - Classic Edition",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/far-cry-3-blood-dragon-classic-edition"
+   },
+   {
+    "igdb_id": 529,
+    "name": "Far Cry 3",
+    "year": 2012,
+    "url": "https://www.igdb.com/games/far-cry-3"
+   }
+  ]
  },
  "Far Cry 3 Blood Dragon": {
   "igdb_id": 2001,
-  "name": "Far Cry 3: Blood Dragon",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/far-cry-3-blood-dragon"
+  "confidence": "notion"
  },
  "Back to the Future: The Game": {
   "igdb_id": 3232,
-  "name": "Back to the Future: The Game",
-  "year": 2010,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/back-to-the-future-the-game"
+  "confidence": "notion"
  },
  "Rayman 2: The Great Escape": {
   "igdb_id": 193313,
-  "name": "Rayman 2: The Great Escape",
-  "year": 1999,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/rayman-2-the-great-escape--1"
+  "confidence": "notion"
  },
  "Moto Racer": {
   "igdb_id": 10560,
-  "name": "Moto Racer",
-  "year": 1997,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/moto-racer"
+  "confidence": "notion"
  },
  "Monster Racer": {
   "igdb_id": 20466,
-  "name": "Monster Racer",
-  "year": 2001,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/monster-racer--1"
+  "confidence": "notion"
  },
  "Mondiali FIFA 2002": {
   "igdb_id": null,
@@ -2757,45 +2251,55 @@
  },
  "Harry Potter e la Pietra Filosofale": {
   "igdb_id": 341,
-  "name": "Harry Potter and the Sorcerer's Stone",
-  "year": 2001,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/harry-potter-and-the-sorcerer-s-stone"
+  "confidence": "notion"
  },
  "Grand Theft Auto II": {
   "igdb_id": 200403,
-  "name": "Grand Theft Auto 2",
-  "year": 1999,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/grand-theft-auto-2--2"
+  "confidence": "notion"
  },
  "GTA Mission Pack #1: London 1969": {
   "igdb_id": 327467,
   "name": "Grand Theft Auto: Director's Cut",
   "year": 1999,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/grand-theft-auto-directors-cut"
+  "url": "https://www.igdb.com/games/grand-theft-auto-directors-cut",
+  "candidates": [
+   {
+    "igdb_id": 327467,
+    "name": "Grand Theft Auto: Director's Cut",
+    "year": 1999,
+    "url": "https://www.igdb.com/games/grand-theft-auto-directors-cut"
+   }
+  ]
  },
  "Grand Theft Auto": {
   "igdb_id": 980,
-  "name": "Grand Theft Auto",
-  "year": 1997,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/grand-theft-auto"
+  "confidence": "notion"
  },
  "Gran Turismo 2": {
   "igdb_id": 1597,
-  "name": "Gran Turismo 2",
-  "year": 1999,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/gran-turismo-2"
+  "confidence": "notion"
  },
  "FIFA 2001": {
   "igdb_id": 698,
   "name": "FIFA 2001: Major League Soccer",
   "year": 2000,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/fifa-2001-major-league-soccer"
+  "url": "https://www.igdb.com/games/fifa-2001-major-league-soccer",
+  "candidates": [
+   {
+    "igdb_id": 698,
+    "name": "FIFA 2001: Major League Soccer",
+    "year": 2000,
+    "url": "https://www.igdb.com/games/fifa-2001-major-league-soccer"
+   },
+   {
+    "igdb_id": 240243,
+    "name": "FIFA 2001: Major League Soccer",
+    "year": 2000,
+    "url": "https://www.igdb.com/games/fifa-2001-major-league-soccer--1"
+   }
+  ]
  },
  "Disney/Pixar Monsters & Co. L’Isola dello Spavento": {
   "igdb_id": null,
@@ -2811,213 +2315,193 @@
  },
  "Crash Bandicoot 3: Warped": {
   "igdb_id": 1187,
-  "name": "Crash Bandicoot: Warped",
-  "year": 1998,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/crash-bandicoot-warped"
+  "confidence": "notion"
  },
  "Crash Bandicoot": {
   "igdb_id": 1185,
-  "name": "Crash Bandicoot",
-  "year": 1996,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/crash-bandicoot"
+  "confidence": "notion"
  },
  "Casper: Friends Around the World": {
   "igdb_id": 44956,
-  "name": "Casper: Friends Around the World",
-  "year": 2000,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/casper-friends-around-the-world"
+  "confidence": "notion"
  },
  "Bugs Bunny: Lost in Time": {
   "igdb_id": 3053,
-  "name": "Bugs Bunny: Lost in Time",
-  "year": 1999,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/bugs-bunny-lost-in-time"
+  "confidence": "notion"
  },
  "Ticket to Ride": {
   "igdb_id": 267278,
-  "name": "Ticket to Ride",
-  "year": 2023,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/ticket-to-ride--1"
+  "confidence": "notion"
  },
  "The End is Nigh": {
   "igdb_id": 36846,
-  "name": "The End Is Nigh",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-end-is-nigh"
+  "confidence": "notion"
  },
  "Alto’s Odyssey": {
   "igdb_id": 26428,
-  "name": "Alto's Odyssey",
-  "year": 2018,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/altos-odyssey"
+  "confidence": "notion"
  },
  "Rayman Legends": {
   "igdb_id": 1968,
-  "name": "Rayman Legends",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/rayman-legends"
+  "confidence": "notion"
  },
  "Never Alone (Kisima Ingitchuna)": {
   "igdb_id": 7618,
-  "name": "Never Alone: Kisima Ingitchuna",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/never-alone-kisima-ingitchuna"
+  "confidence": "notion"
  },
  "Last Day of June": {
   "igdb_id": 36543,
-  "name": "Last Day of June",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/last-day-of-june"
+  "confidence": "notion"
  },
  "Just Cause 4": {
   "igdb_id": 103261,
-  "name": "Just Cause 4",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/just-cause-4"
+  "confidence": "notion"
  },
  "Hob": {
   "igdb_id": 14763,
-  "name": "Hob",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/hob"
+  "confidence": "notion"
  },
  "Ghostbusters: The Video Game": {
   "igdb_id": 210296,
-  "name": "Ghostbusters: The Video Game",
-  "year": 2009,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/ghostbusters-the-video-game--2"
+  "confidence": "notion"
  },
  "For The King": {
   "igdb_id": 7528,
   "name": "King's Quest VIII: The Mask of Eternity",
   "year": 1998,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity"
+  "url": "https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity",
+  "candidates": [
+   {
+    "igdb_id": 7528,
+    "name": "King's Quest VIII: The Mask of Eternity",
+    "year": 1998,
+    "url": "https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity"
+   },
+   {
+    "igdb_id": 48148,
+    "name": "King of Kings: The Early Years",
+    "year": 1991,
+    "url": "https://www.igdb.com/games/king-of-kings-the-early-years"
+   },
+   {
+    "igdb_id": 325720,
+    "name": "DCS World: A-10C Operation Agile Spear Campaign by Combat King Simulations",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/dcs-world-a-10c-operation-agile-spear-campaign-by-combat-king-simulations"
+   },
+   {
+    "igdb_id": 15429,
+    "name": "The King of Fighters '98",
+    "year": 1998,
+    "url": "https://www.igdb.com/games/the-king-of-fighters-98"
+   },
+   {
+    "igdb_id": 113104,
+    "name": "The King of Fighters XV",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/the-king-of-fighters-xv"
+   }
+  ]
  },
  "Everything": {
   "igdb_id": 27910,
-  "name": "Everything",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/everything"
+  "confidence": "notion"
  },
  "Death Coming": {
   "igdb_id": 77550,
-  "name": "Death Coming",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/death-coming"
+  "confidence": "notion"
  },
  "DARQ": {
   "igdb_id": 68271,
-  "name": "Darq",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/darq"
+  "confidence": "notion"
  },
  "Conarium": {
   "igdb_id": 24856,
-  "name": "Conarium",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/conarium"
+  "confidence": "notion"
  },
  "Carcassonne": {
   "igdb_id": 370250,
-  "name": "Carcassonne",
-  "year": 2012,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/carcassonne--3"
+  "confidence": "notion"
  },
  "Borderlands: The Pre-Sequel": {
   "igdb_id": 6032,
-  "name": "Borderlands: The Pre-Sequel",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/borderlands-the-pre-sequel"
+  "confidence": "notion"
  },
  "Borderlands 3": {
   "igdb_id": 19164,
-  "name": "Borderlands 3",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/borderlands-3"
+  "confidence": "notion"
  },
  "Blair Witch": {
   "igdb_id": 119298,
-  "name": "Blair Witch",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/blair-witch"
+  "confidence": "notion"
  },
  "Aven Colony": {
   "igdb_id": 23212,
-  "name": "Aven Colony",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/aven-colony"
+  "confidence": "notion"
  },
  "AER Memories of Old": {
   "igdb_id": 11560,
-  "name": "AER: Memories of Old",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/aer-memories-of-old"
+  "confidence": "notion"
  },
  "Beyond Blue": {
   "igdb_id": 103373,
-  "name": "Beyond Blue",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/beyond-blue"
+  "confidence": "notion"
  },
  "The Mooseman": {
   "igdb_id": 27358,
-  "name": "The Mooseman",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-mooseman"
+  "confidence": "notion"
  },
  "The Gardens Between": {
   "igdb_id": 171914,
   "name": "Oblivious Garden: Carmina Burana - Oblivious Garden: White Day",
   "year": null,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/oblivious-garden-carmina-burana-oblivious-garden-white-day"
+  "url": "https://www.igdb.com/games/oblivious-garden-carmina-burana-oblivious-garden-white-day",
+  "candidates": [
+   {
+    "igdb_id": 171914,
+    "name": "Oblivious Garden: Carmina Burana - Oblivious Garden: White Day",
+    "year": null,
+    "url": "https://www.igdb.com/games/oblivious-garden-carmina-burana-oblivious-garden-white-day"
+   },
+   {
+    "igdb_id": 121022,
+    "name": "The Sims 4: Romantic Garden Stuff",
+    "year": 2016,
+    "url": "https://www.igdb.com/games/the-sims-4-romantic-garden-stuff"
+   },
+   {
+    "igdb_id": 391495,
+    "name": "The Garden of Garden Gnome",
+    "year": null,
+    "url": "https://www.igdb.com/games/the-garden-of-garden-gnome"
+   },
+   {
+    "igdb_id": 255922,
+    "name": "Gnomes Garden: Life Seeds - Collector's Edition",
+    "year": 2023,
+    "url": "https://www.igdb.com/games/gnomes-garden-life-seeds-collectors-edition--1"
+   },
+   {
+    "igdb_id": 286203,
+    "name": "Garden Life: Garden Party Pack",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/garden-life-garden-party-pack"
+   }
+  ]
  },
  "Peregrin": {
   "igdb_id": 29934,
-  "name": "Peregrin",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/peregrin"
+  "confidence": "notion"
  },
  "PAKO 2": {
   "igdb_id": 29028,
-  "name": "Pako 2",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pako-2"
+  "confidence": "notion"
  },
  "PAKO - Car Chase Simulator": {
   "igdb_id": 30406,
-  "name": "Pako: Car Chase Simulator",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/pako-car-chase-simulator"
+  "confidence": "notion"
  },
  "Only If": {
   "igdb_id": null,
@@ -3025,450 +2509,444 @@
  },
  "Old Man’s Journey": {
   "igdb_id": 21604,
-  "name": "Old Man's Journey",
-  "year": 2017,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/old-mans-journey"
+  "confidence": "notion"
  },
  "Midnight Scenes: The Highway": {
   "igdb_id": 75153,
-  "name": "Midnight Scenes: The Highway",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/midnight-scenes-the-highway"
+  "confidence": "notion"
  },
  "Midnight Scenes Episode 2": {
   "igdb_id": 123647,
   "name": "Midnight Scenes Episode 2: The Goodbye Note",
   "year": 2018,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/midnight-scenes-episode-2-the-goodbye-note"
+  "url": "https://www.igdb.com/games/midnight-scenes-episode-2-the-goodbye-note",
+  "candidates": [
+   {
+    "igdb_id": 123647,
+    "name": "Midnight Scenes Episode 2: The Goodbye Note",
+    "year": 2018,
+    "url": "https://www.igdb.com/games/midnight-scenes-episode-2-the-goodbye-note"
+   }
+  ]
  },
  "King Rabbit - Puzzle": {
   "igdb_id": 111196,
-  "name": "King Rabbit: Puzzle",
-  "year": 2016,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/king-rabbit-puzzle"
+  "confidence": "notion"
  },
  "hocus": {
   "igdb_id": 34072,
-  "name": "Hocus",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/hocus"
+  "confidence": "notion"
  },
  "Gear Up": {
   "igdb_id": 264825,
   "name": "Guilty Gear: Strive - Guilty Gear 25th Anniversary: Special Additional Color Pack",
   "year": 2023,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/guilty-gear-strive-guilty-gear-25th-anniversary-special-additional-color-pack"
+  "url": "https://www.igdb.com/games/guilty-gear-strive-guilty-gear-25th-anniversary-special-additional-color-pack",
+  "candidates": [
+   {
+    "igdb_id": 264825,
+    "name": "Guilty Gear: Strive - Guilty Gear 25th Anniversary: Special Additional Color Pack",
+    "year": 2023,
+    "url": "https://www.igdb.com/games/guilty-gear-strive-guilty-gear-25th-anniversary-special-additional-color-pack"
+   },
+   {
+    "igdb_id": 5600,
+    "name": "Metal Gear: Ghost Babel",
+    "year": 2000,
+    "url": "https://www.igdb.com/games/metal-gear-ghost-babel--1"
+   },
+   {
+    "igdb_id": 133917,
+    "name": "Metal Gear",
+    "year": 1987,
+    "url": "https://www.igdb.com/games/metal-gear--1"
+   },
+   {
+    "igdb_id": 264824,
+    "name": "Guilty Gear: Strive - Guilty Gear 25th Anniversary: Appreciation Color Pack",
+    "year": 2023,
+    "url": "https://www.igdb.com/games/guilty-gear-strive-guilty-gear-25th-anniversary-appreciation-color-pack"
+   },
+   {
+    "igdb_id": 9143,
+    "name": "Guilty Gear X2 #Reload",
+    "year": 2003,
+    "url": "https://www.igdb.com/games/guilty-gear-x2-number-reload"
+   }
+  ]
  },
  "Drawful 2": {
   "igdb_id": 19083,
-  "name": "Drawful 2",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/drawful-2"
+  "confidence": "notion"
  },
  "Dark Echo": {
   "igdb_id": 14197,
-  "name": "Dark Echo",
-  "year": 2015,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/dark-echo"
+  "confidence": "notion"
  },
  "Back to Bed": {
   "igdb_id": 9418,
-  "name": "Back to Bed",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/back-to-bed"
+  "confidence": "notion"
  },
  "The Legend of Zelda: Link’s Awakening DX": {
   "igdb_id": 1027,
-  "name": "The Legend of Zelda: Link's Awakening DX",
-  "year": 1998,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/the-legend-of-zelda-link-s-awakening-dx"
+  "confidence": "notion"
  },
  "Super Mario World": {
   "igdb_id": 1070,
-  "name": "Super Mario World",
-  "year": 1990,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/super-mario-world"
+  "confidence": "notion"
  },
  "Super Mario Kart": {
   "igdb_id": 361131,
   "name": "Mario Kart Tour: Super Mario Kart Tour",
   "year": 2020,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/mario-kart-tour-super-mario-kart-tour"
+  "url": "https://www.igdb.com/games/mario-kart-tour-super-mario-kart-tour",
+  "candidates": [
+   {
+    "igdb_id": 361131,
+    "name": "Mario Kart Tour: Super Mario Kart Tour",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/mario-kart-tour-super-mario-kart-tour"
+   },
+   {
+    "igdb_id": 329252,
+    "name": "Barcode Battler II: Super Mario Kart - Banana",
+    "year": null,
+    "url": "https://www.igdb.com/games/barcode-battler-ii-super-mario-kart-banana"
+   },
+   {
+    "igdb_id": 329246,
+    "name": "Barcode Battler II: Super Mario Kart - Peach",
+    "year": null,
+    "url": "https://www.igdb.com/games/barcode-battler-ii-super-mario-kart-peach"
+   },
+   {
+    "igdb_id": 329271,
+    "name": "Barcode Battler II: Super Mario Kart - Koura. R",
+    "year": null,
+    "url": "https://www.igdb.com/games/barcode-battler-ii-super-mario-kart-koura-r"
+   },
+   {
+    "igdb_id": 198458,
+    "name": "Super Mario Kart: Super Circuit Demake",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/super-mario-kart-super-circuit-demake"
+   }
+  ]
  },
  "Prince of Persia 2: The Shadow and the Flame": {
   "igdb_id": 3164,
-  "name": "Prince of Persia 2: The Shadow and the Flame",
-  "year": 1993,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/prince-of-persia-2-the-shadow-and-the-flame"
+  "confidence": "notion"
  },
  "Prince of Persia": {
   "igdb_id": 284765,
-  "name": "Prince of Persia",
-  "year": 1990,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/prince-of-persia--7"
+  "confidence": "notion"
  },
  "NBA Jam": {
   "igdb_id": 8995,
-  "name": "NBA Jam",
-  "year": 1993,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/nba-jam--1"
+  "confidence": "notion"
  },
  "Final Fantasy III": {
   "igdb_id": 77234,
-  "name": "Final Fantasy III",
-  "year": 1990,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/final-fantasy-iii--1"
+  "confidence": "notion"
  },
  "Final Fantasy II": {
   "igdb_id": 16474,
-  "name": "Final Fantasy II",
-  "year": 1988,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/final-fantasy-ii--1"
+  "confidence": "notion"
  },
  "FIFA: Road to World Cup 98": {
   "igdb_id": 705,
-  "name": "FIFA: Road to World Cup 98",
-  "year": 1997,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98"
+  "confidence": "notion"
  },
  "F-Zero": {
   "igdb_id": 3490,
-  "name": "F-Zero",
-  "year": 1990,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/f-zero"
+  "confidence": "notion"
  },
  "Donkey Kong Country 2: Diddy’s Kong Quest": {
   "igdb_id": 1092,
-  "name": "Donkey Kong Country 2: Diddy's Kong Quest",
-  "year": 1995,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/donkey-kong-country-2-diddy-s-kong-quest"
+  "confidence": "notion"
  },
  "Donkey Kong Country": {
   "igdb_id": 1090,
-  "name": "Donkey Kong Country",
-  "year": 1994,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/donkey-kong-country"
+  "confidence": "notion"
  },
  "Disney’s The Jungle Book": {
   "igdb_id": 204616,
-  "name": "Disney's The Jungle Book",
-  "year": 1994,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/disneys-the-jungle-book--4"
+  "confidence": "notion"
  },
  "Disney’s Aladdin": {
   "igdb_id": 198669,
-  "name": "Disney's Aladdin",
-  "year": 1993,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/disneys-aladdin--5"
+  "confidence": "notion"
  },
  "Championship Soccer ’94": {
   "igdb_id": 165410,
-  "name": "Championship Soccer '94",
-  "year": 1993,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/championship-soccer-94"
+  "confidence": "notion"
  },
  "Castlevania: Dracula X": {
   "igdb_id": 16476,
-  "name": "Castlevania: Dracula X",
-  "year": 1995,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/castlevania-dracula-x"
+  "confidence": "notion"
  },
  "The Witness": {
   "igdb_id": 5601,
-  "name": "The Witness",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-witness"
+  "confidence": "notion"
  },
  "The Silent Age": {
   "igdb_id": 11444,
-  "name": "The Silent Age",
-  "year": 2013,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/the-silent-age"
+  "confidence": "notion"
  },
  "The Captain": {
   "igdb_id": 21718,
   "name": "Marvel Pinball: Captain America",
   "year": 2011,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/marvel-pinball-captain-america"
+  "url": "https://www.igdb.com/games/marvel-pinball-captain-america",
+  "candidates": [
+   {
+    "igdb_id": 21718,
+    "name": "Marvel Pinball: Captain America",
+    "year": 2011,
+    "url": "https://www.igdb.com/games/marvel-pinball-captain-america"
+   },
+   {
+    "igdb_id": 23807,
+    "name": "Captain America: The Winter Soldier",
+    "year": 2014,
+    "url": "https://www.igdb.com/games/captain-america-the-winter-soldier"
+   },
+   {
+    "igdb_id": 72710,
+    "name": "Fox's Peter Pan & The Pirates: The Revenge of Captain Hook",
+    "year": 1991,
+    "url": "https://www.igdb.com/games/foxs-peter-pan-and-the-pirates-the-revenge-of-captain-hook"
+   },
+   {
+    "igdb_id": 38340,
+    "name": "Captain Tsubasa III: Koutei no Chousen",
+    "year": 1992,
+    "url": "https://www.igdb.com/games/captain-tsubasa-iii-koutei-no-chousen"
+   },
+   {
+    "igdb_id": 136381,
+    "name": "Captain Toad: Treasure Tracker + Special Episode",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/captain-toad-treasure-tracker-plus-special-episode"
+   }
+  ]
  },
  "Stories Untold": {
   "igdb_id": 27094,
-  "name": "Stories Untold",
-  "year": 2017,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/stories-untold"
+  "confidence": "notion"
  },
  "Mutazione": {
   "igdb_id": 64957,
-  "name": "Mutazione",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/mutazione"
+  "confidence": "notion"
  },
  "Kingdom: New Lands": {
   "igdb_id": 24881,
-  "name": "Kingdom: New Lands",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/kingdom-new-lands"
+  "confidence": "notion"
  },
  "INSIDE": {
   "igdb_id": 7342,
-  "name": "Inside",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/inside"
+  "confidence": "notion"
  },
  "Gone Home": {
   "igdb_id": 1906,
-  "name": "Gone Home",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/gone-home"
+  "confidence": "notion"
  },
  "Fortnite": {
   "igdb_id": 231090,
-  "name": "Fortnite",
-  "year": 2018,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/fortnite--2"
+  "confidence": "notion"
  },
  "Delores: A Thimbleweed Park Mini-Adventure": {
   "igdb_id": 134408,
-  "name": "Delores: A Thimbleweed Park Mini-Adventure",
-  "year": 2020,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/delores-a-thimbleweed-park-mini-adventure"
+  "confidence": "notion"
  },
  "Transistor": {
   "igdb_id": 3022,
-  "name": "Transistor",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/transistor"
+  "confidence": "notion"
  },
  "Jotun": {
   "igdb_id": 14147,
-  "name": "Jotun: Valhalla Edition",
-  "year": 2015,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/jotun-valhalla-edition--2"
+  "confidence": "notion"
  },
  "Into The Breach": {
   "igdb_id": 27117,
-  "name": "Into the Breach",
-  "year": 2018,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/into-the-breach"
+  "confidence": "notion"
  },
  "Anodyne 2: Return to Dust": {
   "igdb_id": 104890,
-  "name": "Anodyne 2: Return to Dust",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/anodyne-2-return-to-dust"
+  "confidence": "notion"
  },
  "Among the Sleep": {
   "igdb_id": 7642,
-  "name": "Among the Sleep",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/among-the-sleep"
+  "confidence": "notion"
  },
  "Amnesia: The Dark Descent": {
   "igdb_id": 111,
-  "name": "Amnesia: The Dark Descent",
-  "year": 2010,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/amnesia-the-dark-descent"
+  "confidence": "notion"
  },
  "Amnesia: A Machine for Pigs": {
   "igdb_id": 1882,
-  "name": "Amnesia: A Machine for Pigs",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/amnesia-a-machine-for-pigs"
+  "confidence": "notion"
  },
  "Sword & Sworcery": {
   "igdb_id": 2991,
-  "name": "Superbrothers: Sword & Sworcery EP",
-  "year": 2011,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/superbrothers-sword-sworcery-ep"
+  "confidence": "notion"
  },
  "Datura": {
   "igdb_id": 14527,
-  "name": "Datura",
-  "year": 2012,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/datura"
+  "confidence": "notion"
  },
  "Oddworld: Abe’s Exoddus": {
   "igdb_id": 1000,
-  "name": "Oddworld: Abe's Exoddus",
-  "year": 1998,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/oddworld-abe-s-exoddus"
+  "confidence": "notion"
  },
  "Worse Than Death": {
   "igdb_id": 115447,
-  "name": "Worse Than Death",
-  "year": 2019,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/worse-than-death"
+  "confidence": "notion"
  },
  "Worms World Party": {
   "igdb_id": 6294,
-  "name": "Worms World Party",
-  "year": 2001,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/worms-world-party"
+  "confidence": "notion"
  },
  "Another World": {
   "igdb_id": 224180,
   "name": "Another_World",
   "year": 2020,
   "confidence": "media",
-  "url": "https://www.igdb.com/games/another-world--2"
+  "url": "https://www.igdb.com/games/another-world--2",
+  "candidates": [
+   {
+    "igdb_id": 224180,
+    "name": "Another_World",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/another-world--2"
+   },
+   {
+    "igdb_id": 176847,
+    "name": "Another World",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/another-world--1"
+   },
+   {
+    "igdb_id": 343437,
+    "name": "Another World",
+    "year": 2005,
+    "url": "https://www.igdb.com/games/another-world--5"
+   },
+   {
+    "igdb_id": 283618,
+    "name": "Another World",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/another-world--4"
+   },
+   {
+    "igdb_id": 343435,
+    "name": "Another World",
+    "year": 2013,
+    "url": "https://www.igdb.com/games/another-world"
+   }
+  ]
  },
  "WARP": {
   "igdb_id": 2347,
-  "name": "Warp",
-  "year": 2012,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/warp"
+  "confidence": "notion"
  },
  "Stealth Inc 2: A Game of Clones": {
   "igdb_id": 17959,
-  "name": "Stealth Inc 2: A Game of Clones",
-  "year": 2014,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/stealth-inc-2-a-game-of-clones"
+  "confidence": "notion"
  },
  "Oddworld: Abe’s Oddysee": {
   "igdb_id": 999,
-  "name": "Oddworld: Abe's Oddysee",
-  "year": 1997,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/oddworld-abe-s-oddysee"
+  "confidence": "notion"
  },
  "Stealth Inc: A Clone in the Dark": {
   "igdb_id": 20016,
-  "name": "Stealth Inc: A Clone in the Dark",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/stealth-inc-a-clone-in-the-dark"
+  "confidence": "notion"
  },
  "Oxenfree": {
   "igdb_id": 14587,
-  "name": "Oxenfree",
-  "year": 2016,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/oxenfree"
+  "confidence": "notion"
  },
  "WipEout HD": {
   "igdb_id": 1544,
-  "name": "Wipeout HD",
-  "year": 2008,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/wipeout-hd"
+  "confidence": "notion"
  },
  "Journey": {
   "igdb_id": 137294,
   "name": "The Sims 4: Journey to Batuu",
   "year": 2020,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/the-sims-4-journey-to-batuu"
+  "url": "https://www.igdb.com/games/the-sims-4-journey-to-batuu",
+  "candidates": [
+   {
+    "igdb_id": 137294,
+    "name": "The Sims 4: Journey to Batuu",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/the-sims-4-journey-to-batuu"
+   },
+   {
+    "igdb_id": 27959,
+    "name": "Shin Megami Tensei: Strange Journey Redux",
+    "year": 2017,
+    "url": "https://www.igdb.com/games/shin-megami-tensei-strange-journey-redux"
+   },
+   {
+    "igdb_id": 286114,
+    "name": "AFK Journey",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/afk-journey"
+   },
+   {
+    "igdb_id": 198467,
+    "name": "Journey to the West: A Super Mario Bros. ROM Hack",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/journey-to-the-west-a-super-mario-bros-rom-hack"
+   },
+   {
+    "igdb_id": 28125,
+    "name": "Layton's Mystery Journey: Katrielle and the Millionaire's Conspiracy",
+    "year": 2017,
+    "url": "https://www.igdb.com/games/laytons-mystery-journey-katrielle-and-the-millionaires-conspiracy"
+   }
+  ]
  },
  "Limbo": {
   "igdb_id": 1331,
-  "name": "Limbo",
-  "year": 2010,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/limbo"
+  "confidence": "notion"
  },
  "LittleBigPlanet": {
   "igdb_id": 1058,
-  "name": "LittleBigPlanet",
-  "year": 2008,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/littlebigplanet"
+  "confidence": "notion"
  },
  "FIFA 13": {
   "igdb_id": 240397,
-  "name": "FIFA 13",
-  "year": 2012,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/fifa-13--4"
+  "confidence": "notion"
  },
  "FIFA 2000": {
   "igdb_id": 229742,
-  "name": "FIFA 2000",
-  "year": 1999,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/fifa-2000"
+  "confidence": "notion"
  },
  "Guacamelee!": {
   "igdb_id": 4838,
-  "name": "Guacamelee!",
-  "year": 2013,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/guacamelee"
+  "confidence": "notion"
  },
  "Far Cry 3": {
   "igdb_id": 529,
-  "name": "Far Cry 3",
-  "year": 2012,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/far-cry-3"
+  "confidence": "notion"
  },
  "FEZ": {
   "igdb_id": 1991,
-  "name": "Fez",
-  "year": 2012,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/fez"
+  "confidence": "notion"
  },
  "Wild Arms": {
   "igdb_id": 1677,
-  "name": "Wild Arms",
-  "year": 1996,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/wild-arms"
+  "confidence": "notion"
  },
  "Red Dead Redemption": {
   "igdb_id": 434,
-  "name": "Red Dead Redemption",
-  "year": 2010,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/red-dead-redemption"
+  "confidence": "notion"
  }
 }

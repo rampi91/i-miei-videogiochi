@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:17:31+00:00",
+ "updated": "2026-11-28T13:35:58+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -71,9 +71,9 @@
    "Ambientazione": "Montagna / escursionismo",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 116753,
    "igdb_id": 116753,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "A Short Hike",
     "url": "https://www.igdb.com/games/a-short-hike",
@@ -158,9 +158,9 @@
    "Ambientazione": "Oceano / mondo sottomarino",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 7352,
    "igdb_id": 7352,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Abzu",
     "url": "https://www.igdb.com/games/abzu",
@@ -244,9 +244,9 @@
    "Ambientazione": "Fantasy / isole fluttuanti",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 11560,
    "igdb_id": 11560,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "AER: Memories of Old",
     "url": "https://www.igdb.com/games/aer-memories-of-old",
@@ -306,9 +306,9 @@
    "Ambientazione": "Post-apocalittico / natura / spiriti animali",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 228524,
    "igdb_id": 228524,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "After Us",
     "url": "https://www.igdb.com/games/after-us",
@@ -364,9 +364,9 @@
    "Ambientazione": "Medioevo / storico",
    "Saga": null,
    "Anno": 1999,
-   "ID IGDB": null,
+   "ID IGDB": 327,
    "igdb_id": 327,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Age of Empires II: The Age of Kings",
     "url": "https://www.igdb.com/games/age-of-empires-ii-the-age-of-kings",
@@ -424,9 +424,9 @@
    "Ambientazione": "Isola mediterranea / natura / ambientalismo",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 135919,
    "igdb_id": 135919,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Alba: A Wildlife Adventure",
     "url": "https://www.igdb.com/games/alba-a-wildlife-adventure",
@@ -484,9 +484,9 @@
    "Ambientazione": "Fantascienza comica / alieni",
    "Saga": null,
    "Anno": 2004,
-   "ID IGDB": null,
+   "ID IGDB": 2690,
    "igdb_id": 2690,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Alien Hominid",
     "url": "https://www.igdb.com/games/alien-hominid",
@@ -546,9 +546,9 @@
     "Alto"
    ],
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 18130,
    "igdb_id": 18130,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Alto's Adventure",
     "url": "https://www.igdb.com/games/altos-adventure",
@@ -609,9 +609,9 @@
     "Alto"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 26428,
    "igdb_id": 26428,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Alto's Odyssey",
     "url": "https://www.igdb.com/games/altos-odyssey",
@@ -669,9 +669,9 @@
    "Ambientazione": "Cristalli / ghiaccio",
    "Saga": null,
    "Anno": 2011,
-   "ID IGDB": null,
+   "ID IGDB": 65493,
    "igdb_id": 65493,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Amazing Breaker",
     "url": "https://www.igdb.com/games/amazing-breaker",
@@ -730,9 +730,9 @@
     "Amnesia"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 1882,
    "igdb_id": 1882,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Amnesia: A Machine for Pigs",
     "url": "https://www.igdb.com/games/amnesia-a-machine-for-pigs",
@@ -794,9 +794,9 @@
     "Amnesia"
    ],
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 131785,
    "igdb_id": 131785,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Amnesia: Rebirth",
     "url": "https://www.igdb.com/games/amnesia-rebirth",
@@ -857,9 +857,9 @@
     "Amnesia"
    ],
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 228258,
    "igdb_id": 228258,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Amnesia: The Bunker",
     "url": "https://www.igdb.com/games/amnesia-the-bunker",
@@ -920,9 +920,9 @@
     "Amnesia"
    ],
    "Anno": 2010,
-   "ID IGDB": null,
+   "ID IGDB": 111,
    "igdb_id": 111,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Amnesia: The Dark Descent",
     "url": "https://www.igdb.com/games/amnesia-the-dark-descent",
@@ -981,9 +981,9 @@
    "Ambientazione": "Horror psicologico / infanzia",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 7642,
    "igdb_id": 7642,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Among the Sleep",
     "url": "https://www.igdb.com/games/among-the-sleep",
@@ -1045,9 +1045,9 @@
    "Ambientazione": "Foresta / cozy / sopravvivenza",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 106279,
    "igdb_id": 106279,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Among Trees",
     "url": "https://www.igdb.com/games/among-trees",
@@ -1105,9 +1105,9 @@
    "Ambientazione": "Surreale / onirico",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 104890,
    "igdb_id": 104890,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Anodyne 2: Return to Dust",
     "url": "https://www.igdb.com/games/anodyne-2-return-to-dust",
@@ -1169,9 +1169,9 @@
    "Ambientazione": "Horror psicologico / struttura isolata / turno di notte",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 409646,
    "igdb_id": 409646,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Anomaly Inspector Simulator",
     "url": "https://www.igdb.com/games/anomaly-inspector-simulator",
@@ -1297,9 +1297,9 @@
     "ARC Raiders"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 185258,
    "igdb_id": 185258,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "ARC Raiders",
     "url": "https://www.igdb.com/games/arc-raiders",
@@ -1385,9 +1385,9 @@
    "Ambientazione": "PlayStation / robot / spazio",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 303811,
    "igdb_id": 303811,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Astro Bot",
     "url": "https://www.igdb.com/games/astro-bot",
@@ -1443,9 +1443,9 @@
    "Ambientazione": "Fantascienza / mondo PlayStation",
    "Saga": null,
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 134597,
    "igdb_id": 134597,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Astro's Playroom",
     "url": "https://www.igdb.com/games/astros-playroom",
@@ -1507,9 +1507,9 @@
    "Ambientazione": "Pandora / fantascienza / Na'vi",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 152202,
    "igdb_id": 152202,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Avatar: Frontiers of Pandora",
     "url": "https://www.igdb.com/games/avatar-frontiers-of-pandora",
@@ -1568,9 +1568,9 @@
    "Ambientazione": "Pianeta alieno / colonizzazione",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 23212,
    "igdb_id": 23212,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Aven Colony",
     "url": "https://www.igdb.com/games/aven-colony",
@@ -1628,9 +1628,9 @@
    "Ambientazione": "Surreale / onirico",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 9418,
    "igdb_id": 9418,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Back to Bed",
     "url": "https://www.igdb.com/games/back-to-bed",
@@ -1689,9 +1689,9 @@
    "Ambientazione": "Anni ’80 / viaggio nel tempo",
    "Saga": null,
    "Anno": 2010,
-   "ID IGDB": null,
+   "ID IGDB": 3232,
    "igdb_id": 3232,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Back to the Future: The Game",
     "url": "https://www.igdb.com/games/back-to-the-future-the-game",
@@ -1751,9 +1751,9 @@
    "Ambientazione": "Medioevo vichingo / isole",
    "Saga": null,
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 78550,
    "igdb_id": 78550,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Bad North",
     "url": "https://www.igdb.com/games/bad-north",
@@ -1841,9 +1841,9 @@
     "Banana Kong"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 63881,
    "igdb_id": 63881,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Banana Kong",
     "url": "https://www.igdb.com/games/banana-kong",
@@ -1903,9 +1903,9 @@
     "Batman: The Telltale Series"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 14746,
    "igdb_id": 14746,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Batman: The Telltale Series",
     "url": "https://www.igdb.com/games/batman-the-telltale-series",
@@ -2071,9 +2071,9 @@
     "Beholder"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 24905,
    "igdb_id": 24905,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Beholder",
     "url": "https://www.igdb.com/games/beholder",
@@ -2177,9 +2177,9 @@
    "Ambientazione": "Oceano / divulgazione scientifica",
    "Saga": null,
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 103373,
    "igdb_id": 103373,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Beyond Blue",
     "url": "https://www.igdb.com/games/beyond-blue",
@@ -2281,9 +2281,9 @@
    "Ambientazione": "Post-apocalittico / cyberpunk / città murata",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 249901,
    "igdb_id": 249901,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Beyond the Plastic Wall",
     "url": "https://www.igdb.com/games/beyond-the-plastic-wall",
@@ -2342,9 +2342,9 @@
     "BioShock"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 214791,
    "igdb_id": 214791,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "BioShock",
     "url": "https://www.igdb.com/games/bioshock--3",
@@ -2410,9 +2410,9 @@
     "BioShock"
    ],
    "Anno": 2010,
-   "ID IGDB": null,
+   "ID IGDB": 21,
    "igdb_id": 21,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "BioShock 2",
     "url": "https://www.igdb.com/games/bioshock-2",
@@ -2475,9 +2475,9 @@
     "BioShock"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 538,
    "igdb_id": 538,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "BioShock Infinite",
     "url": "https://www.igdb.com/games/bioshock-infinite",
@@ -2535,9 +2535,9 @@
    "Ambientazione": "Città moderna / pixel art",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 174681,
    "igdb_id": 174681,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Bit City",
     "url": "https://www.igdb.com/games/bit-city",
@@ -2594,9 +2594,9 @@
    "Ambientazione": "Folklore slavo / magia / Russia rurale",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 121894,
    "igdb_id": 121894,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Black Book",
     "url": "https://www.igdb.com/games/black-book",
@@ -2655,9 +2655,9 @@
    "Ambientazione": "Horror / foresta / Burkittsville",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 119298,
    "igdb_id": 119298,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Blair Witch",
     "url": "https://www.igdb.com/games/blair-witch",
@@ -2721,9 +2721,9 @@
     "Borderlands"
    ],
    "Anno": 2009,
-   "ID IGDB": null,
+   "ID IGDB": 498,
    "igdb_id": 498,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Borderlands",
     "url": "https://www.igdb.com/games/borderlands",
@@ -2786,9 +2786,9 @@
     "Borderlands"
    ],
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 1011,
    "igdb_id": 1011,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Borderlands 2",
     "url": "https://www.igdb.com/games/borderlands-2",
@@ -2851,9 +2851,9 @@
     "Borderlands"
    ],
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 19164,
    "igdb_id": 19164,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Borderlands 3",
     "url": "https://www.igdb.com/games/borderlands-3",
@@ -2917,9 +2917,9 @@
     "Borderlands"
    ],
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 6032,
    "igdb_id": 6032,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Borderlands: The Pre-Sequel",
     "url": "https://www.igdb.com/games/borderlands-the-pre-sequel",
@@ -2976,9 +2976,9 @@
    "Ambientazione": "Villa lussuosa / ladro leggendario",
    "Saga": null,
    "Anno": 2024,
-   "ID IGDB": null,
+   "ID IGDB": 219729,
    "igdb_id": 219729,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Boxes: Lost Fragments",
     "url": "https://www.igdb.com/games/boxes-lost-fragments",
@@ -3037,9 +3037,9 @@
    "Ambientazione": "Tempo / principessa / pittorico",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 2853,
    "igdb_id": 2853,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Braid",
     "url": "https://www.igdb.com/games/braid",
@@ -3100,9 +3100,9 @@
    "Ambientazione": "Mitologia / arena",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 10233,
    "igdb_id": 10233,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Brawlhalla",
     "url": "https://www.igdb.com/games/brawlhalla",
@@ -3162,9 +3162,9 @@
    "Ambientazione": "Spazio / umoristico",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 89326,
    "igdb_id": 89326,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Breathedge",
     "url": "https://www.igdb.com/games/breathedge",
@@ -3223,9 +3223,9 @@
    "Ambientazione": "Fantascienza / universo / animaletto alieno rapito",
    "Saga": null,
    "Anno": 2025,
-   "ID IGDB": null,
+   "ID IGDB": 87031,
    "igdb_id": 87031,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Bring You Home",
     "url": "https://www.igdb.com/games/bring-you-home",
@@ -3284,9 +3284,9 @@
    "Ambientazione": "Fantascienza distopica",
    "Saga": null,
    "Anno": 2011,
-   "ID IGDB": null,
+   "ID IGDB": 502,
    "igdb_id": 502,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Brink",
     "url": "https://www.igdb.com/games/brink",
@@ -3347,9 +3347,9 @@
    "Ambientazione": "Fantasy / fiaba nordica",
    "Saga": null,
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 1334,
    "igdb_id": 1334,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Brothers: A Tale of Two Sons",
     "url": "https://www.igdb.com/games/brothers-a-tale-of-two-sons",
@@ -3407,9 +3407,9 @@
    "Ambientazione": "Cartoon / viaggio nel tempo",
    "Saga": null,
    "Anno": 1999,
-   "ID IGDB": null,
+   "ID IGDB": 3053,
    "igdb_id": 3053,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Bugs Bunny: Lost in Time",
     "url": "https://www.igdb.com/games/bugs-bunny-lost-in-time",
@@ -3466,9 +3466,9 @@
    "Ambientazione": "Horror / villa / pixel art",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 47991,
    "igdb_id": 47991,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Burn It Down",
     "url": "https://www.igdb.com/games/burn-it-down",
@@ -3525,9 +3525,9 @@
    "Ambientazione": "Isola del Pacifico / horror cosmico anni ’30",
    "Saga": null,
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 133306,
    "igdb_id": 133306,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Call of the Sea",
     "url": "https://www.igdb.com/games/call-of-the-sea",
@@ -3588,9 +3588,9 @@
    "Ambientazione": "Medioevo / gioco da tavolo",
    "Saga": null,
    "Anno": 2002,
-   "ID IGDB": null,
+   "ID IGDB": 370250,
    "igdb_id": 370250,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Carcassonne",
     "url": "https://www.igdb.com/games/carcassonne--3",
@@ -3646,9 +3646,9 @@
    "Ambientazione": "Vita quotidiana / lavoro / venditori ambulanti",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 252496,
    "igdb_id": 252496,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cart Life",
     "url": "https://www.igdb.com/games/cart-life--1",
@@ -3700,9 +3700,9 @@
    "Ambientazione": null,
    "Saga": null,
    "Anno": 2000,
-   "ID IGDB": null,
+   "ID IGDB": 44956,
    "igdb_id": 44956,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Casper: Friends Around the World",
     "url": "https://www.igdb.com/games/casper-friends-around-the-world",
@@ -3763,9 +3763,9 @@
     "Castlevania"
    ],
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 116138,
    "igdb_id": 116138,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Castlevania Anniversary Collection",
     "url": "https://www.igdb.com/games/castlevania-anniversary-collection",
@@ -3826,9 +3826,9 @@
     "Castlevania"
    ],
    "Anno": 1995,
-   "ID IGDB": null,
+   "ID IGDB": 16476,
    "igdb_id": 16476,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Castlevania: Dracula X",
     "url": "https://www.igdb.com/games/castlevania-dracula-x",
@@ -3887,9 +3887,9 @@
    "Ambientazione": "Fantasy / isola fluttuante",
    "Saga": null,
    "Anno": 2004,
-   "ID IGDB": null,
+   "ID IGDB": 339021,
    "igdb_id": 339021,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cave Story",
     "url": "https://www.igdb.com/games/cave-story--1",
@@ -3947,9 +3947,9 @@
    "Ambientazione": "Montagna / introspezione",
    "Saga": null,
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 26226,
    "igdb_id": 26226,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Celeste",
     "url": "https://www.igdb.com/games/celeste",
@@ -4034,9 +4034,9 @@
    "Ambientazione": "Calcio anni ’90",
    "Saga": null,
    "Anno": 1994,
-   "ID IGDB": null,
+   "ID IGDB": 165410,
    "igdb_id": 165410,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Championship Soccer '94",
     "url": "https://www.igdb.com/games/championship-soccer-94",
@@ -4098,9 +4098,9 @@
    "Ambientazione": "Scacchi",
    "Saga": null,
    "Anno": 2009,
-   "ID IGDB": null,
+   "ID IGDB": 121957,
    "igdb_id": 121957,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Chess.com",
     "url": "https://www.igdb.com/games/chess-dot-com",
@@ -4159,9 +4159,9 @@
    "Ambientazione": "Scacchi",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 31561,
    "igdb_id": 31561,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Chess Ultra",
     "url": "https://www.igdb.com/games/chess-ultra",
@@ -4221,9 +4221,9 @@
    "Ambientazione": "Surreale / cartoon",
    "Saga": null,
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 57263,
    "igdb_id": 57263,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Chuchel",
     "url": "https://www.igdb.com/games/chuchel",
@@ -4282,9 +4282,9 @@
    "Ambientazione": "Fantasy / mille e una notte",
    "Saga": null,
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 44122,
    "igdb_id": 44122,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "City of Brass",
     "url": "https://www.igdb.com/games/city-of-brass",
@@ -4343,9 +4343,9 @@
    "Ambientazione": "Mondi dentro mondi / alieno / insetti",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 204627,
    "igdb_id": 204627,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cocoon",
     "url": "https://www.igdb.com/games/cocoon",
@@ -4402,9 +4402,9 @@
    "Ambientazione": "Horror cosmico / Antartide",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 24856,
    "igdb_id": 24856,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Conarium",
     "url": "https://www.igdb.com/games/conarium",
@@ -4464,9 +4464,9 @@
     "Control"
    ],
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 89823,
    "igdb_id": 89823,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Galaxy Control: Arena Station",
     "url": "https://www.igdb.com/games/galaxy-control-arena-station",
@@ -4529,9 +4529,9 @@
     "Control"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 225582,
    "igdb_id": 225582,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Control Resonant",
     "url": "https://www.igdb.com/games/control-resonant--1",
@@ -4617,9 +4617,9 @@
    "Ambientazione": "Isola / fantasmi / rilassante",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 144800,
    "igdb_id": 144800,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cozy Grove",
     "url": "https://www.igdb.com/games/cozy-grove",
@@ -4679,9 +4679,9 @@
     "Crash Bandicoot"
    ],
    "Anno": 1996,
-   "ID IGDB": null,
+   "ID IGDB": 1185,
    "igdb_id": 1185,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Crash Bandicoot",
     "url": "https://www.igdb.com/games/crash-bandicoot",
@@ -4741,9 +4741,9 @@
     "Crash Bandicoot"
    ],
    "Anno": 1998,
-   "ID IGDB": null,
+   "ID IGDB": 1187,
    "igdb_id": 1187,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Crash Bandicoot: Warped",
     "url": "https://www.igdb.com/games/crash-bandicoot-warped",
@@ -4803,9 +4803,9 @@
     "Crash Bandicoot"
    ],
    "Anno": 1999,
-   "ID IGDB": null,
+   "ID IGDB": 1192,
    "igdb_id": 1192,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Crash Team Racing",
     "url": "https://www.igdb.com/games/crash-team-racing",
@@ -4861,9 +4861,9 @@
    "Ambientazione": null,
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 397809,
    "igdb_id": 397809,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Crop",
     "url": "https://www.igdb.com/games/crop",
@@ -4922,9 +4922,9 @@
     "Cube Escape"
    ],
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 75125,
    "igdb_id": 75125,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cube Escape: Arles",
     "url": "https://www.igdb.com/games/cube-escape-arles",
@@ -4985,9 +4985,9 @@
     "Cube Escape"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 75129,
    "igdb_id": 75129,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cube Escape: Birthday",
     "url": "https://www.igdb.com/games/cube-escape-birthday",
@@ -5048,9 +5048,9 @@
     "Cube Escape"
    ],
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 75127,
    "igdb_id": 75127,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cube Escape: Case 23",
     "url": "https://www.igdb.com/games/cube-escape-case-23",
@@ -5111,9 +5111,9 @@
     "Cube Escape"
    ],
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 75126,
    "igdb_id": 75126,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cube Escape: Harvey's Box",
     "url": "https://www.igdb.com/games/cube-escape-harveys-box",
@@ -5174,9 +5174,9 @@
     "Cube Escape"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 100667,
    "igdb_id": 100667,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cube Escape: Paradox",
     "url": "https://www.igdb.com/games/cube-escape-paradox",
@@ -5237,9 +5237,9 @@
     "Cube Escape"
    ],
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 75092,
    "igdb_id": 75092,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cube Escape: Seasons",
     "url": "https://www.igdb.com/games/cube-escape-seasons",
@@ -5300,9 +5300,9 @@
     "Cube Escape"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 75131,
    "igdb_id": 75131,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cube Escape: The Cave",
     "url": "https://www.igdb.com/games/cube-escape-the-cave",
@@ -5363,9 +5363,9 @@
     "Cube Escape"
    ],
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 75124,
    "igdb_id": 75124,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cube Escape: The Lake",
     "url": "https://www.igdb.com/games/cube-escape-the-lake",
@@ -5426,9 +5426,9 @@
     "Cube Escape"
    ],
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 75128,
    "igdb_id": 75128,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cube Escape: The Mill",
     "url": "https://www.igdb.com/games/cube-escape-the-mill",
@@ -5489,9 +5489,9 @@
     "Cube Escape"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 75130,
    "igdb_id": 75130,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cube Escape: Theatre",
     "url": "https://www.igdb.com/games/cube-escape-theatre",
@@ -5551,9 +5551,9 @@
    "Ambientazione": "Culto / occulto / agnello / cartoon",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 165351,
    "igdb_id": 165351,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cult of the Lamb",
     "url": "https://www.igdb.com/games/cult-of-the-lamb",
@@ -5613,9 +5613,9 @@
    "Ambientazione": "Cyberpunk / fantascienza urbana",
    "Saga": null,
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 1877,
    "igdb_id": 1877,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cyberpunk 2077",
     "url": "https://www.igdb.com/games/cyberpunk-2077",
@@ -5678,9 +5678,9 @@
     "Dakar"
    ],
    "Anno": 2022,
-   "ID IGDB": null,
+   "ID IGDB": 202590,
    "igdb_id": 202590,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Dakar Desert Rally",
     "url": "https://www.igdb.com/games/dakar-desert-rally",
@@ -5739,9 +5739,9 @@
    "Ambientazione": "Horror / buio",
    "Saga": null,
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 14197,
    "igdb_id": 14197,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Dark Echo",
     "url": "https://www.igdb.com/games/dark-echo",
@@ -5800,9 +5800,9 @@
    "Ambientazione": "Horror / foresta polacca",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 17032,
    "igdb_id": 17032,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Darkwood",
     "url": "https://www.igdb.com/games/darkwood",
@@ -5862,9 +5862,9 @@
    "Ambientazione": "Horror psicologico / sogni lucidi",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 68271,
    "igdb_id": 68271,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Darq",
     "url": "https://www.igdb.com/games/darq",
@@ -5924,9 +5924,9 @@
    "Ambientazione": "Surreale / onirico",
    "Saga": null,
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 14527,
    "igdb_id": 14527,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Datura",
     "url": "https://www.igdb.com/games/datura",
@@ -5985,9 +5985,9 @@
    "Ambientazione": "Dark fantasy / castello / pixel art",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 351296,
    "igdb_id": 351296,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Dead Cells+",
     "url": "https://www.igdb.com/games/dead-cells-plus",
@@ -6046,9 +6046,9 @@
    "Ambientazione": "Horror / Scozia anni '90 / videocassette VHS / cinema",
    "Saga": null,
    "Anno": 2025,
-   "ID IGDB": null,
+   "ID IGDB": 340143,
    "igdb_id": 340143,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Dead Format",
     "url": "https://www.igdb.com/games/dead-format",
@@ -6109,9 +6109,9 @@
     "Dead Island"
    ],
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 7329,
    "igdb_id": 7329,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Dead Island 2",
     "url": "https://www.igdb.com/games/dead-island-2",
@@ -6175,9 +6175,9 @@
     "Dead Island"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 1833,
    "igdb_id": 1833,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Dead Island: Riptide",
     "url": "https://www.igdb.com/games/dead-island-riptide",
@@ -6238,9 +6238,9 @@
    "Ambientazione": "Umorismo nero / morte",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 77550,
    "igdb_id": 77550,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Death Coming",
     "url": "https://www.igdb.com/games/death-coming",
@@ -6303,9 +6303,9 @@
     "Death Stranding"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 19564,
    "igdb_id": 19564,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Death Stranding",
     "url": "https://www.igdb.com/games/death-stranding",
@@ -6425,9 +6425,9 @@
     "Death Stranding"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 228530,
    "igdb_id": 228530,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Death Stranding 2: On the Beach",
     "url": "https://www.igdb.com/games/death-stranding-2-on-the-beach",
@@ -6514,9 +6514,9 @@
    "Ambientazione": "Anni ’80 / commedia / mistero",
    "Saga": null,
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 134408,
    "igdb_id": 134408,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Delores: A Thimbleweed Park Mini-Adventure",
     "url": "https://www.igdb.com/games/delores-a-thimbleweed-park-mini-adventure",
@@ -6582,9 +6582,9 @@
     "Destiny"
    ],
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 1939,
    "igdb_id": 1939,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Destiny",
     "url": "https://www.igdb.com/games/destiny",
@@ -6649,9 +6649,9 @@
     "Destiny"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 25657,
    "igdb_id": 25657,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Destiny 2",
     "url": "https://www.igdb.com/games/destiny-2",
@@ -6713,9 +6713,9 @@
    "Ambientazione": "Horror / dinosauri / fantascienza",
    "Saga": null,
    "Anno": 1999,
-   "ID IGDB": null,
+   "ID IGDB": 3027,
    "igdb_id": 3027,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Dino Crisis",
     "url": "https://www.igdb.com/games/dino-crisis",
@@ -6776,9 +6776,9 @@
     "Directive 8020"
    ],
    "Anno": 2026,
-   "ID IGDB": null,
+   "ID IGDB": 237780,
    "igdb_id": 237780,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Directive 8020",
     "url": "https://www.igdb.com/games/directive-8020",
@@ -7011,9 +7011,9 @@
    "Ambientazione": "Kart racing / Disney",
    "Saga": null,
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 191402,
    "igdb_id": 191402,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Disney Speedstorm",
     "url": "https://www.igdb.com/games/disney-speedstorm",
@@ -7072,9 +7072,9 @@
    "Ambientazione": "Mille e una notte / Disney",
    "Saga": null,
    "Anno": 1993,
-   "ID IGDB": null,
+   "ID IGDB": 198669,
    "igdb_id": 198669,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Disney's Aladdin",
     "url": "https://www.igdb.com/games/disneys-aladdin--5",
@@ -7132,9 +7132,9 @@
    "Ambientazione": "Giungla / Disney",
    "Saga": null,
    "Anno": 1993,
-   "ID IGDB": null,
+   "ID IGDB": 204616,
    "igdb_id": 204616,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Disney's The Jungle Book",
     "url": "https://www.igdb.com/games/disneys-the-jungle-book--4",
@@ -7194,9 +7194,9 @@
     "Donkey Kong"
    ],
    "Anno": 1994,
-   "ID IGDB": null,
+   "ID IGDB": 1090,
    "igdb_id": 1090,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Donkey Kong Country",
     "url": "https://www.igdb.com/games/donkey-kong-country",
@@ -7256,9 +7256,9 @@
     "Donkey Kong"
    ],
    "Anno": 1995,
-   "ID IGDB": null,
+   "ID IGDB": 1092,
    "igdb_id": 1092,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Donkey Kong Country 2: Diddy's Kong Quest",
     "url": "https://www.igdb.com/games/donkey-kong-country-2-diddy-s-kong-quest",
@@ -7316,9 +7316,9 @@
     "Doodle God"
    ],
    "Anno": 2010,
-   "ID IGDB": null,
+   "ID IGDB": 18528,
    "igdb_id": 18528,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Doodle God",
     "url": "https://www.igdb.com/games/doodle-god",
@@ -7377,9 +7377,9 @@
    "Ambientazione": "Surreale / mistero",
    "Saga": null,
    "Anno": 2022,
-   "ID IGDB": null,
+   "ID IGDB": 174803,
    "igdb_id": 174803,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Doors: Paradox",
     "url": "https://www.igdb.com/games/doors-paradox",
@@ -7499,9 +7499,9 @@
    "Ambientazione": "Isola tropicale / Triangolo delle Bermuda",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 124396,
    "igdb_id": 124396,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Down in Bermuda",
     "url": "https://www.igdb.com/games/down-in-bermuda",
@@ -7610,9 +7610,9 @@
     "Drawful"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 19083,
    "igdb_id": 19083,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Drawful 2",
     "url": "https://www.igdb.com/games/drawful-2",
@@ -7722,9 +7722,9 @@
     "DREDGE"
    ],
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 164867,
    "igdb_id": 164867,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Dredge",
     "url": "https://www.igdb.com/games/dredge",
@@ -7846,9 +7846,9 @@
     "Dumb Ways to Die"
    ],
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 57455,
    "igdb_id": 57455,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Dumb Ways to Die 2: The Games",
     "url": "https://www.igdb.com/games/dumb-ways-to-die-2-the-games",
@@ -7957,9 +7957,9 @@
    "Ambientazione": "Western / Far West / vendetta",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 25227,
    "igdb_id": 25227,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "El Hijo: A Wild West Tale",
     "url": "https://www.igdb.com/games/el-hijo-a-wild-west-tale",
@@ -8014,9 +8014,9 @@
    "Ambientazione": "Complesso sotterraneo / mondo in rovina",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 347637,
    "igdb_id": 347637,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "End of Abyss",
     "url": "https://www.igdb.com/games/end-of-abyss",
@@ -8121,9 +8121,9 @@
    "Ambientazione": "Villa / thriller / mistero",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 190127,
    "igdb_id": 190127,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Escape Logan Estate",
     "url": "https://www.igdb.com/games/escape-logan-estate",
@@ -8240,9 +8240,9 @@
    "Ambientazione": "Surreale / natura / filosofia",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 27910,
    "igdb_id": 27910,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Everything",
     "url": "https://www.igdb.com/games/everything",
@@ -8301,9 +8301,9 @@
    "Ambientazione": "Western / retrofuturista / post-apocalittico / New York",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 165229,
    "igdb_id": 165229,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "ExeKiller",
     "url": "https://www.igdb.com/games/exekiller",
@@ -8362,9 +8362,9 @@
    "Ambientazione": "Horror comico / fantasmi / pixel art",
    "Saga": null,
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 20026,
    "igdb_id": 20026,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Extreme Exorcism",
     "url": "https://www.igdb.com/games/extreme-exorcism",
@@ -8451,9 +8451,9 @@
     "F-Zero"
    ],
    "Anno": 1990,
-   "ID IGDB": null,
+   "ID IGDB": 3490,
    "igdb_id": 3490,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "F-Zero",
     "url": "https://www.igdb.com/games/f-zero",
@@ -8568,9 +8568,9 @@
     "Fallout"
    ],
    "Anno": 2008,
-   "ID IGDB": null,
+   "ID IGDB": 15,
    "igdb_id": 15,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Fallout 3",
     "url": "https://www.igdb.com/games/fallout-3",
@@ -8634,9 +8634,9 @@
     "Fallout"
    ],
    "Anno": 1997,
-   "ID IGDB": null,
+   "ID IGDB": 13,
    "igdb_id": 13,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Fallout: A Post Nuclear Role Playing Game",
     "url": "https://www.igdb.com/games/fallout-a-post-nuclear-role-playing-game",
@@ -8698,9 +8698,9 @@
     "Fallout"
    ],
    "Anno": 2001,
-   "ID IGDB": null,
+   "ID IGDB": 17,
    "igdb_id": 17,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Fallout Tactics: Brotherhood of Steel",
     "url": "https://www.igdb.com/games/fallout-tactics-brotherhood-of-steel",
@@ -8762,9 +8762,9 @@
     "Far Cry"
    ],
    "Anno": 2002,
-   "ID IGDB": null,
+   "ID IGDB": 317303,
    "igdb_id": 317303,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Far Cry 2",
     "url": "https://www.igdb.com/games/far-cry-2--1",
@@ -8824,9 +8824,9 @@
     "Far Cry"
    ],
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 529,
    "igdb_id": 529,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Far Cry 3",
     "url": "https://www.igdb.com/games/far-cry-3",
@@ -8888,9 +8888,9 @@
     "Far Cry"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 2001,
    "igdb_id": 2001,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Far Cry 3: Blood Dragon",
     "url": "https://www.igdb.com/games/far-cry-3-blood-dragon",
@@ -9018,9 +9018,9 @@
     "Faraway"
    ],
    "Anno": 2022,
-   "ID IGDB": null,
+   "ID IGDB": 95645,
    "igdb_id": 95645,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Faraway 2: Jungle Escape",
     "url": "https://www.igdb.com/games/faraway-2-jungle-escape",
@@ -9081,9 +9081,9 @@
     "Faraway"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 102700,
    "igdb_id": 102700,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Faraway 3: Arctic Escape",
     "url": "https://www.igdb.com/games/faraway-3-arctic-escape",
@@ -9144,9 +9144,9 @@
     "Faraway"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 115052,
    "igdb_id": 115052,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Faraway 4: Ancient Escape",
     "url": "https://www.igdb.com/games/faraway-4-ancient-escape",
@@ -9207,9 +9207,9 @@
     "Faraway"
    ],
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 140391,
    "igdb_id": 140391,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Faraway 6: Galactic Escape",
     "url": "https://www.igdb.com/games/faraway-6-galactic-escape",
@@ -9270,9 +9270,9 @@
     "Faraway"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 101737,
    "igdb_id": 101737,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Faraway: Puzzle Escape",
     "url": "https://www.igdb.com/games/faraway-puzzle-escape",
@@ -9333,9 +9333,9 @@
     "Faraway"
    ],
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 132015,
    "igdb_id": 132015,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Faraway 5: Tropic Escape",
     "url": "https://www.igdb.com/games/faraway-5-tropic-escape",
@@ -9389,9 +9389,9 @@
    "Ambientazione": null,
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 403852,
    "igdb_id": 403852,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Farsight",
     "url": "https://www.igdb.com/games/farsight",
@@ -9448,9 +9448,9 @@
    "Ambientazione": "Natura / foresta",
    "Saga": null,
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 16608,
    "igdb_id": 16608,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Feist",
     "url": "https://www.igdb.com/games/feist",
@@ -9509,9 +9509,9 @@
    "Ambientazione": "Pixel art / dimensioni parallele",
    "Saga": null,
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 1991,
    "igdb_id": 1991,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Fez",
     "url": "https://www.igdb.com/games/fez",
@@ -9637,9 +9637,9 @@
     "FIFA"
    ],
    "Anno": 2008,
-   "ID IGDB": null,
+   "ID IGDB": 240317,
    "igdb_id": 240317,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "FIFA 09",
     "url": "https://www.igdb.com/games/fifa-09",
@@ -9763,9 +9763,9 @@
     "FIFA"
    ],
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 240397,
    "igdb_id": 240397,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "FIFA 13",
     "url": "https://www.igdb.com/games/fifa-13--4",
@@ -9824,9 +9824,9 @@
     "FIFA"
    ],
    "Anno": 1999,
-   "ID IGDB": null,
+   "ID IGDB": 229742,
    "igdb_id": 229742,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "FIFA 2000",
     "url": "https://www.igdb.com/games/fifa-2000",
@@ -10012,9 +10012,9 @@
     "FIFA"
    ],
    "Anno": 1998,
-   "ID IGDB": null,
+   "ID IGDB": 699,
    "igdb_id": 699,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "FIFA 99",
     "url": "https://www.igdb.com/games/fifa-99",
@@ -10075,9 +10075,9 @@
     "FIFA"
    ],
    "Anno": 1997,
-   "ID IGDB": null,
+   "ID IGDB": 705,
    "igdb_id": 705,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "FIFA: Road to World Cup 98",
     "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98",
@@ -10136,9 +10136,9 @@
    "Ambientazione": "Fantascienza / nave spaziale / mistero",
    "Saga": null,
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 121885,
    "igdb_id": 121885,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Filament",
     "url": "https://www.igdb.com/games/filament",
@@ -10198,9 +10198,9 @@
     "Final Fantasy"
    ],
    "Anno": 1988,
-   "ID IGDB": null,
+   "ID IGDB": 16474,
    "igdb_id": 16474,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Final Fantasy II",
     "url": "https://www.igdb.com/games/final-fantasy-ii--1",
@@ -10260,9 +10260,9 @@
     "Final Fantasy"
    ],
    "Anno": 1990,
-   "ID IGDB": null,
+   "ID IGDB": 77234,
    "igdb_id": 77234,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Final Fantasy III",
     "url": "https://www.igdb.com/games/final-fantasy-iii--1",
@@ -10322,9 +10322,9 @@
     "Final Fantasy"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 207026,
    "igdb_id": 207026,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Final Fantasy VII",
     "url": "https://www.igdb.com/games/final-fantasy-vii--6",
@@ -10385,9 +10385,9 @@
     "Final Fantasy"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 133236,
    "igdb_id": 133236,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Final Fantasy VII Rebirth",
     "url": "https://www.igdb.com/games/final-fantasy-vii-rebirth",
@@ -10542,9 +10542,9 @@
     "Final Fantasy"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 11169,
    "igdb_id": 11169,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Final Fantasy VII Remake",
     "url": "https://www.igdb.com/games/final-fantasy-vii-remake",
@@ -10726,9 +10726,9 @@
     "Final Fantasy"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 266737,
    "igdb_id": 266737,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Final Fantasy VII Remake & Rebirth: Twin Pack",
     "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack",
@@ -10788,9 +10788,9 @@
    "Ambientazione": "Wyoming / foresta / mistero anni ’80",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 9730,
    "igdb_id": 9730,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Firewatch",
     "url": "https://www.igdb.com/games/firewatch",
@@ -10878,9 +10878,9 @@
    "Ambientazione": "Fantascienza / nave di lusso / giallo",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 121898,
    "igdb_id": 121898,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "First Class Trouble",
     "url": "https://www.igdb.com/games/first-class-trouble",
@@ -10940,9 +10940,9 @@
     "Five Nights at Freddy’s"
    ],
    "Anno": 2024,
-   "ID IGDB": null,
+   "ID IGDB": 283679,
    "igdb_id": 283679,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Five Nights at Freddy's: Into the Pit",
     "url": "https://www.igdb.com/games/five-nights-at-freddys-into-the-pit",
@@ -10998,9 +10998,9 @@
    "Ambientazione": "Mondo geometrico astratto",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 83287,
    "igdb_id": 83287,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Flat Pack",
     "url": "https://www.igdb.com/games/flat-pack",
@@ -11126,9 +11126,9 @@
     "forma.8"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 27277,
    "igdb_id": 27277,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Forma.8",
     "url": "https://www.igdb.com/games/forma-dot-8",
@@ -11190,9 +11190,9 @@
     "forma.8"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 103121,
    "igdb_id": 103121,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "forma.8 GO",
     "url": "https://www.igdb.com/games/forma-dot-8-go",
@@ -11252,9 +11252,9 @@
    "Ambientazione": "Cartoon / battle royale",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 231090,
    "igdb_id": 231090,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Fortnite",
     "url": "https://www.igdb.com/games/fortnite--2",
@@ -11313,9 +11313,9 @@
    "Ambientazione": "Arcipelago / tribù primitiva / forze della natura",
    "Saga": null,
    "Anno": 2011,
-   "ID IGDB": null,
+   "ID IGDB": 3160,
    "igdb_id": 3160,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "From Dust",
     "url": "https://www.igdb.com/games/from-dust",
@@ -11496,9 +11496,9 @@
    "Ambientazione": "Pianeta abbandonato / strutture colossali / robot gigante",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 325593,
    "igdb_id": 325593,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Gen Atlas",
     "url": "https://www.igdb.com/games/gen-atlas",
@@ -11554,9 +11554,9 @@
    "Ambientazione": "Cyberpunk / città futura / officina di inventore",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 186586,
    "igdb_id": 186586,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Get Acc_E55",
     "url": "https://www.igdb.com/games/get-acc-e55",
@@ -11615,9 +11615,9 @@
    "Ambientazione": "Anni ’80 / soprannaturale / New York",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 210296,
    "igdb_id": 210296,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Ghostbusters: The Video Game",
     "url": "https://www.igdb.com/games/ghostbusters-the-video-game--2",
@@ -11726,9 +11726,9 @@
     "Ghostrunner"
    ],
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 250617,
    "igdb_id": 250617,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Ghostrunner II",
     "url": "https://www.igdb.com/games/ghostrunner-ii",
@@ -11787,9 +11787,9 @@
    "Ambientazione": "Giungla / gibbone / ambientalismo",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 190877,
    "igdb_id": 190877,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Gibbon: Beyond the Trees",
     "url": "https://www.igdb.com/games/gibbon-beyond-the-trees",
@@ -11846,9 +11846,9 @@
    "Ambientazione": "Giocattolo / mostri / colorato",
    "Saga": null,
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 26102,
    "igdb_id": 26102,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Gnog",
     "url": "https://www.igdb.com/games/gnog",
@@ -11905,9 +11905,9 @@
    "Ambientazione": "Divinità / creazione del mondo",
    "Saga": null,
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 3115,
    "igdb_id": 3115,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Godus",
     "url": "https://www.igdb.com/games/godus",
@@ -11965,9 +11965,9 @@
    "Ambientazione": "Casa / anni ’90 / mistero familiare",
    "Saga": null,
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 1906,
    "igdb_id": 1906,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Gone Home",
     "url": "https://www.igdb.com/games/gone-home",
@@ -12029,9 +12029,9 @@
     "Gran Turismo"
    ],
    "Anno": 1999,
-   "ID IGDB": null,
+   "ID IGDB": 1597,
    "igdb_id": 1597,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Gran Turismo 2",
     "url": "https://www.igdb.com/games/gran-turismo-2",
@@ -12092,9 +12092,9 @@
     "Gran Turismo"
    ],
    "Anno": 2010,
-   "ID IGDB": null,
+   "ID IGDB": 1602,
    "igdb_id": 1602,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Gran Turismo 5",
     "url": "https://www.igdb.com/games/gran-turismo-5",
@@ -12156,9 +12156,9 @@
     "Grand Theft Auto"
    ],
    "Anno": 1997,
-   "ID IGDB": null,
+   "ID IGDB": 980,
    "igdb_id": 980,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Grand Theft Auto",
     "url": "https://www.igdb.com/games/grand-theft-auto",
@@ -12220,9 +12220,9 @@
     "Grand Theft Auto"
    ],
    "Anno": 1999,
-   "ID IGDB": null,
+   "ID IGDB": 200403,
    "igdb_id": 200403,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Grand Theft Auto 2",
     "url": "https://www.igdb.com/games/grand-theft-auto-2--2",
@@ -12284,9 +12284,9 @@
     "Grand Theft Auto"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 5850,
    "igdb_id": 5850,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Grand Theft Auto: The Trilogy",
     "url": "https://www.igdb.com/games/grand-theft-auto-the-trilogy",
@@ -12351,9 +12351,9 @@
     "Grand Theft Auto"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 1020,
    "igdb_id": 1020,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Grand Theft Auto V",
     "url": "https://www.igdb.com/games/grand-theft-auto-v",
@@ -12362,11 +12362,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.61391397791351,
-    "rating_count": 6069,
+    "rating": 89.61391925566524,
+    "rating_count": 6071,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.87592250619814
+    "total_rating": 88.875925145074
    },
    "rows": [
     {
@@ -12443,9 +12443,9 @@
     "Grand Theft Auto"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 52189,
    "igdb_id": 52189,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Grand Theft Auto VI",
     "url": "https://www.igdb.com/games/grand-theft-auto-vi",
@@ -12455,11 +12455,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 94.35888038465879,
-    "rating_count": 312,
+    "rating": 94.14321318287261,
+    "rating_count": 314,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 95.51277352566274
+    "total_rating": 95.40493992476965
    },
    "rows": [
     {
@@ -12533,9 +12533,9 @@
    "Ambientazione": "Cyberpunk / pixel art",
    "Saga": null,
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 106534,
    "igdb_id": 106534,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Gravity Circuit",
     "url": "https://www.igdb.com/games/gravity-circuit",
@@ -12596,9 +12596,9 @@
     "GRIS"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 22917,
    "igdb_id": 22917,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Gris",
     "url": "https://www.igdb.com/games/gris",
@@ -12689,9 +12689,9 @@
     "Neva"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 320697,
    "igdb_id": 320697,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Gris + Neva Bundle",
     "url": "https://www.igdb.com/games/gris-plus-neva-bundle",
@@ -12819,9 +12819,9 @@
     "Guacamelee!"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 4838,
    "igdb_id": 4838,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Guacamelee!",
     "url": "https://www.igdb.com/games/guacamelee",
@@ -12882,9 +12882,9 @@
     "Guacamelee!"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 75234,
    "igdb_id": 75234,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Guacamelee! 2",
     "url": "https://www.igdb.com/games/guacamelee-2",
@@ -12945,9 +12945,9 @@
     "Guacamelee!"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 8862,
    "igdb_id": 8862,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Guacamelee! Super Turbo Championship Edition",
     "url": "https://www.igdb.com/games/guacamelee-super-turbo-championship-edition",
@@ -13008,9 +13008,9 @@
     "Hades"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 80529,
    "igdb_id": 80529,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Hades",
     "url": "https://www.igdb.com/games/hades",
@@ -13070,9 +13070,9 @@
     "Hades"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 228525,
    "igdb_id": 228525,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Hades II",
     "url": "https://www.igdb.com/games/hades-ii",
@@ -13133,9 +13133,9 @@
    "Ambientazione": "Sub-artico / nebbia paranormale / spedizione scientifica",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 404685,
    "igdb_id": 404685,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Haex",
     "url": "https://www.igdb.com/games/haex",
@@ -13189,9 +13189,9 @@
    "Ambientazione": "Horror psicologico / surreale",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 141681,
    "igdb_id": 141681,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Happy Game",
     "url": "https://www.igdb.com/games/happy-game",
@@ -13252,9 +13252,9 @@
     "Harry Potter"
    ],
    "Anno": 2001,
-   "ID IGDB": null,
+   "ID IGDB": 341,
    "igdb_id": 341,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Harry Potter and the Sorcerer's Stone",
     "url": "https://www.igdb.com/games/harry-potter-and-the-sorcerer-s-stone",
@@ -13315,9 +13315,9 @@
    "Ambientazione": "Fantascienza / pianeta alieno / storia d'amore",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 403429,
    "igdb_id": 403429,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Haven",
     "url": "https://www.igdb.com/games/haven--4",
@@ -13370,9 +13370,9 @@
    "Ambientazione": "Invasione aliena / cieli / elicotteri e mech",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 119417,
    "igdb_id": 119417,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Heli 100",
     "url": "https://www.igdb.com/games/heli-100",
@@ -13433,9 +13433,9 @@
    "Ambientazione": "Limbo / aldilà / consegne / umorismo nero",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 340274,
    "igdb_id": 340274,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Hell Express",
     "url": "https://www.igdb.com/games/hell-express",
@@ -13490,9 +13490,9 @@
    "Ambientazione": "Horror / pulizie / casa / abissi / sottomarino",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 395392,
    "igdb_id": 395392,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Hoarder",
     "url": "https://www.igdb.com/games/hoarder",
@@ -13549,9 +13549,9 @@
    "Ambientazione": "Fantasy / mondo meccanico",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 14763,
    "igdb_id": 14763,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Hob",
     "url": "https://www.igdb.com/games/hob",
@@ -13609,9 +13609,9 @@
    "Ambientazione": "Astratto minimalista / illusioni prospettiche / Escher",
    "Saga": null,
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 34072,
    "igdb_id": 34072,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Hocus",
     "url": "https://www.igdb.com/games/hocus",
@@ -13673,9 +13673,9 @@
     "Harry Potter"
    ],
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 136625,
    "igdb_id": 136625,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Hogwarts Legacy",
     "url": "https://www.igdb.com/games/hogwarts-legacy",
@@ -13734,9 +13734,9 @@
    "Ambientazione": "Horror / Polonia 1992 / cittadina isolata / pixel art",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 229035,
    "igdb_id": 229035,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Holstin",
     "url": "https://www.igdb.com/games/holstin",
@@ -13854,9 +13854,9 @@
     "Homeworld"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 15444,
    "igdb_id": 15444,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Homeworld: Deserts of Kharak",
     "url": "https://www.igdb.com/games/homeworld-deserts-of-kharak",
@@ -13914,9 +13914,9 @@
    "Ambientazione": "Post-apocalittico / storia alternativa / giornalismo",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 329296,
    "igdb_id": 329296,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Hopetown",
     "url": "https://www.igdb.com/games/hopetown",
@@ -13975,9 +13975,9 @@
     "Horizon"
    ],
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 186309,
    "igdb_id": 186309,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Horizon Call of the Mountain",
     "url": "https://www.igdb.com/games/horizon-call-of-the-mountain",
@@ -14040,9 +14040,9 @@
     "Horizon"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 112874,
    "igdb_id": 112874,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Horizon Forbidden West",
     "url": "https://www.igdb.com/games/horizon-forbidden-west",
@@ -14135,9 +14135,9 @@
     "Horizon"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 11156,
    "igdb_id": 11156,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Horizon Zero Dawn",
     "url": "https://www.igdb.com/games/horizon-zero-dawn",
@@ -14225,9 +14225,9 @@
    "Ambientazione": "Storico / civiltà",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 121731,
    "igdb_id": 121731,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Humankind",
     "url": "https://www.igdb.com/games/humankind",
@@ -14289,9 +14289,9 @@
     "Hyper Light Drifter"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 9806,
    "igdb_id": 9806,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Hyper Light Drifter",
     "url": "https://www.igdb.com/games/hyper-light-drifter",
@@ -14423,9 +14423,9 @@
    "Ambientazione": "Horror psicologico",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 121084,
    "igdb_id": 121084,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "In Sound Mind",
     "url": "https://www.igdb.com/games/in-sound-mind",
@@ -14489,9 +14489,9 @@
     "inFamous"
    ],
    "Anno": 2009,
-   "ID IGDB": null,
+   "ID IGDB": 523,
    "igdb_id": 523,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Infamous",
     "url": "https://www.igdb.com/games/infamous",
@@ -14553,9 +14553,9 @@
     "inFamous"
    ],
    "Anno": 2011,
-   "ID IGDB": null,
+   "ID IGDB": 515,
    "igdb_id": 515,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Infamous 2",
     "url": "https://www.igdb.com/games/infamous-2",
@@ -14614,9 +14614,9 @@
    "Ambientazione": "Fantascienza / realtà aumentata",
    "Saga": null,
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 9253,
    "igdb_id": 9253,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Ingress",
     "url": "https://www.igdb.com/games/ingress",
@@ -14674,9 +14674,9 @@
    "Ambientazione": "Surreale / mondo capovolto",
    "Saga": null,
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 35844,
    "igdb_id": 35844,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "InnerSpace",
     "url": "https://www.igdb.com/games/innerspace",
@@ -14737,9 +14737,9 @@
    "Ambientazione": "Distopico / horror psicologico",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 7342,
    "igdb_id": 7342,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Inside",
     "url": "https://www.igdb.com/games/inside",
@@ -14800,9 +14800,9 @@
    "Ambientazione": "Alta montagna / alpinismo / rovine antiche",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 133846,
    "igdb_id": 133846,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Insurmountable",
     "url": "https://www.igdb.com/games/insurmountable",
@@ -14859,9 +14859,9 @@
    "Ambientazione": "Fantascienza / cacciatrice di taglie / pianeta Sempiria",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 325611,
    "igdb_id": 325611,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Intergalactic: The Heretic Prophet",
     "url": "https://www.igdb.com/games/intergalactic-the-heretic-prophet",
@@ -14917,9 +14917,9 @@
    "Ambientazione": "Fantascienza / mech / mostri giganti",
    "Saga": null,
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 27117,
    "igdb_id": 27117,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Into the Breach",
     "url": "https://www.igdb.com/games/into-the-breach",
@@ -14977,9 +14977,9 @@
    "Ambientazione": "Dungeon / fantasy / un ragazzo e il suo cane / stile Game Boy",
    "Saga": null,
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 16475,
    "igdb_id": 16475,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Into the Dim",
     "url": "https://www.igdb.com/games/into-the-dim",
@@ -15035,9 +15035,9 @@
    "Ambientazione": "Surreale / quotidiano / astratto",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 26032,
    "igdb_id": 26032,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Islands: Non-Places",
     "url": "https://www.igdb.com/games/islands-non-places",
@@ -15094,9 +15094,9 @@
    "Ambientazione": "Fantasy / isole fluttuanti / animali",
    "Saga": null,
    "Anno": 2022,
-   "ID IGDB": null,
+   "ID IGDB": 180154,
    "igdb_id": 180154,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Islets",
     "url": "https://www.igdb.com/games/islets",
@@ -15157,9 +15157,9 @@
    "Ambientazione": "Fantasia / contemporaneo",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 135243,
    "igdb_id": 135243,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "It Takes Two",
     "url": "https://www.igdb.com/games/it-takes-two",
@@ -15218,9 +15218,9 @@
    "Ambientazione": "Mare / ghiacciai / fondali / pescatore",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 221430,
    "igdb_id": 221430,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Jellies!",
     "url": "https://www.igdb.com/games/jellies",
@@ -15370,9 +15370,9 @@
    "Ambientazione": "Mitologia norrena",
    "Saga": null,
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 14147,
    "igdb_id": 14147,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Jotun: Valhalla Edition",
     "url": "https://www.igdb.com/games/jotun-valhalla-edition--2",
@@ -15496,9 +15496,9 @@
     "Jurassic World Evolution"
    ],
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 152064,
    "igdb_id": 152064,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Jurassic World Evolution 2",
     "url": "https://www.igdb.com/games/jurassic-world-evolution-2",
@@ -15560,9 +15560,9 @@
     "Just Cause"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 103261,
    "igdb_id": 103261,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Just Cause 4",
     "url": "https://www.igdb.com/games/just-cause-4",
@@ -15623,9 +15623,9 @@
    "Ambientazione": "Umorismo nero / casa di riposo",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 134784,
    "igdb_id": 134784,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Just Die Already",
     "url": "https://www.igdb.com/games/just-die-already",
@@ -15683,9 +15683,9 @@
     "KAMI"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 26498,
    "igdb_id": 26498,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Kami 2",
     "url": "https://www.igdb.com/games/kami-2",
@@ -15741,9 +15741,9 @@
    "Ambientazione": "Surreale / natura / tempo e spazio",
    "Saga": null,
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 81732,
    "igdb_id": 81732,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Kenshō",
     "url": "https://www.igdb.com/games/kensho",
@@ -15799,9 +15799,9 @@
    "Ambientazione": "Surreale / musica / mostra interattiva",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 180960,
    "igdb_id": 180960,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Kid A Mnesia Exhibition",
     "url": "https://www.igdb.com/games/kid-a-mnesia-exhibition",
@@ -15887,9 +15887,9 @@
    "Ambientazione": "Natura / coniglio",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 111196,
    "igdb_id": 111196,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "King Rabbit: Puzzle",
     "url": "https://www.igdb.com/games/king-rabbit-puzzle",
@@ -15953,9 +15953,9 @@
     "Kingdom Come"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 4843,
    "igdb_id": 4843,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Kingdom Come: Deliverance",
     "url": "https://www.igdb.com/games/kingdom-come-deliverance",
@@ -16014,9 +16014,9 @@
    "Ambientazione": "Medioevo / fantasy",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 24881,
    "igdb_id": 24881,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Kingdom: New Lands",
     "url": "https://www.igdb.com/games/kingdom-new-lands",
@@ -16080,9 +16080,9 @@
     "Kingdom"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 27436,
    "igdb_id": 27436,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Kingdom Two Crowns",
     "url": "https://www.igdb.com/games/kingdom-two-crowns",
@@ -16142,9 +16142,9 @@
    "Ambientazione": "Italia / dramma / lutto",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 36543,
    "igdb_id": 36543,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Last Day of June",
     "url": "https://www.igdb.com/games/last-day-of-june",
@@ -16203,9 +16203,9 @@
    "Ambientazione": "Zombie / isole San Juan / barca",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 404696,
    "igdb_id": 404696,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Last Harbor",
     "url": "https://www.igdb.com/games/last-harbor",
@@ -16261,9 +16261,9 @@
    "Ambientazione": "Spazio / cosmico",
    "Saga": null,
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 14875,
    "igdb_id": 14875,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Last Voyage",
     "url": "https://www.igdb.com/games/last-voyage",
@@ -16320,9 +16320,9 @@
    "Ambientazione": "Pixel art / casual",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 57759,
    "igdb_id": 57759,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Leap Day",
     "url": "https://www.igdb.com/games/leap-day",
@@ -16380,9 +16380,9 @@
    "Ambientazione": "Mattoncini LEGO / lutto / surreale",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 127985,
    "igdb_id": 127985,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "LEGO Builder's Journey",
     "url": "https://www.igdb.com/games/lego-builders-journey",
@@ -16445,9 +16445,9 @@
     "Star Wars"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 2682,
    "igdb_id": 2682,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "LEGO Star Wars: The Complete Saga",
     "url": "https://www.igdb.com/games/lego-star-wars-the-complete-saga",
@@ -16507,9 +16507,9 @@
    "Ambientazione": "Post-apocalittico / grottesco / Giappone",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 18854,
    "igdb_id": 18854,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Let It Die",
     "url": "https://www.igdb.com/games/let-it-die",
@@ -16568,9 +16568,9 @@
    "Ambientazione": "Post-apocalittico / grottesco / Giappone",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 304376,
    "igdb_id": 304376,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Let It Die",
     "url": "https://www.igdb.com/games/let-it-die--1",
@@ -16628,9 +16628,9 @@
     "Life Is Strange"
    ],
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 7599,
    "igdb_id": 7599,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Life Is Strange",
     "url": "https://www.igdb.com/games/life-is-strange",
@@ -16694,9 +16694,9 @@
     "Life Is Strange"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 62151,
    "igdb_id": 62151,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Life Is Strange 2",
     "url": "https://www.igdb.com/games/life-is-strange-2",
@@ -16757,9 +16757,9 @@
     "Lifeless"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 27933,
    "igdb_id": 27933,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Lifeless Moon",
     "url": "https://www.igdb.com/games/lifeless-moon",
@@ -16818,9 +16818,9 @@
     "Lifeless"
    ],
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 8433,
    "igdb_id": 8433,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Lifeless Planet",
     "url": "https://www.igdb.com/games/lifeless-planet",
@@ -16881,9 +16881,9 @@
    "Ambientazione": "Fantasy / pianeta grande come la Terra / draghi",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 279655,
    "igdb_id": 279655,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Light No Fire",
     "url": "https://www.igdb.com/games/light-no-fire",
@@ -16941,9 +16941,9 @@
    "Ambientazione": "Surreale / horror monocromatico",
    "Saga": null,
    "Anno": 2010,
-   "ID IGDB": null,
+   "ID IGDB": 1331,
    "igdb_id": 1331,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Limbo",
     "url": "https://www.igdb.com/games/limbo",
@@ -17047,9 +17047,9 @@
    "Ambientazione": "Era vittoriana / mostri / paranormale",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 9687,
    "igdb_id": 9687,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Little Devil Inside",
     "url": "https://www.igdb.com/games/little-devil-inside",
@@ -17106,9 +17106,9 @@
     "Little Nightmares"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 9174,
    "igdb_id": 9174,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Little Nightmares",
     "url": "https://www.igdb.com/games/little-nightmares",
@@ -17281,9 +17281,9 @@
     "Little Nightmares"
    ],
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 121760,
    "igdb_id": 121760,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Little Nightmares II",
     "url": "https://www.igdb.com/games/little-nightmares-ii",
@@ -17378,9 +17378,9 @@
     "Little Nightmares"
    ],
    "Anno": 2025,
-   "ID IGDB": null,
+   "ID IGDB": 262529,
    "igdb_id": 262529,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Little Nightmares III",
     "url": "https://www.igdb.com/games/little-nightmares-iii--1",
@@ -17475,9 +17475,9 @@
     "LittleBigPlanet"
    ],
    "Anno": 2008,
-   "ID IGDB": null,
+   "ID IGDB": 1058,
    "igdb_id": 1058,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "LittleBigPlanet",
     "url": "https://www.igdb.com/games/littlebigplanet",
@@ -17534,9 +17534,9 @@
    "Ambientazione": "Post-apocalittico / deserto / suono / origami",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 399232,
    "igdb_id": 399232,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Lofsöng",
     "url": "https://www.igdb.com/games/lofsong",
@@ -17590,9 +17590,9 @@
    "Ambientazione": "Marchi / quiz",
    "Saga": null,
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 254425,
    "igdb_id": 254425,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Logos Quiz",
     "url": "https://www.igdb.com/games/logos-quiz",
@@ -17649,9 +17649,9 @@
    "Ambientazione": "Surreale / noir",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 206806,
    "igdb_id": 206806,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Lorelei and the Laser Eyes",
     "url": "https://www.igdb.com/games/lorelei-and-the-laser-eyes",
@@ -17767,9 +17767,9 @@
    "Ambientazione": "Horror psicologico / lutto",
    "Saga": null,
    "Anno": 2025,
-   "ID IGDB": null,
+   "ID IGDB": 150241,
    "igdb_id": 150241,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Luto",
     "url": "https://www.igdb.com/games/luto",
@@ -17830,9 +17830,9 @@
    "Ambientazione": "Squalo / parodia / documentario",
    "Saga": null,
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 46800,
    "igdb_id": 46800,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Maneater",
     "url": "https://www.igdb.com/games/maneater",
@@ -17954,9 +17954,9 @@
    "Ambientazione": "Pirati / fantasy / oscuro",
    "Saga": null,
    "Anno": 2025,
-   "ID IGDB": null,
+   "ID IGDB": 251771,
    "igdb_id": 251771,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Mark of the Deep",
     "url": "https://www.igdb.com/games/mark-of-the-deep",
@@ -18014,9 +18014,9 @@
    "Ambientazione": "Marte / fantascienza leggera",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 99293,
    "igdb_id": 99293,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Mars: Mars",
     "url": "https://www.igdb.com/games/mars-mars",
@@ -18080,21 +18080,21 @@
    ],
    "Anno": null,
    "ID IGDB": null,
-   "igdb_id": 109419,
+   "igdb_id": 109421,
    "igdb_match": "bassa",
    "igdb": {
-    "name": "Marvel's Spider-Man: The Heist",
-    "url": "https://www.igdb.com/games/marvels-spider-man-the-heist",
+    "name": "Marvel's Spider-Man: Turf Wars",
+    "url": "https://www.igdb.com/games/marvels-spider-man-turf-wars",
     "year": 2018,
     "developers": [
      "Insomniac Games"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4w2o.jpg",
-    "rating": 68.5319244257417,
-    "rating_count": 49,
-    "critic_rating": 72.5,
-    "critic_count": 6,
-    "total_rating": 70.51596221287085
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4w2p.jpg",
+    "rating": 71.99557660021688,
+    "rating_count": 46,
+    "critic_rating": 65.0,
+    "critic_count": 5,
+    "total_rating": 68.49778830010844
    },
    "rows": [
     {
@@ -18174,9 +18174,9 @@
     "Spider-Man"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 127044,
    "igdb_id": 127044,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Marvel's Spider-Man 2",
     "url": "https://www.igdb.com/games/marvels-spider-man-2",
@@ -18267,9 +18267,9 @@
     "Spider-Man"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 134581,
    "igdb_id": 134581,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Marvel's Spider-Man: Miles Morales",
     "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales",
@@ -18333,9 +18333,9 @@
     "Spider-Man"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 138947,
    "igdb_id": 138947,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Marvel's Spider-Man: Miles Morales - Ultimate Edition",
     "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition",
@@ -18398,9 +18398,9 @@
     "Mass Effect"
    ],
    "Anno": 2007,
-   "ID IGDB": null,
+   "ID IGDB": 73,
    "igdb_id": 73,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Mass Effect",
     "url": "https://www.igdb.com/games/mass-effect",
@@ -18462,9 +18462,9 @@
     "Mass Effect"
    ],
    "Anno": 2011,
-   "ID IGDB": null,
+   "ID IGDB": 74,
    "igdb_id": 74,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Mass Effect 2",
     "url": "https://www.igdb.com/games/mass-effect-2",
@@ -18526,9 +18526,9 @@
     "Mass Effect"
    ],
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 75,
    "igdb_id": 75,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Mass Effect 3",
     "url": "https://www.igdb.com/games/mass-effect-3",
@@ -18590,9 +18590,9 @@
    "Ambientazione": "Zombie / apocalisse",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 146875,
    "igdb_id": 146875,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Mega Zombie",
     "url": "https://www.igdb.com/games/mega-zombie",
@@ -18650,9 +18650,9 @@
     "Metal Slug"
    ],
    "Anno": 1998,
-   "ID IGDB": null,
+   "ID IGDB": 1407,
    "igdb_id": 1407,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Metal Slug 2",
     "url": "https://www.igdb.com/games/metal-slug-2",
@@ -18714,9 +18714,9 @@
     "Metal Slug"
    ],
    "Anno": 2000,
-   "ID IGDB": null,
+   "ID IGDB": 1408,
    "igdb_id": 1408,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Metal Slug 3",
     "url": "https://www.igdb.com/games/metal-slug-3",
@@ -18778,9 +18778,9 @@
    "Ambientazione": "Fantasmi / caccia / casa stregata",
    "Saga": null,
    "Anno": 2022,
-   "ID IGDB": null,
+   "ID IGDB": 108048,
    "igdb_id": 108048,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Midnight Ghost Hunt",
     "url": "https://www.igdb.com/games/midnight-ghost-hunt",
@@ -18841,9 +18841,9 @@
     "Midnight Scenes"
    ],
    "Anno": 2024,
-   "ID IGDB": null,
+   "ID IGDB": 257261,
    "igdb_id": 257261,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Midnight Scenes: A Safe Place",
     "url": "https://www.igdb.com/games/midnight-scenes-a-safe-place",
@@ -18969,9 +18969,9 @@
     "Midnight Scenes"
    ],
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 226475,
    "igdb_id": 226475,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Midnight Scenes: From the Woods",
     "url": "https://www.igdb.com/games/midnight-scenes-from-the-woods",
@@ -19030,9 +19030,9 @@
     "Midnight Scenes"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 75153,
    "igdb_id": 75153,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Midnight Scenes: The Highway",
     "url": "https://www.igdb.com/games/midnight-scenes-the-highway",
@@ -19097,9 +19097,9 @@
     "Midnight Scenes"
    ],
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 178317,
    "igdb_id": 178317,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Midnight Scenes: The Nanny",
     "url": "https://www.igdb.com/games/midnight-scenes-the-nanny",
@@ -19201,9 +19201,9 @@
    "Ambientazione": "Isole / spore / natura",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 121524,
    "igdb_id": 121524,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Minute of Islands",
     "url": "https://www.igdb.com/games/minute-of-islands",
@@ -19261,9 +19261,9 @@
    "Ambientazione": "Fantascienza / nave abbandonata / robot",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 306141,
    "igdb_id": 306141,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Mio: Memories in Orbit",
     "url": "https://www.igdb.com/games/mio-memories-in-orbit",
@@ -19319,9 +19319,9 @@
    "Ambientazione": "Adolescenza / musica / road trip",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 305157,
    "igdb_id": 305157,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Mixtape",
     "url": "https://www.igdb.com/games/mixtape--1",
@@ -19427,9 +19427,9 @@
    "Ambientazione": "Mostri / cartoon",
    "Saga": null,
    "Anno": 2001,
-   "ID IGDB": null,
+   "ID IGDB": 20466,
    "igdb_id": 20466,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Monster Racer",
     "url": "https://www.igdb.com/games/monster-racer--1",
@@ -19489,9 +19489,9 @@
     "Monument Valley"
    ],
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 8900,
    "igdb_id": 8900,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Monument Valley",
     "url": "https://www.igdb.com/games/monument-valley",
@@ -19552,9 +19552,9 @@
     "Monument Valley"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 210764,
    "igdb_id": 210764,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Monument Valley 2+",
     "url": "https://www.igdb.com/games/monument-valley-2-plus--1",
@@ -19617,9 +19617,9 @@
     "Monument Valley"
    ],
    "Anno": 2024,
-   "ID IGDB": null,
+   "ID IGDB": 121277,
    "igdb_id": 121277,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Monument Valley III",
     "url": "https://www.igdb.com/games/monument-valley-iii",
@@ -19679,9 +19679,9 @@
     "Moto Racer"
    ],
    "Anno": 1997,
-   "ID IGDB": null,
+   "ID IGDB": 10560,
    "igdb_id": 10560,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Moto Racer",
     "url": "https://www.igdb.com/games/moto-racer",
@@ -19744,9 +19744,9 @@
     "Moving Out"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 113866,
    "igdb_id": 113866,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Moving Out",
     "url": "https://www.igdb.com/games/moving-out",
@@ -19808,9 +19808,9 @@
     "Moving Out"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 214397,
    "igdb_id": 214397,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Moving Out 2",
     "url": "https://www.igdb.com/games/moving-out-2",
@@ -19913,9 +19913,9 @@
    "Ambientazione": "Post-apocalittico / organico / fungo",
    "Saga": null,
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 15549,
    "igdb_id": 15549,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Mushroom 11",
     "url": "https://www.igdb.com/games/mushroom-11",
@@ -19972,9 +19972,9 @@
    "Ambientazione": "Isola tropicale / comunità di mutanti / soap opera",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 64957,
    "igdb_id": 64957,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Mutazione",
     "url": "https://www.igdb.com/games/mutazione",
@@ -20034,9 +20034,9 @@
    "Ambientazione": "Automobilismo / simulazione",
    "Saga": null,
    "Anno": 2024,
-   "ID IGDB": null,
+   "ID IGDB": 324502,
    "igdb_id": 324502,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "My First Gran Turismo",
     "url": "https://www.igdb.com/games/my-first-gran-turismo",
@@ -20100,9 +20100,9 @@
     "NBA Jam"
    ],
    "Anno": 1993,
-   "ID IGDB": null,
+   "ID IGDB": 8995,
    "igdb_id": 8995,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "NBA Jam",
     "url": "https://www.igdb.com/games/nba-jam--1",
@@ -20160,9 +20160,9 @@
    "Ambientazione": "Basket / NBA",
    "Saga": null,
    "Anno": 1997,
-   "ID IGDB": null,
+   "ID IGDB": 26013,
    "igdb_id": 26013,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "NBA Live 98",
     "url": "https://www.igdb.com/games/nba-live-98",
@@ -20223,9 +20223,9 @@
     "Neva"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 250621,
    "igdb_id": 250621,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Neva",
     "url": "https://www.igdb.com/games/neva",
@@ -20316,9 +20316,9 @@
     "Neva"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 389430,
    "igdb_id": 389430,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Neva: Prologue",
     "url": "https://www.igdb.com/games/neva-prologue",
@@ -20380,9 +20380,9 @@
    "Ambientazione": "Folklore Iñupiat / Alaska",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 7618,
    "igdb_id": 7618,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Never Alone: Kisima Ingitchuna",
     "url": "https://www.igdb.com/games/never-alone-kisima-ingitchuna",
@@ -20440,9 +20440,9 @@
    "Ambientazione": "Horror psicologico / dreamcore / uffici",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 407699,
    "igdb_id": 407699,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Never Look Back",
     "url": "https://www.igdb.com/games/never-look-back",
@@ -20498,9 +20498,9 @@
    "Ambientazione": "Western / contemporaneo",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 381205,
    "igdb_id": 381205,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "No Law",
     "url": "https://www.igdb.com/games/no-law",
@@ -20560,9 +20560,9 @@
    "Ambientazione": "Fantascienza spaziale",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 3225,
    "igdb_id": 3225,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "No Man's Sky",
     "url": "https://www.igdb.com/games/no-man-s-sky",
@@ -20621,9 +20621,9 @@
    "Ambientazione": "Noir / fantascienza / New York 2329",
    "Saga": null,
    "Anno": 2024,
-   "ID IGDB": null,
+   "ID IGDB": 290911,
    "igdb_id": 290911,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Nobody Wants to Die",
     "url": "https://www.igdb.com/games/nobody-wants-to-die",
@@ -20708,9 +20708,9 @@
    "Ambientazione": "Unione Sovietica / guerra fredda / complesso nucleare / IA",
    "Saga": null,
    "Anno": 2025,
-   "ID IGDB": null,
+   "ID IGDB": 287726,
    "igdb_id": 287726,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Node: The Last Favor of the Antarii",
     "url": "https://www.igdb.com/games/node-the-last-favor-of-the-antarii",
@@ -20814,9 +20814,9 @@
    "Ambientazione": "Fantascienza / stazione spaziale / IA",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 110807,
    "igdb_id": 110807,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Observation",
     "url": "https://www.igdb.com/games/observation",
@@ -20872,9 +20872,9 @@
    "Ambientazione": "Arte / gallerie / musei",
    "Saga": null,
    "Anno": 2022,
-   "ID IGDB": null,
+   "ID IGDB": 105594,
    "igdb_id": 105594,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Occupy White Walls",
     "url": "https://www.igdb.com/games/occupy-white-walls",
@@ -20933,9 +20933,9 @@
     "Oddworld"
    ],
    "Anno": 1998,
-   "ID IGDB": null,
+   "ID IGDB": 1000,
    "igdb_id": 1000,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Oddworld: Abe's Exoddus",
     "url": "https://www.igdb.com/games/oddworld-abe-s-exoddus",
@@ -20996,9 +20996,9 @@
     "Oddworld"
    ],
    "Anno": 1997,
-   "ID IGDB": null,
+   "ID IGDB": 999,
    "igdb_id": 999,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Oddworld: Abe's Oddysee",
     "url": "https://www.igdb.com/games/oddworld-abe-s-oddysee",
@@ -21057,9 +21057,9 @@
    "Ambientazione": "Viaggio / ricordi / campagna",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 21604,
    "igdb_id": 21604,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Old Man's Journey",
     "url": "https://www.igdb.com/games/old-mans-journey",
@@ -21122,9 +21122,9 @@
    "Ambientazione": "Post-apocalittico / horror cosmico",
    "Saga": null,
    "Anno": 2024,
-   "ID IGDB": null,
+   "ID IGDB": 204538,
    "igdb_id": 204538,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Once Human",
     "url": "https://www.igdb.com/games/once-human",
@@ -21183,9 +21183,9 @@
    "Ambientazione": "Fiaba / torre / principessa",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 239397,
    "igdb_id": 239397,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Once Upon a Tower",
     "url": "https://www.igdb.com/games/once-upon-a-tower",
@@ -21348,9 +21348,9 @@
    "Ambientazione": "Fantascienza / hotel lunare / filosofia",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 381219,
    "igdb_id": 381219,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Ontos",
     "url": "https://www.igdb.com/games/ontos",
@@ -21469,9 +21469,9 @@
    "Ambientazione": "Spazio / sistema solare / loop temporale",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 11737,
    "igdb_id": 11737,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Outer Wilds",
     "url": "https://www.igdb.com/games/outer-wilds",
@@ -21529,9 +21529,9 @@
    "Ambientazione": "Post-apocalittico / USA",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 16607,
    "igdb_id": 16607,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Overland",
     "url": "https://www.igdb.com/games/overland",
@@ -21592,9 +21592,9 @@
     "Oxenfree"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 14587,
    "igdb_id": 14587,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Oxenfree",
     "url": "https://www.igdb.com/games/oxenfree",
@@ -21656,9 +21656,9 @@
     "Oxenfree"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 145784,
    "igdb_id": 145784,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Oxenfree II: Lost Signals",
     "url": "https://www.igdb.com/games/oxenfree-ii-lost-signals",
@@ -21718,9 +21718,9 @@
    "Ambientazione": "Zona di esclusione / Pacifico nordoccidentale / auto",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 217592,
    "igdb_id": 217592,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pacific Drive",
     "url": "https://www.igdb.com/games/pacific-drive",
@@ -21779,9 +21779,9 @@
     "PAKO"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 29028,
    "igdb_id": 29028,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pako 2",
     "url": "https://www.igdb.com/games/pako-2",
@@ -21843,9 +21843,9 @@
     "PAKO"
    ],
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 188261,
    "igdb_id": 188261,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pako 3",
     "url": "https://www.igdb.com/games/pako-3",
@@ -21935,9 +21935,9 @@
     "PAKO"
    ],
    "Anno": 2025,
-   "ID IGDB": null,
+   "ID IGDB": 339925,
    "igdb_id": 339925,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pako 4",
     "url": "https://www.igdb.com/games/pako-4",
@@ -21994,9 +21994,9 @@
     "PAKO"
    ],
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 30406,
    "igdb_id": 30406,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pako: Car Chase Simulator",
     "url": "https://www.igdb.com/games/pako-car-chase-simulator",
@@ -22058,9 +22058,9 @@
     "PAKO"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 111151,
    "igdb_id": 111151,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pako Forever",
     "url": "https://www.igdb.com/games/pako-forever",
@@ -22121,9 +22121,9 @@
     "PAKO"
    ],
    "Anno": 2022,
-   "ID IGDB": null,
+   "ID IGDB": 212448,
    "igdb_id": 212448,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pako Highway",
     "url": "https://www.igdb.com/games/pako-highway",
@@ -22234,9 +22234,9 @@
    "Ambientazione": "Cozy / fantasy / villaggio",
    "Saga": null,
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 151467,
    "igdb_id": 151467,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Palia",
     "url": "https://www.igdb.com/games/palia",
@@ -22322,9 +22322,9 @@
     "Pathfinder"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 36929,
    "igdb_id": 36929,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pathfinder: Kingmaker",
     "url": "https://www.igdb.com/games/pathfinder-kingmaker",
@@ -22385,9 +22385,9 @@
    "Ambientazione": "Anni '30 / archeologia / avventura pulp",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 26597,
    "igdb_id": 26597,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pathway",
     "url": "https://www.igdb.com/games/pathway",
@@ -22447,9 +22447,9 @@
    "Ambientazione": "Giardino / surreale / contemplativo",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 24963,
    "igdb_id": 24963,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pavilion",
     "url": "https://www.igdb.com/games/pavilion",
@@ -22566,9 +22566,9 @@
    "Ambientazione": "Post-collasso / rovine / possessione di creature",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 29934,
    "igdb_id": 29934,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Peregrin",
     "url": "https://www.igdb.com/games/peregrin",
@@ -22626,9 +22626,9 @@
    "Ambientazione": "Folklore slavo / fiaba / umorismo",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 122766,
    "igdb_id": 122766,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pilgrims",
     "url": "https://www.igdb.com/games/pilgrims",
@@ -22684,9 +22684,9 @@
    "Ambientazione": "Città / pixel art / futuro",
    "Saga": null,
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 22178,
    "igdb_id": 22178,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pixel People",
     "url": "https://www.igdb.com/games/pixel-people",
@@ -22747,9 +22747,9 @@
     "Planet of Lana"
    ],
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 152071,
    "igdb_id": 152071,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Planet of Lana",
     "url": "https://www.igdb.com/games/planet-of-lana",
@@ -22811,9 +22811,9 @@
     "Planet of Lana"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 348200,
    "igdb_id": 348200,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Planet of Lana II: Children of the Leaf",
     "url": "https://www.igdb.com/games/planet-of-lana-ii-children-of-the-leaf",
@@ -22871,9 +22871,9 @@
    "Ambientazione": "Retro / pixel art",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 257224,
    "igdb_id": 257224,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Platform Panic",
     "url": "https://www.igdb.com/games/platform-panic",
@@ -22934,9 +22934,9 @@
    "Ambientazione": "Caverna / natura / fiaba",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 94054,
    "igdb_id": 94054,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pode",
     "url": "https://www.igdb.com/games/pode",
@@ -22995,9 +22995,9 @@
     "PRAGMATA"
    ],
    "Anno": 2026,
-   "ID IGDB": null,
+   "ID IGDB": 134612,
    "igdb_id": 134612,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pragmata",
     "url": "https://www.igdb.com/games/pragmata",
@@ -23084,9 +23084,9 @@
    "Ambientazione": "Minimalista / storia d'amore / quadrati",
    "Saga": null,
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 10719,
    "igdb_id": 10719,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Pretentious Game",
     "url": "https://www.igdb.com/games/pretentious-game",
@@ -23145,9 +23145,9 @@
     "Prey"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 19531,
    "igdb_id": 19531,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Prey",
     "url": "https://www.igdb.com/games/prey--1",
@@ -23265,9 +23265,9 @@
     "Prince of Persia"
    ],
    "Anno": 1989,
-   "ID IGDB": null,
+   "ID IGDB": 284765,
    "igdb_id": 284765,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Prince of Persia",
     "url": "https://www.igdb.com/games/prince-of-persia--7",
@@ -23327,9 +23327,9 @@
     "Prince of Persia"
    ],
    "Anno": 1993,
-   "ID IGDB": null,
+   "ID IGDB": 3164,
    "igdb_id": 3164,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Prince of Persia 2: The Shadow and the Flame",
     "url": "https://www.igdb.com/games/prince-of-persia-2-the-shadow-and-the-flame",
@@ -23392,9 +23392,9 @@
     "Prince of Persia"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 252476,
    "igdb_id": 252476,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Prince of Persia: The Lost Crown",
     "url": "https://www.igdb.com/games/prince-of-persia-the-lost-crown",
@@ -23452,9 +23452,9 @@
    "Ambientazione": "Dark fantasy / regno costiero / ladro / pixel art",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 370008,
    "igdb_id": 370008,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Project Shadowglass",
     "url": "https://www.igdb.com/games/project-shadowglass",
@@ -23608,9 +23608,9 @@
    "Ambientazione": "Fantascienza / arena / deathmatch",
    "Saga": null,
    "Anno": 1999,
-   "ID IGDB": null,
+   "ID IGDB": 355,
    "igdb_id": 355,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Quake III Arena",
     "url": "https://www.igdb.com/games/quake-iii-arena",
@@ -23668,9 +23668,9 @@
    "Ambientazione": "Campagna nebbiosa / anomalie / bicicletta",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 336891,
    "igdb_id": 336891,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Quite a Ride",
     "url": "https://www.igdb.com/games/quite-a-ride",
@@ -23727,9 +23727,9 @@
    "Ambientazione": "Città notturna / pioggia / invisibilità",
    "Saga": null,
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 2969,
    "igdb_id": 2969,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Rain",
     "url": "https://www.igdb.com/games/rain",
@@ -23790,9 +23790,9 @@
     "Rayman"
    ],
    "Anno": 1999,
-   "ID IGDB": null,
+   "ID IGDB": 193313,
    "igdb_id": 193313,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Rayman 2: The Great Escape",
     "url": "https://www.igdb.com/games/rayman-2-the-great-escape--1",
@@ -23854,9 +23854,9 @@
     "Rayman"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 1968,
    "igdb_id": 1968,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Rayman Legends",
     "url": "https://www.igdb.com/games/rayman-legends",
@@ -23913,9 +23913,9 @@
    "Ambientazione": "Post-apocalittico / fine del mondo / tempo / postino",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 325277,
    "igdb_id": 325277,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Recur",
     "url": "https://www.igdb.com/games/recur",
@@ -23975,9 +23975,9 @@
     "Red Dead Redemption"
    ],
    "Anno": 2010,
-   "ID IGDB": null,
+   "ID IGDB": 434,
    "igdb_id": 434,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Red Dead Redemption",
     "url": "https://www.igdb.com/games/red-dead-redemption",
@@ -24040,9 +24040,9 @@
     "Red Dead Redemption"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 25076,
    "igdb_id": 25076,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Red Dead Redemption 2",
     "url": "https://www.igdb.com/games/red-dead-redemption-2",
@@ -24150,9 +24150,9 @@
    "Ambientazione": "Dungeon / fantasy / pixel art retro",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 38943,
    "igdb_id": 38943,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "ReDungeon",
     "url": "https://www.igdb.com/games/redungeon",
@@ -24213,9 +24213,9 @@
    "Ambientazione": "Horror / bioterrorismo / isola prigione",
    "Saga": null,
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 7725,
    "igdb_id": 7725,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Resident Evil: Revelations 2",
     "url": "https://www.igdb.com/games/resident-evil-revelations-2",
@@ -24274,9 +24274,9 @@
    "Ambientazione": "Pirati / Caraibi / umorismo",
    "Saga": null,
    "Anno": 2022,
-   "ID IGDB": null,
+   "ID IGDB": 195517,
    "igdb_id": 195517,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Return to Monkey Island",
     "url": "https://www.igdb.com/games/return-to-monkey-island",
@@ -24333,9 +24333,9 @@
    "Ambientazione": "Fantascienza / pianeta alieno / loop temporale",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 134584,
    "igdb_id": 134584,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Returnal",
     "url": "https://www.igdb.com/games/returnal",
@@ -24391,9 +24391,9 @@
    "Ambientazione": "Consegne / camion / colori",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 87892,
    "igdb_id": 87892,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "RGB Express",
     "url": "https://www.igdb.com/games/rgb-express",
@@ -24452,9 +24452,9 @@
    "Ambientazione": "Isola mediterranea / lutto / mistero",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 7621,
    "igdb_id": 7621,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "RiME",
     "url": "https://www.igdb.com/games/rime",
@@ -24539,9 +24539,9 @@
    "Ambientazione": "Labirinto mutevole / mitologia / civiltà antiche",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 394658,
    "igdb_id": 394658,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Rinthine",
     "url": "https://www.igdb.com/games/rinthine",
@@ -24600,9 +24600,9 @@
     "Tomb Raider"
    ],
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 23331,
    "igdb_id": 23331,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Rise of the Tomb Raider: 20 Year Celebration",
     "url": "https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration",
@@ -24667,9 +24667,9 @@
     "Rising Storm"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 18166,
    "igdb_id": 18166,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Rising Storm 2: Vietnam",
     "url": "https://www.igdb.com/games/rising-storm-2-vietnam",
@@ -24733,9 +24733,9 @@
     "Risk of Rain"
    ],
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 28512,
    "igdb_id": 28512,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Risk of Rain 2",
     "url": "https://www.igdb.com/games/risk-of-rain-2",
@@ -24794,9 +24794,9 @@
    "Ambientazione": "Road trip / USA 1996 / dittatura",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 141543,
    "igdb_id": 141543,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Road 96",
     "url": "https://www.igdb.com/games/road-96",
@@ -24857,9 +24857,9 @@
    "Ambientazione": "Robot / veicoli / fantascienza",
    "Saga": null,
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 7871,
    "igdb_id": 7871,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Robocraft",
     "url": "https://www.igdb.com/games/robocraft",
@@ -24916,9 +24916,9 @@
    "Ambientazione": "Dungeon / fantasy / pixel art retro",
    "Saga": null,
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 59281,
    "igdb_id": 59281,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Rust Bucket",
     "url": "https://www.igdb.com/games/rust-bucket",
@@ -24976,9 +24976,9 @@
    "Ambientazione": "Parole / quiz",
    "Saga": null,
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 58212,
    "igdb_id": 58212,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Ruzzle",
     "url": "https://www.igdb.com/games/ruzzle",
@@ -25036,9 +25036,9 @@
    "Ambientazione": "Deserto / fantascienza / fumetto franco-belga",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 79995,
    "igdb_id": 79995,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Sable",
     "url": "https://www.igdb.com/games/sable",
@@ -25172,9 +25172,9 @@
    "Ambientazione": "Oceano fantasy / pirati / isole",
    "Saga": null,
    "Anno": 2022,
-   "ID IGDB": null,
+   "ID IGDB": 115491,
    "igdb_id": 115491,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Sail Forth",
     "url": "https://www.igdb.com/games/sail-forth",
@@ -25235,9 +25235,9 @@
     "Samorost"
    ],
    "Anno": 2003,
-   "ID IGDB": null,
+   "ID IGDB": 148352,
    "igdb_id": 148352,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Samorost 1",
     "url": "https://www.igdb.com/games/samorost-1",
@@ -25298,9 +25298,9 @@
     "Samorost"
    ],
    "Anno": 2005,
-   "ID IGDB": null,
+   "ID IGDB": 8621,
    "igdb_id": 8621,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Samorost 2",
     "url": "https://www.igdb.com/games/samorost-2",
@@ -25361,9 +25361,9 @@
     "Samorost"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 15537,
    "igdb_id": 15537,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Samorost 3",
     "url": "https://www.igdb.com/games/samorost-3",
@@ -25424,9 +25424,9 @@
    "Ambientazione": "Fantascienza / post-apocalittico / pixel art",
    "Saga": null,
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 115899,
    "igdb_id": 115899,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "ScourgeBringer",
     "url": "https://www.igdb.com/games/scourgebringer",
@@ -25484,9 +25484,9 @@
    "Ambientazione": "Abissi / medusa / buio",
    "Saga": null,
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 143091,
    "igdb_id": 143091,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Seashine",
     "url": "https://www.igdb.com/games/seashine",
@@ -25545,9 +25545,9 @@
    "Ambientazione": "Area 51 / bunker / paranoia / SCP",
    "Saga": null,
    "Anno": 2026,
-   "ID IGDB": null,
+   "ID IGDB": 386228,
    "igdb_id": 386228,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Security 51",
     "url": "https://www.igdb.com/games/security-51",
@@ -25606,9 +25606,9 @@
     "Tomb Raider"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 37777,
    "igdb_id": 37777,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Shadow of the Tomb Raider",
     "url": "https://www.igdb.com/games/shadow-of-the-tomb-raider",
@@ -25671,9 +25671,9 @@
    "Ambientazione": "Fungipunk / surreale / lutto",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 26808,
    "igdb_id": 26808,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "She Remembered Caterpillars",
     "url": "https://www.igdb.com/games/she-remembered-caterpillars",
@@ -25734,9 +25734,9 @@
     "Civilization"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 19130,
    "igdb_id": 19130,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Sid Meier's Civilization VI",
     "url": "https://www.igdb.com/games/sid-meiers-civilization-vi",
@@ -25798,9 +25798,9 @@
     "SimCity"
    ],
    "Anno": 1999,
-   "ID IGDB": null,
+   "ID IGDB": 237,
    "igdb_id": 237,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "SimCity 3000",
     "url": "https://www.igdb.com/games/simcity-3000",
@@ -25860,9 +25860,9 @@
     "SimCity"
    ],
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 20053,
    "igdb_id": 20053,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "SimCity BuildIt",
     "url": "https://www.igdb.com/games/simcity-buildit",
@@ -25922,9 +25922,9 @@
     "SimCity"
    ],
    "Anno": 2007,
-   "ID IGDB": null,
+   "ID IGDB": 1491,
    "igdb_id": 1491,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "SimCity Societies",
     "url": "https://www.igdb.com/games/simcity-societies",
@@ -26035,9 +26035,9 @@
    "Ambientazione": "Vetro / astratto / musica",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 39239,
    "igdb_id": 39239,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Smash Hit",
     "url": "https://www.igdb.com/games/smash-hit",
@@ -26095,9 +26095,9 @@
    "Ambientazione": "Fantascienza / invasione aliena",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 41025,
    "igdb_id": 41025,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Somerville",
     "url": "https://www.igdb.com/games/somerville",
@@ -26154,9 +26154,9 @@
    "Ambientazione": "Islanda / volpe / spiriti",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 107141,
    "igdb_id": 107141,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Spirit of the North",
     "url": "https://www.igdb.com/games/spirit-of-the-north",
@@ -26217,9 +26217,9 @@
    "Ambientazione": "Fantascienza / portali / arena",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 114684,
    "igdb_id": 114684,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Splitgate",
     "url": "https://www.igdb.com/games/splitgate",
@@ -26282,9 +26282,9 @@
     "Splitgate"
    ],
    "Anno": 2025,
-   "ID IGDB": null,
+   "ID IGDB": 308978,
    "igdb_id": 308978,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Splitgate: Arena Reloaded",
     "url": "https://www.igdb.com/games/splitgate-arena-reloaded",
@@ -26347,9 +26347,9 @@
    "Ambientazione": "Post-apocalittico / Zona di esclusione / stalker",
    "Saga": null,
    "Anno": 2022,
-   "ID IGDB": null,
+   "ID IGDB": 325586,
    "igdb_id": 325586,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Stalcraft: X - Operations",
     "url": "https://www.igdb.com/games/stalcraft-x-operations",
@@ -26411,9 +26411,9 @@
    "Ambientazione": "Post-apocalittico / Zona di esclusione / Chernobyl",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 133748,
    "igdb_id": 133748,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Stalzone",
     "url": "https://www.igdb.com/games/stalzone",
@@ -26477,9 +26477,9 @@
     "Star Wars"
    ],
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 134706,
    "igdb_id": 134706,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Star Wars: Squadrons",
     "url": "https://www.igdb.com/games/star-wars-squadrons",
@@ -26543,9 +26543,9 @@
     "Starfield"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 96437,
    "igdb_id": 96437,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Starfield",
     "url": "https://www.igdb.com/games/starfield",
@@ -26632,9 +26632,9 @@
    "Ambientazione": "Architetture / bianco e nero / luce",
    "Saga": null,
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 88061,
    "igdb_id": 88061,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Starman",
     "url": "https://www.igdb.com/games/starman",
@@ -26694,9 +26694,9 @@
     "Stealth Inc."
    ],
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 17959,
    "igdb_id": 17959,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Stealth Inc 2: A Game of Clones",
     "url": "https://www.igdb.com/games/stealth-inc-2-a-game-of-clones",
@@ -26761,9 +26761,9 @@
     "Stealth Inc."
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 20016,
    "igdb_id": 20016,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Stealth Inc: A Clone in the Dark",
     "url": "https://www.igdb.com/games/stealth-inc-a-clone-in-the-dark",
@@ -26820,9 +26820,9 @@
    "Ambientazione": "Horror / anni '80 / retro",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 27094,
    "igdb_id": 27094,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Stories Untold",
     "url": "https://www.igdb.com/games/stories-untold",
@@ -26880,9 +26880,9 @@
    "Ambientazione": "Investigativo / cartoon / topi giganti",
    "Saga": null,
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 107567,
    "igdb_id": 107567,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Stranger Cases",
     "url": "https://www.igdb.com/games/stranger-cases",
@@ -26940,9 +26940,9 @@
     "Styx"
    ],
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 6072,
    "igdb_id": 6072,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Styx: Master of Shadows",
     "url": "https://www.igdb.com/games/styx-master-of-shadows",
@@ -27002,9 +27002,9 @@
     "Styx"
    ],
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 13554,
    "igdb_id": 13554,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Styx: Shards of Darkness",
     "url": "https://www.igdb.com/games/styx-shards-of-darkness",
@@ -27069,9 +27069,9 @@
     "Subnautica"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 9254,
    "igdb_id": 9254,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Subnautica",
     "url": "https://www.igdb.com/games/subnautica",
@@ -27133,9 +27133,9 @@
     "Subnautica"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 107315,
    "igdb_id": 107315,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Subnautica: Below Zero",
     "url": "https://www.igdb.com/games/subnautica-below-zero",
@@ -27192,9 +27192,9 @@
    "Ambientazione": "Sandbox / costruzione / medievale fantasy",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 120727,
    "igdb_id": 120727,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Super Build",
     "url": "https://www.igdb.com/games/super-build",
@@ -27249,9 +27249,9 @@
    "Ambientazione": "Dungeon / fantasy / caccia al tesoro / pixel art",
    "Saga": null,
    "Anno": 2015,
-   "ID IGDB": null,
+   "ID IGDB": 103419,
    "igdb_id": 103419,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Super Dangerous Dungeons",
     "url": "https://www.igdb.com/games/super-dangerous-dungeons",
@@ -27374,9 +27374,9 @@
     "Super Mario"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 23796,
    "igdb_id": 23796,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Super Mario Run",
     "url": "https://www.igdb.com/games/super-mario-run",
@@ -27436,9 +27436,9 @@
     "Super Mario"
    ],
    "Anno": 1990,
-   "ID IGDB": null,
+   "ID IGDB": 1070,
    "igdb_id": 1070,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Super Mario World",
     "url": "https://www.igdb.com/games/super-mario-world",
@@ -27499,9 +27499,9 @@
     "Super Meat Boy"
    ],
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 44129,
    "igdb_id": 44129,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Super Meat Boy Forever",
     "url": "https://www.igdb.com/games/super-meat-boy-forever",
@@ -27560,9 +27560,9 @@
    "Ambientazione": "Spazio / galassia colorata / lo-fi",
    "Saga": null,
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 119363,
    "igdb_id": 119363,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Super Space Club",
     "url": "https://www.igdb.com/games/super-space-club",
@@ -27620,9 +27620,9 @@
    "Ambientazione": "Cyber / minimalista / tempo che scorre con il movimento",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 7205,
    "igdb_id": 7205,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "SuperHot",
     "url": "https://www.igdb.com/games/superhot",
@@ -27682,9 +27682,9 @@
     "Supraland"
    ],
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 89354,
    "igdb_id": 89354,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Supraland",
     "url": "https://www.igdb.com/games/supraland",
@@ -27742,9 +27742,9 @@
    "Ambientazione": "Fantasy pixelato / onirico",
    "Saga": null,
    "Anno": 2011,
-   "ID IGDB": null,
+   "ID IGDB": 2991,
    "igdb_id": 2991,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Superbrothers: Sword & Sworcery EP",
     "url": "https://www.igdb.com/games/superbrothers-sword-sworcery-ep",
@@ -27803,9 +27803,9 @@
    "Ambientazione": "Deserto / mare / surf",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 250620,
    "igdb_id": 250620,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Sword of the Sea",
     "url": "https://www.igdb.com/games/sword-of-the-sea",
@@ -27861,9 +27861,9 @@
    "Ambientazione": "Civiltà / a turni / fantasy",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 57153,
    "igdb_id": 57153,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Battle of Polytopia",
     "url": "https://www.igdb.com/games/the-battle-of-polytopia",
@@ -27920,9 +27920,9 @@
    "Ambientazione": "Regno / lutto / uccelli",
    "Saga": null,
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 105800,
    "igdb_id": 105800,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Birdcage",
     "url": "https://www.igdb.com/games/the-birdcage",
@@ -27981,9 +27981,9 @@
    "Ambientazione": "Escher / architetture impossibili / bianco e nero",
    "Saga": null,
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 8440,
    "igdb_id": 8440,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Bridge",
     "url": "https://www.igdb.com/games/the-bridge",
@@ -28111,9 +28111,9 @@
    "Ambientazione": "Caverna / umorismo nero / luna park sotterraneo",
    "Saga": null,
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 2175,
    "igdb_id": 2175,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Cave",
     "url": "https://www.igdb.com/games/the-cave",
@@ -28175,9 +28175,9 @@
     "The Darkside Detective"
    ],
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 109650,
    "igdb_id": 109650,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Darkside Detective: A Fumble in the Dark",
     "url": "https://www.igdb.com/games/the-darkside-detective-a-fumble-in-the-dark",
@@ -28236,9 +28236,9 @@
    "Ambientazione": "Post-apocalittico / umorismo nero / fine del mondo",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 36846,
    "igdb_id": 36846,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The End Is Nigh",
     "url": "https://www.igdb.com/games/the-end-is-nigh",
@@ -28298,9 +28298,9 @@
    "Ambientazione": "Foresta infetta / band / voce",
    "Saga": null,
    "Anno": 2022,
-   "ID IGDB": null,
+   "ID IGDB": 159958,
    "igdb_id": 159958,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Forest Quartet",
     "url": "https://www.igdb.com/games/the-forest-quartet",
@@ -28360,9 +28360,9 @@
    "Ambientazione": "Mitologia norrena / Vichinghi / runico",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 18751,
    "igdb_id": 18751,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Frostrune",
     "url": "https://www.igdb.com/games/the-frostrune",
@@ -28477,9 +28477,9 @@
    "Ambientazione": "Retrofuturismo / anni ’60",
    "Saga": null,
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 138906,
    "igdb_id": 138906,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Invincible",
     "url": "https://www.igdb.com/games/the-invincible",
@@ -28541,9 +28541,9 @@
     "The Last of Us"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 1009,
    "igdb_id": 1009,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Last of Us",
     "url": "https://www.igdb.com/games/the-last-of-us",
@@ -28605,9 +28605,9 @@
     "The Last of Us"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 340213,
    "igdb_id": 340213,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Last of Us Complete",
     "url": "https://www.igdb.com/games/the-last-of-us-complete",
@@ -28669,9 +28669,9 @@
     "The Last of Us"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 204350,
    "igdb_id": 204350,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Last of Us Part I",
     "url": "https://www.igdb.com/games/the-last-of-us-part-i",
@@ -28765,9 +28765,9 @@
     "The Last of Us"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 26192,
    "igdb_id": 26192,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Last of Us Part II",
     "url": "https://www.igdb.com/games/the-last-of-us-part-ii",
@@ -28831,9 +28831,9 @@
     "The Last Stand"
    ],
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 133375,
    "igdb_id": 133375,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Last Stand: Aftermath",
     "url": "https://www.igdb.com/games/the-last-stand-aftermath",
@@ -28894,9 +28894,9 @@
     "The Legend of Zelda"
    ],
    "Anno": 1993,
-   "ID IGDB": null,
+   "ID IGDB": 1027,
    "igdb_id": 1027,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Legend of Zelda: Link's Awakening DX",
     "url": "https://www.igdb.com/games/the-legend-of-zelda-link-s-awakening-dx",
@@ -28954,9 +28954,9 @@
    "Ambientazione": "Horror / biblioteca / mitologia",
    "Saga": null,
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 96203,
    "igdb_id": 96203,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Librarian",
     "url": "https://www.igdb.com/games/the-librarian",
@@ -29015,9 +29015,9 @@
    "Ambientazione": "Fantascienza sovietica / istituto di ricerca / SCP",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 367776,
    "igdb_id": 367776,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Lift",
     "url": "https://www.igdb.com/games/the-lift--1",
@@ -29072,9 +29072,9 @@
    "Ambientazione": "Isola / dinosauri / survival horror",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 182290,
    "igdb_id": 182290,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Lost Wild",
     "url": "https://www.igdb.com/games/the-lost-wild",
@@ -29129,9 +29129,9 @@
    "Ambientazione": "Dark fantasy / argilla / stop-motion",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 317621,
    "igdb_id": 317621,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Midnight Walk",
     "url": "https://www.igdb.com/games/the-midnight-walk",
@@ -29189,9 +29189,9 @@
    "Ambientazione": "Mitologia ugro-finnica / folklore Komi / paganesimo",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 27358,
    "igdb_id": 27358,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Mooseman",
     "url": "https://www.igdb.com/games/the-mooseman",
@@ -29252,9 +29252,9 @@
    "Ambientazione": "Sandbox / elementi / pixel art",
    "Saga": null,
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 16872,
    "igdb_id": 16872,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Sandbox",
     "url": "https://www.igdb.com/games/the-sandbox",
@@ -29313,9 +29313,9 @@
    "Ambientazione": "Fantascienza / viaggio nel tempo",
    "Saga": null,
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 11444,
    "igdb_id": 11444,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Silent Age",
     "url": "https://www.igdb.com/games/the-silent-age",
@@ -29375,9 +29375,9 @@
    "Ambientazione": "Spagna XVIII secolo / manicomio / Inquisizione",
    "Saga": null,
    "Anno": 2025,
-   "ID IGDB": null,
+   "ID IGDB": 138097,
    "igdb_id": 138097,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Stone of Madness",
     "url": "https://www.igdb.com/games/the-stone-of-madness",
@@ -29436,9 +29436,9 @@
    "Ambientazione": "Horror psicologico / umorismo nero / taverna e cucina",
    "Saga": null,
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 128289,
    "igdb_id": 128289,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Supper",
     "url": "https://www.igdb.com/games/the-supper",
@@ -29555,9 +29555,9 @@
    "Ambientazione": "Campagna polacca / mistero / weird fiction",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 2939,
    "igdb_id": 2939,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Vanishing of Ethan Carter",
     "url": "https://www.igdb.com/games/the-vanishing-of-ethan-carter",
@@ -29617,9 +29617,9 @@
    "Ambientazione": "Isola misteriosa / filosofia / contemplativo",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 5601,
    "igdb_id": 5601,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Witness",
     "url": "https://www.igdb.com/games/the-witness",
@@ -29740,9 +29740,9 @@
    "Ambientazione": "Treni / ferrovie / mappa",
    "Saga": null,
    "Anno": 2004,
-   "ID IGDB": null,
+   "ID IGDB": 267278,
    "igdb_id": 267278,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Ticket to Ride",
     "url": "https://www.igdb.com/games/ticket-to-ride--1",
@@ -29802,9 +29802,9 @@
    "Ambientazione": "Surreale / astratto / bambina e gatto",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 122385,
    "igdb_id": 122385,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Timelie",
     "url": "https://www.igdb.com/games/timelie",
@@ -29858,9 +29858,9 @@
    "Ambientazione": "Post-apocalittico / diorama / zombie / umorismo nero",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 330140,
    "igdb_id": 330140,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Tiny Hero Courier",
     "url": "https://www.igdb.com/games/tiny-hero-courier",
@@ -29916,9 +29916,9 @@
    "Ambientazione": "Ladro / fumetto / fiaba",
    "Saga": null,
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 7554,
    "igdb_id": 7554,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Tiny Thief",
     "url": "https://www.igdb.com/games/tiny-thief",
@@ -29978,9 +29978,9 @@
     "To the Moon"
    ],
    "Anno": 2011,
-   "ID IGDB": null,
+   "ID IGDB": 339932,
    "igdb_id": 339932,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "To the Moon",
     "url": "https://www.igdb.com/games/to-the-moon--1",
@@ -30040,9 +30040,9 @@
    "Ambientazione": "Fotografia / bianco e nero / viaggio",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 118193,
    "igdb_id": 118193,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Toem",
     "url": "https://www.igdb.com/games/toem",
@@ -30103,9 +30103,9 @@
     "Ghost Recon"
    ],
    "Anno": 2007,
-   "ID IGDB": null,
+   "ID IGDB": 1301,
    "igdb_id": 1301,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Tom Clancy's Ghost Recon Advanced Warfighter 2",
     "url": "https://www.igdb.com/games/tom-clancy-s-ghost-recon-advanced-warfighter-2",
@@ -30166,9 +30166,9 @@
     "Tomb of the Mask"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 58348,
    "igdb_id": 58348,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Tomb of the Mask",
     "url": "https://www.igdb.com/games/tomb-of-the-mask",
@@ -30229,9 +30229,9 @@
     "Tomb Raider"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 1164,
    "igdb_id": 1164,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Tomb Raider",
     "url": "https://www.igdb.com/games/tomb-raider--2",
@@ -30361,9 +30361,9 @@
     "Tomb Raider"
    ],
    "Anno": 1997,
-   "ID IGDB": null,
+   "ID IGDB": 1156,
    "igdb_id": 1156,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Tomb Raider II",
     "url": "https://www.igdb.com/games/tomb-raider-ii",
@@ -30492,9 +30492,9 @@
     "Tomb Raider"
    ],
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 381235,
    "igdb_id": 381235,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Tomb Raider: Legacy of Atlantis",
     "url": "https://www.igdb.com/games/tomb-raider-legacy-of-atlantis",
@@ -30580,9 +30580,9 @@
    "Ambientazione": "Torre misteriosa / mostri / fumo tossico",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": null,
+   "ID IGDB": 75968,
    "igdb_id": 75968,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Tower Fortress",
     "url": "https://www.igdb.com/games/tower-fortress",
@@ -30643,9 +30643,9 @@
    "Ambientazione": "Isola fantastica / ricostruzione di villaggi / tribù Shimu",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 250636,
    "igdb_id": 250636,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Towers of Aghasba",
     "url": "https://www.igdb.com/games/towers-of-aghasba",
@@ -30703,9 +30703,9 @@
    "Ambientazione": "Cyberpunk / città retrofuturista / musica",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 3022,
    "igdb_id": 3022,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Transistor",
     "url": "https://www.igdb.com/games/transistor",
@@ -30762,9 +30762,9 @@
    "Ambientazione": "Città / orsi / casual",
    "Saga": null,
    "Anno": 2010,
-   "ID IGDB": null,
+   "ID IGDB": 14405,
    "igdb_id": 14405,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Triple Town",
     "url": "https://www.igdb.com/games/triple-town",
@@ -30823,9 +30823,9 @@
    "Ambientazione": "Quiz / cultura generale",
    "Saga": null,
    "Anno": 2013,
-   "ID IGDB": null,
+   "ID IGDB": 39204,
    "igdb_id": 39204,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Trivia Crack",
     "url": "https://www.igdb.com/games/trivia-crack",
@@ -30884,9 +30884,9 @@
    "Ambientazione": "Thriller / appartamento / loop temporale",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 16612,
    "igdb_id": 16612,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Twelve Minutes",
     "url": "https://www.igdb.com/games/twelve-minutes",
@@ -30943,9 +30943,9 @@
     "Dots"
    ],
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 14047,
    "igdb_id": 14047,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Two Dots",
     "url": "https://www.igdb.com/games/two-dots",
@@ -31003,9 +31003,9 @@
    "Ambientazione": "Giove / colonia mineraria / orangutan e robot",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 151593,
    "igdb_id": 151593,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Universe for Sale",
     "url": "https://www.igdb.com/games/universe-for-sale",
@@ -31065,9 +31065,9 @@
    "Ambientazione": "Treni / ferrovia / biomi / caos cooperativo",
    "Saga": null,
    "Anno": 2020,
-   "ID IGDB": null,
+   "ID IGDB": 115201,
    "igdb_id": 115201,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Unrailed!",
     "url": "https://www.igdb.com/games/unrailed",
@@ -31128,9 +31128,9 @@
     "Unravel"
    ],
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 11170,
    "igdb_id": 11170,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Unravel",
     "url": "https://www.igdb.com/games/unravel",
@@ -31193,9 +31193,9 @@
     "Unravel"
    ],
    "Anno": 2018,
-   "ID IGDB": null,
+   "ID IGDB": 19241,
    "igdb_id": 19241,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Unravel Two",
     "url": "https://www.igdb.com/games/unravel-two",
@@ -31254,9 +31254,9 @@
    "Ambientazione": "Villaggio inglese / umorismo / oca",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 72813,
    "igdb_id": 72813,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Untitled Goose Game",
     "url": "https://www.igdb.com/games/untitled-goose-game",
@@ -31316,9 +31316,9 @@
    "Ambientazione": "Zombie / blocchi / apocalisse",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 7878,
    "igdb_id": 7878,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Unturned",
     "url": "https://www.igdb.com/games/unturned--1",
@@ -31378,9 +31378,9 @@
    "Ambientazione": "Fotografie / surreale / fantascienza",
    "Saga": null,
    "Anno": 2023,
-   "ID IGDB": null,
+   "ID IGDB": 142549,
    "igdb_id": 142549,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Viewfinder",
     "url": "https://www.igdb.com/games/viewfinder",
@@ -31439,9 +31439,9 @@
    "Ambientazione": "Città / urbanistica",
    "Saga": null,
    "Anno": 2011,
-   "ID IGDB": null,
+   "ID IGDB": 88634,
    "igdb_id": 88634,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Virtual City Playground",
     "url": "https://www.igdb.com/games/virtual-city-playground",
@@ -31500,9 +31500,9 @@
    "Ambientazione": "Fantascienza spaziale",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 111846,
    "igdb_id": 111846,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Void Bastards",
     "url": "https://www.igdb.com/games/void-bastards",
@@ -31560,9 +31560,9 @@
    "Ambientazione": "Fantasy / orchi contro umani / Warcraft",
    "Saga": null,
    "Anno": 1995,
-   "ID IGDB": null,
+   "ID IGDB": 130,
    "igdb_id": 130,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Warcraft II: Tides of Darkness",
     "url": "https://www.igdb.com/games/warcraft-ii-tides-of-darkness",
@@ -31621,9 +31621,9 @@
    "Ambientazione": "Fantascienza / laboratorio",
    "Saga": null,
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 2347,
    "igdb_id": 2347,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Warp",
     "url": "https://www.igdb.com/games/warp",
@@ -31685,9 +31685,9 @@
    "Ambientazione": "Soffitta / folklore norreno / Lovecraft",
    "Saga": null,
    "Anno": 2016,
-   "ID IGDB": null,
+   "ID IGDB": 113512,
    "igdb_id": 113512,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "What Never Was",
     "url": "https://www.igdb.com/games/what-never-was",
@@ -31747,9 +31747,9 @@
    "Ambientazione": "Parodia / golf / umorismo",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 64369,
    "igdb_id": 64369,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "WGT Golf",
     "url": "https://www.igdb.com/games/wgt-golf",
@@ -31809,9 +31809,9 @@
     "Wild Arms"
    ],
    "Anno": 1996,
-   "ID IGDB": null,
+   "ID IGDB": 1677,
    "igdb_id": 1677,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Wild Arms",
     "url": "https://www.igdb.com/games/wild-arms",
@@ -31870,9 +31870,9 @@
    "Ambientazione": "Cozy / wilderness / off-grid / umorismo",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 403353,
    "igdb_id": 403353,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Wild N Chill",
     "url": "https://www.igdb.com/games/wild-n-chill",
@@ -31932,9 +31932,9 @@
     "Wipeout"
    ],
    "Anno": 2008,
-   "ID IGDB": null,
+   "ID IGDB": 1544,
    "igdb_id": 1544,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Wipeout HD",
     "url": "https://www.igdb.com/games/wipeout-hd",
@@ -31994,9 +31994,9 @@
    "Ambientazione": "Parole / sfida a distanza",
    "Saga": null,
    "Anno": 2011,
-   "ID IGDB": null,
+   "ID IGDB": 92578,
    "igdb_id": 92578,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Words By Post",
     "url": "https://www.igdb.com/games/words-by-post",
@@ -32054,9 +32054,9 @@
     "FIFA"
    ],
    "Anno": 1998,
-   "ID IGDB": null,
+   "ID IGDB": 3641,
    "igdb_id": 3641,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "World Cup 98",
     "url": "https://www.igdb.com/games/world-cup-98",
@@ -32115,9 +32115,9 @@
    "Ambientazione": "Fantasy / profezia / magia instabile / pixel art",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 215413,
    "igdb_id": 215413,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "World of Anterra",
     "url": "https://www.igdb.com/games/world-of-anterra",
@@ -32178,9 +32178,9 @@
     "Worms"
    ],
    "Anno": 2001,
-   "ID IGDB": null,
+   "ID IGDB": 6294,
    "igdb_id": 6294,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Worms World Party",
     "url": "https://www.igdb.com/games/worms-world-party",
@@ -32240,9 +32240,9 @@
    "Ambientazione": "Horror / rimpatriata del liceo / cittadina",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 115447,
    "igdb_id": 115447,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Worse Than Death",
     "url": "https://www.igdb.com/games/worse-than-death",
@@ -32300,9 +32300,9 @@
    "Ambientazione": "Pixel art retro / fantasy / coniglio / storia d'amore",
    "Saga": null,
    "Anno": 2019,
-   "ID IGDB": null,
+   "ID IGDB": 337091,
    "igdb_id": 337091,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Yeah Bunny 2",
     "url": "https://www.igdb.com/games/yeah-bunny-2",
