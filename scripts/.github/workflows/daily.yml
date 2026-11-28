@@ -1,0 +1,32 @@
+name: Aggiorna catalogo
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # ogni giorno, alle 4:17 UTC
+  workflow_dispatch:        # permette di avviarlo a mano dalla scheda Actions
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Genera games.json
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+        run: python scripts/build.py
+      - name: Salva i file aggiornati
+        run: |
+          git config user.name "catalogo-bot"
+          git config user.email "catalogo-bot@users.noreply.github.com"
+          git add games.json matches.json matches_report.md
+          git diff --cached --quiet || git commit -m "Aggiornamento automatico del catalogo"
+          git push
