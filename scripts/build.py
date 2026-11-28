@@ -74,10 +74,13 @@ def best_match(token, title, year):
         scored.append((s, exact, gy, g))
     if not scored: return None
     scored.sort(key=lambda x: -x[0]); s, exact, gy, g = scored[0]
+    candidates = [{"igdb_id": c[3]["id"], "name": c[3]["name"], "year": c[2], "url": c[3].get("url")}
+                  for c in scored[:5]]
     if exact and (not year or gy == year): conf = "alta"
     elif exact: conf = "media"
     else: conf = "bassa"
-    return {"igdb_id": g["id"], "name": g["name"], "year": gy, "confidence": conf, "url": g.get("url")}
+    return {"igdb_id": g["id"], "name": g["name"], "year": gy, "confidence": conf, "url": g.get("url"),
+            "candidates": candidates}
 
 def igdb_details(token, ids):
     out = {}
@@ -111,7 +114,8 @@ def main():
         notion_id = next((r.get("ID IGDB") for r in rs if r.get("ID IGDB")), None)
         if notion_id:                       # priorità al valore scritto in Notion
             cache[title] = {"igdb_id": int(notion_id), "confidence": "notion"}
-        elif title not in cache or cache[title].get("confidence") == "nessuna":
+        elif (title not in cache or cache[title].get("confidence") == "nessuna"
+              or (cache[title].get("confidence") in ("bassa", "media") and "candidates" not in cache[title])):
             year = next((r.get("Anno") for r in rs if r.get("Anno")), None)
             m = best_match(token, title, int(year) if year else None)
             cache[title] = m or {"igdb_id": None, "confidence": "nessuna"}
@@ -144,6 +148,9 @@ def main():
         lines += [f"## {label} ({len(items)})", ""]
         for t, m in items:
             lines.append(f"- **{t}** → {m.get('name', '—')} ({m.get('year', '?')}), ID {m.get('igdb_id', '—')} {m.get('url') or ''}")
+            if conf in ("nessuna", "bassa"):
+                for i, c in enumerate(m.get("candidates", []), 1):
+                    lines.append(f"    {i}. {c['name']} ({c.get('year') or '?'}), ID {c['igdb_id']} {c.get('url') or ''}")
         lines.append("")
     n = lambda c: sum(1 for m in cache.values() if m.get("confidence") == c)
     lines += [f"Riepilogo: alta {n('alta')}, media {n('media')}, bassa {n('bassa')}, nessuna {n('nessuna')}, da Notion {n('notion')}."]
