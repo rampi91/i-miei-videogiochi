@@ -1,0 +1,154 @@
+# Abbinamenti IGDB da controllare
+
+Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID è giusto, scrivilo nella colonna **ID IGDB** di Notion (stesso numero su tutte le righe del gioco).
+
+## Nessun abbinamento (28)
+
+- **BELOW** → — (?), ID None 
+- **Batman: The Telltale Series - The Enemy Within** → — (?), ID None 
+- **Beyond: Due Anime** → — (?), ID None 
+- **Disney Dinosauri** → — (?), ID None 
+- **Disney Paperino Operazione Papero** → — (?), ID None 
+- **Disney/Pixar Monsters & Co. L’Isola dello Spavento** → — (?), ID None 
+- **Draw With Buddies** → — (?), ID None 
+- **Dreamcage Escape: Two Towers** → — (?), ID None 
+- **EA SPORTS FC Mobile** → — (?), ID None 
+- **Escape Funky Island** → — (?), ID None 
+- **Fallout 2: A Post Nuclear Role Playing Game** → — (?), ID None 
+- **Ghost’n Brothers 1-Bit** → — (?), ID None 
+- **Il Detective del lato Oscuro** → — (?), ID None 
+- **JETT: La Sponda Lontana + Con il Tempo** → — (?), ID None 
+- **Jelly Splash** → — (?), ID None 
+- **Linea: Illuminazione interior** → — (?), ID None 
+- **Little Nightmares I & II Bundle** → — (?), ID None 
+- **Mindsweeper: Puzzle Adventure** → — (?), ID None 
+- **Mondiali FIFA 2002** → — (?), ID None 
+- **Mr. Square** → — (?), ID None 
+- **Nomi Cose Città** → — (?), ID None 
+- **Only If** → — (?), ID None 
+- **PAKO Lite** → — (?), ID None 
+- **PUSH & POP** → — (?), ID None 
+- **Project Winter 2.0: Cabin Fever** → — (?), ID None 
+- **Red Dead Redemption: Terrore dall’Oltretomba** → — (?), ID None 
+- **Sackboy: una grande avventura** → — (?), ID None 
+- **Sky: Figli della Luce** → — (?), ID None 
+
+## Fiducia bassa (65)
+
+- **2 Dreams** → Tower Dream 2 (1998), ID 382927 https://www.igdb.com/games/tower-dream-2
+- **ASTRO’s PLAYROOM** → Astro's Playroom (2020), ID 134597 https://www.igdb.com/games/astros-playroom
+- **Alto’s Adventure** → Alto's Adventure (2015), ID 18130 https://www.igdb.com/games/altos-adventure
+- **Alto’s Odyssey** → Alto's Odyssey (2018), ID 26428 https://www.igdb.com/games/altos-odyssey
+- **Control** → Galaxy Control: Arena Station (2018), ID 89823 https://www.igdb.com/games/galaxy-control-arena-station
+- **Crash Bandicoot 3: Warped** → Crash Bandicoot: Warped (1998), ID 1187 https://www.igdb.com/games/crash-bandicoot-warped
+- **Cube Escape: Harvey’s Box** → Cube Escape: Harvey's Box (2015), ID 75126 https://www.igdb.com/games/cube-escape-harveys-box
+- **Disney’s Aladdin** → Disney's Aladdin (1993), ID 198669 https://www.igdb.com/games/disneys-aladdin--5
+- **Disney’s The Jungle Book** → Disney's The Jungle Book (1994), ID 204616 https://www.igdb.com/games/disneys-the-jungle-book--4
+- **Donkey Kong Country 2: Diddy’s Kong Quest** → Donkey Kong Country 2: Diddy's Kong Quest (1995), ID 1092 https://www.igdb.com/games/donkey-kong-country-2-diddy-s-kong-quest
+- **Dots** → Dot Kareshi: We're 8bit Lovers! II - Tenku no Kissu (2013), ID 206234 https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu
+- **Escape Machine City** → Escape Machine City: Airborne (2021), ID 144824 https://www.igdb.com/games/escape-machine-city-airborne
+- **FIFA 08** → FIFA Soccer 08 (2007), ID 240320 https://www.igdb.com/games/fifa-soccer-08--7
+- **FIFA 10** → FIFA Soccer 10 (2009), ID 3133 https://www.igdb.com/games/fifa-soccer-10
+- **FIFA 2001** → FIFA 2001: Major League Soccer (2000), ID 698 https://www.igdb.com/games/fifa-2001-major-league-soccer
+- **FIFA 98** → FIFA: Road to World Cup 98 (1997), ID 705 https://www.igdb.com/games/fifa-road-to-world-cup-98
+- **Faraway 2** → Faraway 2: Jungle Escape (2018), ID 95645 https://www.igdb.com/games/faraway-2-jungle-escape
+- **Faraway 3** → Faraway 3: Arctic Escape (2018), ID 102700 https://www.igdb.com/games/faraway-3-arctic-escape
+- **Faraway 4** → Faraway 4: Ancient Escape (2018), ID 115052 https://www.igdb.com/games/faraway-4-ancient-escape
+- **Faraway: Tropic Escape** → Faraway 5: Tropic Escape (2019), ID 132015 https://www.igdb.com/games/faraway-5-tropic-escape
+- **Final Fantasy VII Rebirth Twin Pack** → Final Fantasy VII Remake & Rebirth: Twin Pack (2024), ID 266737 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack
+- **Five Nights at Freddy’s: Into the Pit** → Five Nights at Freddy's: Into the Pit (2024), ID 283679 https://www.igdb.com/games/five-nights-at-freddys-into-the-pit
+- **For The King** → King's Quest VIII: The Mask of Eternity (1998), ID 7528 https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity
+- **Full of Stars** → A Sky Full of Stars (2017), ID 76033 https://www.igdb.com/games/a-sky-full-of-stars
+- **GTA Mission Pack #1: London 1969** → Grand Theft Auto: Director's Cut (1999), ID 327467 https://www.igdb.com/games/grand-theft-auto-directors-cut
+- **Gear Up** → Guilty Gear: Strive - Guilty Gear 25th Anniversary: Special Additional Color Pack (2023), ID 264825 https://www.igdb.com/games/guilty-gear-strive-guilty-gear-25th-anniversary-special-additional-color-pack
+- **Ghostrunner 2** → Ghostrunner II (2023), ID 250617 https://www.igdb.com/games/ghostrunner-ii
+- **Grand Theft Auto II** → Grand Theft Auto 2 (1999), ID 200403 https://www.igdb.com/games/grand-theft-auto-2--2
+- **Harry Potter e la Pietra Filosofale** → Harry Potter and the Sorcerer's Stone (2001), ID 341 https://www.igdb.com/games/harry-potter-and-the-sorcerer-s-stone
+- **Home** → Home Sheep Home: Farmageddon Party Edition (2019), ID 123322 https://www.igdb.com/games/home-sheep-home-farmageddon-party-edition
+- **Jotun** → Jotun: Valhalla Edition (2015), ID 14147 https://www.igdb.com/games/jotun-valhalla-edition--2
+- **Journey** → The Sims 4: Journey to Batuu (2020), ID 137294 https://www.igdb.com/games/the-sims-4-journey-to-batuu
+- **LEGO Builder’s Journey** → LEGO Builder's Journey (2019), ID 127985 https://www.igdb.com/games/lego-builders-journey
+- **LEGO Star Wars: La Saga Completa** → LEGO Star Wars: The Complete Saga (2007), ID 2682 https://www.igdb.com/games/lego-star-wars-the-complete-saga
+- **LOVE** → Love Love Love (2019), ID 284242 https://www.igdb.com/games/love-love-love
+- **Mario Kart Tour** → Mario Kart Tour: Holiday Tour (2019), ID 338478 https://www.igdb.com/games/mario-kart-tour-holiday-tour
+- **Marvel’s Spider-Man** → Marvel's Spider-Man: The Heist (2018), ID 109419 https://www.igdb.com/games/marvels-spider-man-the-heist
+- **Marvel’s Spider-Man 2** → Marvel's Spider-Man 2 (2023), ID 127044 https://www.igdb.com/games/marvels-spider-man-2
+- **Marvel’s Spider-Man: Miles Morales** → Marvel's Spider-Man: Miles Morales (2020), ID 134581 https://www.igdb.com/games/marvels-spider-man-miles-morales
+- **Marvel’s Spider-Man: Miles Morales Ultimate Edition** → Marvel's Spider-Man: Miles Morales - Ultimate Edition (2020), ID 138947 https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition
+- **Midnight Scenes Episode 2** → Midnight Scenes Episode 2: The Goodbye Note (2018), ID 123647 https://www.igdb.com/games/midnight-scenes-episode-2-the-goodbye-note
+- **Monument Valley 3** → Monument Valley III (2025), ID 121277 https://www.igdb.com/games/monument-valley-iii
+- **NODE** → Node: The Last Favor of the Antarii (2025), ID 287726 https://www.igdb.com/games/node-the-last-favor-of-the-antarii
+- **No Man’s Sky** → No Man's Sky (2016), ID 3225 https://www.igdb.com/games/no-man-s-sky
+- **Oddworld: Abe’s Exoddus** → Oddworld: Abe's Exoddus (1998), ID 1000 https://www.igdb.com/games/oddworld-abe-s-exoddus
+- **Oddworld: Abe’s Oddysee** → Oddworld: Abe's Oddysee (1997), ID 999 https://www.igdb.com/games/oddworld-abe-s-oddysee
+- **Old Man’s Journey** → Old Man's Journey (2017), ID 21604 https://www.igdb.com/games/old-mans-journey
+- **Only One** → One on One: Dr. J vs. Larry Bird (1983), ID 69833 https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird
+- **Out of Line** → JR East Train Simulator: Nambu Line (Kawasaki to Tachikawa) E233-8000 series Nambu Branchi Line (Hamakawasaki to Shitte) 205-1000 series Tsurumi Line (Tsurumi to Ogimachi,Okawa,Umi-Shibaura) 205-1100 series (2023), ID 324654 https://www.igdb.com/games/jr-east-train-simulator-nambu-line-kawasaki-to-tachikawa-e233-8000-series-nambu-branchi-line-hamakawasaki-to-shitte-205-1000-series-tsurumi-line-tsurumi-to-ogimachi-okawa-umi-shibaura-205-1100-series
+- **Planet of Lana II** → Planet of Lana II: Children of the Leaf (2026), ID 348200 https://www.igdb.com/games/planet-of-lana-ii-children-of-the-leaf
+- **Rise of the Tomb Raider: 20 Years Celebration** → Rise of the Tomb Raider: 20 Year Celebration (2016), ID 23331 https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration
+- **STALCRAFT: X** → Stalcraft: X - Operations (2025), ID 325586 https://www.igdb.com/games/stalcraft-x-operations
+- **Sid Meier’s Civilization VI** → Sid Meier's Civilization VI (2016), ID 19130 https://www.igdb.com/games/sid-meiers-civilization-vi
+- **Super Mario Kart** → Mario Kart Tour: Super Mario Kart Tour (2020), ID 361131 https://www.igdb.com/games/mario-kart-tour-super-mario-kart-tour
+- **Sword & Sworcery** → Superbrothers: Sword & Sworcery EP (2011), ID 2991 https://www.igdb.com/games/superbrothers-sword-sworcery-ep
+- **The Captain** → Marvel Pinball: Captain America (2011), ID 21718 https://www.igdb.com/games/marvel-pinball-captain-america
+- **The Gardens Between** → Oblivious Garden: Carmina Burana - Oblivious Garden: White Day (None), ID 171914 https://www.igdb.com/games/oblivious-garden-carmina-burana-oblivious-garden-white-day
+- **The Last of Us Parte I** → The Last of Us Part I (2022), ID 204350 https://www.igdb.com/games/the-last-of-us-part-i
+- **The Last of Us Parte II** → The Last of Us Part II (2020), ID 26192 https://www.igdb.com/games/the-last-of-us-part-ii
+- **The Legend of Zelda: Link’s Awakening DX** → The Legend of Zelda: Link's Awakening DX (1998), ID 1027 https://www.igdb.com/games/the-legend-of-zelda-link-s-awakening-dx
+- **The Trail** → The Oregon Trail: American Settler (2011), ID 63611 https://www.igdb.com/games/the-oregon-trail-american-settler
+- **Through Abandoned** → Abandoned (2018), ID 343778 https://www.igdb.com/games/abandoned--5
+- **Tom Clancy’s Ghost Recon Advanced Warfighter 2** → Tom Clancy's Ghost Recon Advanced Warfighter 2 (2007), ID 1301 https://www.igdb.com/games/tom-clancy-s-ghost-recon-advanced-warfighter-2
+- **Tomb Raider I** → Tomb Raider (1996), ID 912 https://www.igdb.com/games/tomb-raider
+- **WHAT THE GOLF?** → WGT Golf (2013), ID 64369 https://www.igdb.com/games/wgt-golf
+
+## Fiducia media (47)
+
+- **Amazing Breaker** → Amazing Breaker (2021), ID 65493 https://www.igdb.com/games/amazing-breaker
+- **Among Trees** → Among Trees (2020), ID 106279 https://www.igdb.com/games/among-trees
+- **Another World** → Another_World (2020), ID 224180 https://www.igdb.com/games/another-world--2
+- **BioShock** → BioShock (2014), ID 214791 https://www.igdb.com/games/bioshock--3
+- **Breathedge** → Breathedge (2018), ID 89326 https://www.igdb.com/games/breathedge
+- **Bring You Home** → Bring You Home (2018), ID 87031 https://www.igdb.com/games/bring-you-home
+- **Carcassonne** → Carcassonne (2012), ID 370250 https://www.igdb.com/games/carcassonne--3
+- **Championship Soccer ’94** → Championship Soccer '94 (1993), ID 165410 https://www.igdb.com/games/championship-soccer-94
+- **Chess.com** → Chess.com (2007), ID 121957 https://www.igdb.com/games/chess-dot-com
+- **Darkwood** → Darkwood (2017), ID 17032 https://www.igdb.com/games/darkwood
+- **Doors: Paradox** → Doors: Paradox (2021), ID 174803 https://www.igdb.com/games/doors-paradox
+- **Down in Bermuda** → Down in Bermuda (2019), ID 124396 https://www.igdb.com/games/down-in-bermuda
+- **FIFA 09** → FIFA 09 (2009), ID 240317 https://www.igdb.com/games/fifa-09
+- **Far Cry 2** → Far Cry 2 (2008), ID 317303 https://www.igdb.com/games/far-cry-2--1
+- **Far Cry Classic** → Far Cry Classic (2014), ID 95013 https://www.igdb.com/games/far-cry-classic
+- **Fortnite** → Fortnite (2018), ID 231090 https://www.igdb.com/games/fortnite--2
+- **GNOG** → Gnog (2017), ID 26102 https://www.igdb.com/games/gnog
+- **Ghostbusters: The Video Game** → Ghostbusters: The Video Game (2009), ID 210296 https://www.igdb.com/games/ghostbusters-the-video-game--2
+- **Godus** → Godus (2014), ID 3115 https://www.igdb.com/games/godus
+- **Guacamelee! Super Turbo Championship Edition** → Guacamelee! Super Turbo Championship Edition (2014), ID 8862 https://www.igdb.com/games/guacamelee-super-turbo-championship-edition
+- **JELLIES!** → Jellies! (None), ID 221430 https://www.igdb.com/games/jellies
+- **Kenshō** → Kenshō (2017), ID 81732 https://www.igdb.com/games/kensho
+- **King Rabbit - Puzzle** → King Rabbit: Puzzle (2016), ID 111196 https://www.igdb.com/games/king-rabbit-puzzle
+- **Mass Effect 2** → Mass Effect 2 (2010), ID 74 https://www.igdb.com/games/mass-effect-2
+- **Midnight Ghost Hunt** → Midnight Ghost Hunt (2024), ID 108048 https://www.igdb.com/games/midnight-ghost-hunt
+- **Monument Valley 2** → Monument Valley 2+ (2022), ID 210764 https://www.igdb.com/games/monument-valley-2-plus--1
+- **Peak** → Peak (2025), ID 349524 https://www.igdb.com/games/peak--1
+- **Pretentious Game** → Pretentious Game (2014), ID 10719 https://www.igdb.com/games/pretentious-game
+- **Prince of Persia** → Prince of Persia (1990), ID 284765 https://www.igdb.com/games/prince-of-persia--7
+- **Risk of Rain 2** → Risk of Rain 2 (2020), ID 28512 https://www.igdb.com/games/risk-of-rain-2
+- **Robocraft** → Robocraft (2017), ID 7871 https://www.igdb.com/games/robocraft
+- **Ruzzle** → Ruzzle (None), ID 58212 https://www.igdb.com/games/ruzzle
+- **Samorost 1** → Samorost 1 (2021), ID 148352 https://www.igdb.com/games/samorost-1
+- **Starman** → Starman (2017), ID 88061 https://www.igdb.com/games/starman
+- **Stranger Cases** → Stranger Cases (None), ID 107567 https://www.igdb.com/games/stranger-cases
+- **Super Space Club** → Super Space Club (2024), ID 119363 https://www.igdb.com/games/super-space-club
+- **The Librarian** → The Librarian (2018), ID 96203 https://www.igdb.com/games/the-librarian
+- **The Silent Age** → The Silent Age (2013), ID 11444 https://www.igdb.com/games/the-silent-age
+- **Ticket to Ride** → Ticket to Ride (2023), ID 267278 https://www.igdb.com/games/ticket-to-ride--1
+- **To the Moon** → To the Moon (2025), ID 339932 https://www.igdb.com/games/to-the-moon--1
+- **Tomb Raider III** → Tomb Raider III (2024), ID 266699 https://www.igdb.com/games/tomb-raider-iii
+- **Triple Town** → Triple Town (2012), ID 14405 https://www.igdb.com/games/triple-town
+- **Universe for Sale** → Universe for Sale (2023), ID 151593 https://www.igdb.com/games/universe-for-sale
+- **Unrailed!** → Unrailed! (2019), ID 115201 https://www.igdb.com/games/unrailed
+- **Unturned** → Unturned (2017), ID 7878 https://www.igdb.com/games/unturned--1
+- **What Never Was** → What Never Was (2019), ID 113512 https://www.igdb.com/games/what-never-was
+- **Words By Post** → Words By Post (None), ID 92578 https://www.igdb.com/games/words-by-post
+
+Riepilogo: alta 368, media 47, bassa 65, nessuna 28, da Notion 0.
