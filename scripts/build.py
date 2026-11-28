@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""Legge il database Notion (solo lettura), abbina i giochi a IGDB e scrive
+games.json, matches.json (cache degli abbinamenti) e matches_report.md.
+Non scrive mai su Notion."""
+import json, os, re, sys, time, unicodedata
+from datetime import datetime, timezone
+import requests
+
+NOTION_TOKEN = os.environ["NOTION_TOKEN"]
+TWITCH_ID = os.environ["TWITCH_CLIENT_ID"]
+TWITCH_SECRET = os.environ["TWITCH_CLIENT_SECRET"]
+DATA_SOURCE_ID = "42d98d58-47cc-4ade-b251-cb43fdecc79f"
+GAME_LEVEL = ["Genere", "Caratteristiche", "Prospettiva", "Ambientazione", "Saga", "Anno", "ID IGDB"]
+
+# ---------- Notion (solo lettura) ----------
+def flatten(prop):
+    t = prop["type"]; v = prop[t]
+    if t in ("title", "rich_text"): return "".join(x["plain_text"] for x in v) or None
+    if t == "multi_select": return [x["name"] for x in v]
+    if t in ("select", "status"): return v["name"] if v else None
+    if t == "date": return v["start"] if v else None
+    if t == "formula": return v.get(v["type"])
+    if t == "relation": return [x["id"] for x in v]
+    if t in ("number", "checkbox", "url"): return v
+    return None
+
+def notion_rows():
+    rows, cursor = [], None
+    while True:
+        body = {"page_size": 100}
+        if cursor: body["start_cursor"] = cursor
+        r = requests.post(f"https://api.notion.com/v1/data_sources/{DATA_SOURCE_ID}/query",
+            headers={"Authorization": f"Bearer {NOTION_TOKEN}", "Notion-Version": "2025-09-03"},
+            json=body, timeout=60)
+        r.raise_for_status(); d = r.json()
+        for p in d["results"]:
+            rows.append({k: flatten(v) for k, v in p["properties"].items()} | {"_page": p["id"]})
+        if not d.get("has_more"): return rows
+        cursor = d["next_cursor"]
+
+# ---------- IGDB ----------
+FIELDS = ("name,slug,url,first_release_date,version_parent,cover.image_id,"
+          "rating,rating_count,aggregated_rating,aggregated_rating_count,total_rating,"
+          "involved_companies.developer,involved_companies.company.name")
+
+def igdb_token():
+    r = requests.post("https://id.twitch.tv/oauth2/token", params={
+        "client_id": TWITCH_ID, "client_secret": TWITCH_SECRET, "grant_type": "client_credentials"}, timeout=30)
+    r.raise_for_status(); return r.json()["access_token"]
+
+def igdb(token, body):
+    time.sleep(0.3)  # limite IGDB: 4 richieste al secondo
+    r = requests.post("https://api.igdb.com/v4/games", data=body.encode(),
+        headers={"Client-ID": TWITCH_ID, "Authorization": f"Bearer {token}"}, timeout=60)
+    r.raise_for_status(); return r.json()
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", s.replace("&", "and")).strip()
+
+def year_of(g):
+    ts = g.get("first_release_date")
+    return datetime.fromtimestamp(ts, timezone.utc).year if ts else None
+
+def best_match(token, title, year):
+    q = title.replace('"', '')
+    cands = igdb(token, f'search "{q}"; fields {FIELDS}; limit 10;')
+    scored = []
+    for g in cands:
+        exact = norm(g["name"]) == norm(title)
+        gy = year_of(g)
+        s = (3 if exact else 0) - (2 if g.get("version_parent") else 0)
+        if year and gy: s += 2 if gy == year else 1 if abs(gy - year) == 1 else 0
+        scored.append((s, exact, gy, g))
+    if not scored: return None
+    scored.sort(key=lambda x: -x[0]); s, exact, gy, g = scored[0]
+    if exact and (not year or gy == year): conf = "alta"
+    elif exact: conf = "media"
+    else: conf = "bassa"
+    return {"igdb_id": g["id"], "name": g["name"], "year": gy, "confidence": conf, "url": g.get("url")}
+
+def igdb_details(token, ids):
+    out = {}
+    ids = sorted(ids)
+    for i in range(0, len(ids), 200):
+        chunk = ",".join(map(str, ids[i:i+200]))
+        for g in igdb(token, f"where id = ({chunk}); fields {FIELDS}; limit 200;"):
+            devs = [c["company"]["name"] for c in g.get("involved_companies", []) if c.get("developer") and c.get("company")]
+            cover = g.get("cover", {}).get("image_id")
+            out[g["id"]] = {
+                "name": g["name"], "url": g.get("url"), "year": year_of(g), "developers": devs,
+                "cover": f"https://images.igdb.com/igdb/image/upload/t_cover_big/{cover}.jpg" if cover else None,
+                "rating": g.get("rating"), "rating_count": g.get("rating_count"),
+                "critic_rating": g.get("aggregated_rating"), "critic_count": g.get("aggregated_rating_count"),
+                "total_rating": g.get("total_rating")}
+    return out
+
+# ---------- main ----------
+def main():
+    rows = notion_rows()
+    print(f"Righe Notion: {len(rows)}")
+    games = {}
+    for r in rows:
+        t = r.get("Titolo")
+        if t: games.setdefault(t, []).append(r)
+    print(f"Giochi distinti: {len(games)}")
+
+    cache = json.load(open("matches.json")) if os.path.exists("matches.json") else {}
+    token = igdb_token()
+    for title, rs in games.items():
+        notion_id = next((r.get("ID IGDB") for r in rs if r.get("ID IGDB")), None)
+        if notion_id:                       # priorità al valore scritto in Notion
+            cache[title] = {"igdb_id": int(notion_id), "confidence": "notion"}
+        elif title not in cache or cache[title].get("confidence") == "nessuna":
+            year = next((r.get("Anno") for r in rs if r.get("Anno")), None)
+            m = best_match(token, title, int(year) if year else None)
+            cache[title] = m or {"igdb_id": None, "confidence": "nessuna"}
+            print("abbinato:", title, "->", cache[title].get("name"), cache[title]["confidence"])
+    cache = {k: v for k, v in cache.items() if k in games}   # toglie i giochi spariti da Notion
+    json.dump(cache, open("matches.json", "w"), ensure_ascii=False, indent=1)
+
+    ids = {m["igdb_id"] for m in cache.values() if m.get("igdb_id")}
+    details = igdb_details(token, ids)
+
+    out = []
+    for title in sorted(games, key=norm):
+        rs = games[title]; first = rs[0]; m = cache.get(title, {})
+        g = {"title": title}
+        for k in GAME_LEVEL:
+            g[k] = next((r.get(k) for r in rs if r.get(k)), None)
+        g["igdb_id"] = m.get("igdb_id"); g["igdb_match"] = m.get("confidence")
+        g["igdb"] = details.get(m.get("igdb_id"))
+        g["rows"] = [{k: v for k, v in r.items() if k not in GAME_LEVEL and k != "Titolo" and k != "_page"} for r in rs]
+        out.append(g)
+    json.dump({"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "games": out},
+              open("games.json", "w"), ensure_ascii=False, indent=1)
+
+    # report degli abbinamenti da controllare
+    lines = ["# Abbinamenti IGDB da controllare", "",
+             "Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. "
+             "Se l'ID è giusto, scrivilo nella colonna **ID IGDB** di Notion (stesso numero su tutte le righe del gioco).", ""]
+    for conf, label in (("nessuna", "Nessun abbinamento"), ("bassa", "Fiducia bassa"), ("media", "Fiducia media")):
+        items = [(t, m) for t, m in sorted(cache.items()) if m.get("confidence") == conf]
+        lines += [f"## {label} ({len(items)})", ""]
+        for t, m in items:
+            lines.append(f"- **{t}** → {m.get('name', '—')} ({m.get('year', '?')}), ID {m.get('igdb_id', '—')} {m.get('url') or ''}")
+        lines.append("")
+    n = lambda c: sum(1 for m in cache.values() if m.get("confidence") == c)
+    lines += [f"Riepilogo: alta {n('alta')}, media {n('media')}, bassa {n('bassa')}, nessuna {n('nessuna')}, da Notion {n('notion')}."]
+    open("matches_report.md", "w").write("\n".join(lines))
+    print(lines[-1])
+
+if __name__ == "__main__":
+    sys.exit(main())
