@@ -174,25 +174,33 @@
     "igdb_id": 705,
     "name": "FIFA: Road to World Cup 98",
     "year": 1997,
-    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98"
+    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98",
+    "type": "Main Game",
+    "platforms": "N64, PC, PS1"
    },
    {
     "igdb_id": 228796,
     "name": "FIFA: Road to World Cup 98",
     "year": 1997,
-    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98--3"
+    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98--3",
+    "type": "Port",
+    "platforms": "SNES, Genesis/MegaDrive"
    },
    {
     "igdb_id": 228794,
     "name": "FIFA: Road to World Cup 98",
     "year": 1997,
-    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98--1"
+    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98--1",
+    "type": "Port",
+    "platforms": "Game Boy"
    },
    {
     "igdb_id": 228795,
     "name": "FIFA: Road to World Cup 98",
     "year": 1997,
-    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98--2"
+    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98--2",
+    "type": "Port",
+    "platforms": "Saturn"
    }
   ]
  },
@@ -247,31 +255,41 @@
     "igdb_id": 123322,
     "name": "Home Sheep Home: Farmageddon Party Edition",
     "year": 2019,
-    "url": "https://www.igdb.com/games/home-sheep-home-farmageddon-party-edition"
+    "url": "https://www.igdb.com/games/home-sheep-home-farmageddon-party-edition",
+    "type": "Remaster",
+    "platforms": "PS4, PC, XONE, Switch"
    },
    {
     "igdb_id": 170838,
     "name": "Home Designer: Home Sweet Home",
     "year": 2021,
-    "url": "https://www.igdb.com/games/home-designer-home-sweet-home"
+    "url": "https://www.igdb.com/games/home-designer-home-sweet-home",
+    "type": "Main Game",
+    "platforms": "PC, Switch"
    },
    {
     "igdb_id": 141627,
     "name": "Home Again Home Again",
     "year": 2020,
-    "url": "https://www.igdb.com/games/home-again-home-again"
+    "url": "https://www.igdb.com/games/home-again-home-again",
+    "type": "Main Game",
+    "platforms": "browser"
    },
    {
     "igdb_id": 10415,
     "name": "Home Sheep Home 2",
     "year": 2014,
-    "url": "https://www.igdb.com/games/home-sheep-home-2"
+    "url": "https://www.igdb.com/games/home-sheep-home-2",
+    "type": "Main Game",
+    "platforms": "PC, iOS, Mac"
    },
    {
     "igdb_id": 121331,
     "name": "Home Sweet Home: Episode 2",
     "year": 2019,
-    "url": "https://www.igdb.com/games/home-sweet-home-episode-2"
+    "url": "https://www.igdb.com/games/home-sweet-home-episode-2",
+    "type": "Main Game",
+    "platforms": "PC"
    }
   ]
  },
@@ -322,31 +340,41 @@
     "igdb_id": 109421,
     "name": "Marvel's Spider-Man: Turf Wars",
     "year": 2018,
-    "url": "https://www.igdb.com/games/marvels-spider-man-turf-wars"
+    "url": "https://www.igdb.com/games/marvels-spider-man-turf-wars",
+    "type": "DLC",
+    "platforms": "PS4"
    },
    {
     "igdb_id": 109419,
     "name": "Marvel's Spider-Man: The Heist",
     "year": 2018,
-    "url": "https://www.igdb.com/games/marvels-spider-man-the-heist"
+    "url": "https://www.igdb.com/games/marvels-spider-man-the-heist",
+    "type": "DLC",
+    "platforms": "PS4"
    },
    {
     "igdb_id": 109422,
     "name": "Marvel's Spider-Man: Silver Lining",
     "year": 2018,
-    "url": "https://www.igdb.com/games/marvels-spider-man-silver-lining"
+    "url": "https://www.igdb.com/games/marvels-spider-man-silver-lining",
+    "type": "DLC",
+    "platforms": "PS4"
    },
    {
     "igdb_id": 89103,
     "name": "Marvel Spider-Man Unlimited",
     "year": 2014,
-    "url": "https://www.igdb.com/games/marvel-spider-man-unlimited"
+    "url": "https://www.igdb.com/games/marvel-spider-man-unlimited",
+    "type": "Main Game",
+    "platforms": "Win Phone, Android, iOS"
    },
    {
     "igdb_id": 198900,
     "name": "Marvel Spider-Man",
     "year": 1991,
-    "url": "https://www.igdb.com/games/marvel-spider-man"
+    "url": "https://www.igdb.com/games/marvel-spider-man",
+    "type": "Main Game",
+    "platforms": "Handheld"
    }
   ]
  },
@@ -437,31 +465,41 @@
     "igdb_id": 349524,
     "name": "Peak",
     "year": 2025,
-    "url": "https://www.igdb.com/games/peak--1"
+    "url": "https://www.igdb.com/games/peak--1",
+    "type": "Main Game",
+    "platforms": "Series X|S, Switch 2, PC, PS5"
    },
    {
     "igdb_id": 184150,
     "name": "Peak",
     "year": null,
-    "url": "https://www.igdb.com/games/peak"
+    "url": "https://www.igdb.com/games/peak",
+    "type": "Main Game",
+    "platforms": ""
    },
    {
     "igdb_id": 360757,
     "name": "Peak",
     "year": 2025,
-    "url": "https://www.igdb.com/games/peak--3"
+    "url": "https://www.igdb.com/games/peak--3",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 147837,
     "name": "Dragon Peak",
     "year": 2021,
-    "url": "https://www.igdb.com/games/dragon-peak"
+    "url": "https://www.igdb.com/games/dragon-peak",
+    "type": "Main Game",
+    "platforms": "PC, Switch"
    },
    {
     "igdb_id": 358988,
     "name": "No Road to Peak: Together",
     "year": 2025,
-    "url": "https://www.igdb.com/games/no-road-to-peak-together"
+    "url": "https://www.igdb.com/games/no-road-to-peak-together",
+    "type": "Main Game",
+    "platforms": "PC"
    }
   ]
  },
@@ -476,31 +514,41 @@
     "igdb_id": 382927,
     "name": "Tower Dream 2",
     "year": 1998,
-    "url": "https://www.igdb.com/games/tower-dream-2"
+    "url": "https://www.igdb.com/games/tower-dream-2",
+    "type": "Main Game",
+    "platforms": "PS1"
    },
    {
     "igdb_id": 419694,
     "name": "My Home Dream 2",
     "year": 1999,
-    "url": "https://www.igdb.com/games/my-home-dream-2"
+    "url": "https://www.igdb.com/games/my-home-dream-2",
+    "type": "Main Game",
+    "platforms": "PS1"
    },
    {
     "igdb_id": 224118,
     "name": "How 2 Dreams",
     "year": 2022,
-    "url": "https://www.igdb.com/games/how-2-dreams"
+    "url": "https://www.igdb.com/games/how-2-dreams",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 397567,
     "name": "Dare to Dream 2",
     "year": null,
-    "url": "https://www.igdb.com/games/dare-to-dream-2"
+    "url": "https://www.igdb.com/games/dare-to-dream-2",
+    "type": "Main Game",
+    "platforms": ""
    },
    {
     "igdb_id": 272121,
     "name": "A Dream 2",
     "year": 2009,
-    "url": "https://www.igdb.com/games/a-dream-2"
+    "url": "https://www.igdb.com/games/a-dream-2",
+    "type": "Mod",
+    "platforms": "PC"
    }
   ]
  },
@@ -551,31 +599,41 @@
     "igdb_id": 206234,
     "name": "Dot Kareshi: We're 8bit Lovers! II - Tenku no Kissu",
     "year": 2013,
-    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu"
+    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 206232,
     "name": "Dot Kareshi: We're 8bit Lovers! III - Yami no Hanayome",
     "year": 2013,
-    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-iii-yami-no-hanayome"
+    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-iii-yami-no-hanayome",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 206242,
     "name": "Dot Kareshi: We're 8bit Lovers! I - Densetsu no Otome",
     "year": 2013,
-    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-i-densetsu-no-otome"
+    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-i-densetsu-no-otome",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 97186,
     "name": "Dot to Dot: Connect the Dots",
     "year": null,
-    "url": "https://www.igdb.com/games/dot-to-dot-connect-the-dots"
+    "url": "https://www.igdb.com/games/dot-to-dot-connect-the-dots",
+    "type": "Main Game",
+    "platforms": ""
    },
    {
     "igdb_id": 295766,
     "name": "Dot & Dot Dungeons",
     "year": 2024,
-    "url": "https://www.igdb.com/games/dot-and-dot-dungeons"
+    "url": "https://www.igdb.com/games/dot-and-dot-dungeons",
+    "type": "Main Game",
+    "platforms": "PC"
    }
   ]
  },
@@ -722,31 +780,41 @@
     "igdb_id": 343778,
     "name": "Abandoned",
     "year": 2018,
-    "url": "https://www.igdb.com/games/abandoned--5"
+    "url": "https://www.igdb.com/games/abandoned--5",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 115225,
     "name": "Through Abandoned: The Refuge",
     "year": 2019,
-    "url": "https://www.igdb.com/games/through-abandoned-the-refuge"
+    "url": "https://www.igdb.com/games/through-abandoned-the-refuge",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 268033,
     "name": "Abandon: The Town",
     "year": 2015,
-    "url": "https://www.igdb.com/games/abandon-the-town"
+    "url": "https://www.igdb.com/games/abandon-the-town",
+    "type": "Mod",
+    "platforms": "PC"
    },
    {
     "igdb_id": 31779,
     "name": "Through Abandoned 2: The Forest",
     "year": 2016,
-    "url": "https://www.igdb.com/games/through-abandoned-2-the-forest"
+    "url": "https://www.igdb.com/games/through-abandoned-2-the-forest",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 315182,
     "name": "The Abandoned",
     "year": null,
-    "url": "https://www.igdb.com/games/the-abandoned--2"
+    "url": "https://www.igdb.com/games/the-abandoned--2",
+    "type": "Main Game",
+    "platforms": ""
    }
   ]
  },
@@ -789,7 +857,9 @@
     "igdb_id": 144824,
     "name": "Escape Machine City: Airborne",
     "year": 2021,
-    "url": "https://www.igdb.com/games/escape-machine-city-airborne"
+    "url": "https://www.igdb.com/games/escape-machine-city-airborne",
+    "type": "Main Game",
+    "platforms": "Android, PC"
    }
   ]
  },
@@ -820,31 +890,41 @@
     "igdb_id": 69833,
     "name": "One on One: Dr. J vs. Larry Bird",
     "year": 1983,
-    "url": "https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird"
+    "url": "https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird",
+    "type": "Main Game",
+    "platforms": "colecovision, Atari7800, Atari8bit, ?, C64, ZXS, ?, ?, Mac, Amiga, Apple]["
    },
    {
     "igdb_id": 198783,
     "name": "Jordan vs. Bird: One on One",
     "year": 1989,
-    "url": "https://www.igdb.com/games/jordan-vs-bird-one-on-one--1"
+    "url": "https://www.igdb.com/games/jordan-vs-bird-one-on-one--1",
+    "type": "Port",
+    "platforms": "Handheld"
    },
    {
     "igdb_id": 325771,
     "name": "DCS World: F/A-18C Raven One Сampaign by Baltic Dragon",
     "year": 2020,
-    "url": "https://www.igdb.com/games/dcs-world-f-slash-a-18c-raven-one-sampaign-by-baltic-dragon"
+    "url": "https://www.igdb.com/games/dcs-world-f-slash-a-18c-raven-one-sampaign-by-baltic-dragon",
+    "type": "DLC",
+    "platforms": "PC"
    },
    {
     "igdb_id": 325777,
     "name": "DCS World: F/A-18C Raven One: Dominant Fury Campaign by Baltic Dragon",
     "year": 2022,
-    "url": "https://www.igdb.com/games/dcs-world-f-slash-a-18c-raven-one-dominant-fury-campaign-by-baltic-dragon"
+    "url": "https://www.igdb.com/games/dcs-world-f-slash-a-18c-raven-one-dominant-fury-campaign-by-baltic-dragon",
+    "type": "DLC",
+    "platforms": "PC"
    },
    {
     "igdb_id": 251159,
     "name": "One.",
     "year": 2023,
-    "url": "https://www.igdb.com/games/one--6"
+    "url": "https://www.igdb.com/games/one--6",
+    "type": "Remake",
+    "platforms": "PC, Switch"
    }
   ]
  },
@@ -871,31 +951,41 @@
     "igdb_id": 63611,
     "name": "The Oregon Trail: American Settler",
     "year": 2011,
-    "url": "https://www.igdb.com/games/the-oregon-trail-american-settler"
+    "url": "https://www.igdb.com/games/the-oregon-trail-american-settler",
+    "type": "Main Game",
+    "platforms": "iOS"
    },
    {
     "igdb_id": 188913,
     "name": "Trail Out",
     "year": 2022,
-    "url": "https://www.igdb.com/games/trail-out"
+    "url": "https://www.igdb.com/games/trail-out",
+    "type": "Main Game",
+    "platforms": "Series X|S, PC, PS5, Switch"
    },
    {
     "igdb_id": 39996,
     "name": "Vapor Trail",
     "year": 1989,
-    "url": "https://www.igdb.com/games/vapor-trail"
+    "url": "https://www.igdb.com/games/vapor-trail",
+    "type": "Main Game",
+    "platforms": "Arcade, Genesis/MegaDrive"
    },
    {
     "igdb_id": 206588,
     "name": "Ronin Trail",
     "year": null,
-    "url": "https://www.igdb.com/games/ronin-trail"
+    "url": "https://www.igdb.com/games/ronin-trail",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 267628,
     "name": "The Legend of Heroes: Trails of Cold Steel III / The Legend of Heroes: Trails of Cold Steel IV",
     "year": 2024,
-    "url": "https://www.igdb.com/games/the-legend-of-heroes-trails-of-cold-steel-iii-slash-the-legend-of-heroes-trails-of-cold-steel-iv"
+    "url": "https://www.igdb.com/games/the-legend-of-heroes-trails-of-cold-steel-iii-slash-the-legend-of-heroes-trails-of-cold-steel-iv",
+    "type": "Bundle",
+    "platforms": "PS5"
    }
   ]
  },
@@ -910,31 +1000,41 @@
     "igdb_id": 76033,
     "name": "A Sky Full of Stars",
     "year": 2017,
-    "url": "https://www.igdb.com/games/a-sky-full-of-stars"
+    "url": "https://www.igdb.com/games/a-sky-full-of-stars",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 74384,
     "name": "Star Ocean: The Last Hope - 4K & Full HD Remaster",
     "year": 2017,
-    "url": "https://www.igdb.com/games/star-ocean-the-last-hope-4k-and-full-hd-remaster"
+    "url": "https://www.igdb.com/games/star-ocean-the-last-hope-4k-and-full-hd-remaster",
+    "type": "Remaster",
+    "platforms": "PS4, PC"
    },
    {
     "igdb_id": 150234,
     "name": "A Sky Full of Stars Fine Days",
     "year": 2016,
-    "url": "https://www.igdb.com/games/a-sky-full-of-stars-fine-days"
+    "url": "https://www.igdb.com/games/a-sky-full-of-stars-fine-days",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 150590,
     "name": "A Sky Full of Stars Interstellar Focus",
     "year": 2018,
-    "url": "https://www.igdb.com/games/a-sky-full-of-stars-interstellar-focus"
+    "url": "https://www.igdb.com/games/a-sky-full-of-stars-interstellar-focus",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 204098,
     "name": "It's Full of Stars",
     "year": null,
-    "url": "https://www.igdb.com/games/its-full-of-stars"
+    "url": "https://www.igdb.com/games/its-full-of-stars",
+    "type": "Main Game",
+    "platforms": "PC"
    }
   ]
  },
@@ -961,31 +1061,41 @@
     "igdb_id": 338478,
     "name": "Mario Kart Tour: Holiday Tour",
     "year": 2019,
-    "url": "https://www.igdb.com/games/mario-kart-tour-holiday-tour"
+    "url": "https://www.igdb.com/games/mario-kart-tour-holiday-tour",
+    "type": "Season",
+    "platforms": "Android, iOS"
    },
    {
     "igdb_id": 338476,
     "name": "Mario Kart Tour: Winter Tour",
     "year": 2019,
-    "url": "https://www.igdb.com/games/mario-kart-tour-winter-tour"
+    "url": "https://www.igdb.com/games/mario-kart-tour-winter-tour",
+    "type": "Season",
+    "platforms": "Android, iOS"
    },
    {
     "igdb_id": 338475,
     "name": "Mario Kart Tour: Paris Tour",
     "year": 2019,
-    "url": "https://www.igdb.com/games/mario-kart-tour-paris-tour"
+    "url": "https://www.igdb.com/games/mario-kart-tour-paris-tour",
+    "type": "Season",
+    "platforms": "Android, iOS"
    },
    {
     "igdb_id": 338473,
     "name": "Mario Kart Tour: Tokyo Tour",
     "year": 2019,
-    "url": "https://www.igdb.com/games/mario-kart-tour-tokyo-tour"
+    "url": "https://www.igdb.com/games/mario-kart-tour-tokyo-tour",
+    "type": "Season",
+    "platforms": "Android, iOS"
    },
    {
     "igdb_id": 338477,
     "name": "Mario Kart Tour: London Tour",
     "year": 2019,
-    "url": "https://www.igdb.com/games/mario-kart-tour-london-tour"
+    "url": "https://www.igdb.com/games/mario-kart-tour-london-tour",
+    "type": "Season",
+    "platforms": "Android, iOS"
    }
   ]
  },
@@ -1104,13 +1214,17 @@
     "igdb_id": 266737,
     "name": "Final Fantasy VII Remake & Rebirth: Twin Pack",
     "year": 2024,
-    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack"
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack",
+    "type": "Bundle",
+    "platforms": "PC, PS5"
    },
    {
     "igdb_id": 266738,
     "name": "Final Fantasy VII Remake & Rebirth: Digital Deluxe Twin Pack",
     "year": 2024,
-    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-digital-deluxe-twin-pack"
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-digital-deluxe-twin-pack",
+    "type": "Bundle",
+    "platforms": "PC, PS5"
    }
   ]
  },
@@ -1141,19 +1255,25 @@
     "igdb_id": 266699,
     "name": "Tomb Raider III",
     "year": 2024,
-    "url": "https://www.igdb.com/games/tomb-raider-iii"
+    "url": "https://www.igdb.com/games/tomb-raider-iii",
+    "type": "Remaster",
+    "platforms": "Series X|S, PS4, PC, PS5, XONE, Switch"
    },
    {
     "igdb_id": 1157,
     "name": "Tomb Raider III: Adventures of Lara Croft",
     "year": 1998,
-    "url": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft"
+    "url": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft",
+    "type": "Main Game",
+    "platforms": "PS3, PC, Mac, PS1, PSP"
    },
    {
     "igdb_id": 43689,
     "name": "Tomb Raider III: Adventures of Lara Croft - Collector's Edition",
     "year": 2012,
-    "url": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft-collectors-edition"
+    "url": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft-collectors-edition",
+    "type": "Main Game",
+    "platforms": "PC"
    }
   ]
  },
@@ -1172,31 +1292,41 @@
     "igdb_id": 912,
     "name": "Tomb Raider",
     "year": 1996,
-    "url": "https://www.igdb.com/games/tomb-raider"
+    "url": "https://www.igdb.com/games/tomb-raider",
+    "type": "Main Game",
+    "platforms": "?, PS3, N64, PC, DOS, Saturn, PS1, PSP"
    },
    {
     "igdb_id": 154439,
     "name": "Tomb Raider 1+2+3",
     "year": 2012,
-    "url": "https://www.igdb.com/games/tomb-raider-1-plus-2-plus-3"
+    "url": "https://www.igdb.com/games/tomb-raider-1-plus-2-plus-3",
+    "type": "Bundle",
+    "platforms": "PC"
    },
    {
     "igdb_id": 299439,
     "name": "Tomb Raider Collection 1",
     "year": 2024,
-    "url": "https://www.igdb.com/games/tomb-raider-collection-1"
+    "url": "https://www.igdb.com/games/tomb-raider-collection-1",
+    "type": "Bundle",
+    "platforms": "Evercade"
    },
    {
     "igdb_id": 331905,
     "name": "Tomb Raider I-VI Remastered",
     "year": 2025,
-    "url": "https://www.igdb.com/games/tomb-raider-i-vi-remastered"
+    "url": "https://www.igdb.com/games/tomb-raider-i-vi-remastered",
+    "type": "Bundle",
+    "platforms": "Series X|S, PS4, PC, PS5, XONE, Switch"
    },
    {
     "igdb_id": 266683,
     "name": "Tomb Raider I•II•III Remastered",
     "year": 2024,
-    "url": "https://www.igdb.com/games/tomb-raider-i-star-ii-star-iii-remastered"
+    "url": "https://www.igdb.com/games/tomb-raider-i-star-ii-star-iii-remastered",
+    "type": "Bundle",
+    "platforms": "Series X|S, PS4, Switch 2, Android, PC, iOS, PS5, XONE, Switch"
    }
   ]
  },
@@ -1879,31 +2009,41 @@
     "igdb_id": 324654,
     "name": "JR East Train Simulator: Nambu Line (Kawasaki to Tachikawa) E233-8000 series Nambu Branchi Line (Hamakawasaki to Shitte) 205-1000 series Tsurumi Line (Tsurumi to Ogimachi,Okawa,Umi-Shibaura) 205-1100 series",
     "year": 2023,
-    "url": "https://www.igdb.com/games/jr-east-train-simulator-nambu-line-kawasaki-to-tachikawa-e233-8000-series-nambu-branchi-line-hamakawasaki-to-shitte-205-1000-series-tsurumi-line-tsurumi-to-ogimachi-okawa-umi-shibaura-205-1100-series"
+    "url": "https://www.igdb.com/games/jr-east-train-simulator-nambu-line-kawasaki-to-tachikawa-e233-8000-series-nambu-branchi-line-hamakawasaki-to-shitte-205-1000-series-tsurumi-line-tsurumi-to-ogimachi-okawa-umi-shibaura-205-1100-series",
+    "type": "DLC",
+    "platforms": "PC"
    },
    {
     "igdb_id": 54772,
     "name": "A Clockwork Ley-Line: Flowers Falling in the Morning Mist",
     "year": 2015,
-    "url": "https://www.igdb.com/games/a-clockwork-ley-line-flowers-falling-in-the-morning-mist"
+    "url": "https://www.igdb.com/games/a-clockwork-ley-line-flowers-falling-in-the-morning-mist",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 63134,
     "name": "Line Drop: Spirit Catcher",
     "year": 2013,
-    "url": "https://www.igdb.com/games/line-drop-spirit-catcher"
+    "url": "https://www.igdb.com/games/line-drop-spirit-catcher",
+    "type": "Main Game",
+    "platforms": "Android, iOS"
    },
    {
     "igdb_id": 75744,
     "name": "One Piece: Maboroshi no Grand Line Boukenki!",
     "year": 2002,
-    "url": "https://www.igdb.com/games/one-piece-maboroshi-no-grand-line-boukenki--1"
+    "url": "https://www.igdb.com/games/one-piece-maboroshi-no-grand-line-boukenki--1",
+    "type": "Main Game",
+    "platforms": "GBC"
    },
    {
     "igdb_id": 23780,
     "name": "Thomas & Friends: Building the New Line",
     "year": 2002,
-    "url": "https://www.igdb.com/games/thomas-and-friends-building-the-new-line"
+    "url": "https://www.igdb.com/games/thomas-and-friends-building-the-new-line",
+    "type": "Main Game",
+    "platforms": "PC, Mac"
    }
   ]
  },
@@ -1942,31 +2082,41 @@
     "igdb_id": 284242,
     "name": "Love Love Love",
     "year": 2019,
-    "url": "https://www.igdb.com/games/love-love-love"
+    "url": "https://www.igdb.com/games/love-love-love",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 186660,
     "name": "My Candy Love: Love Life",
     "year": 2020,
-    "url": "https://www.igdb.com/games/my-candy-love-love-life"
+    "url": "https://www.igdb.com/games/my-candy-love-love-life",
+    "type": "Season",
+    "platforms": "browser, Win Phone, Android, iOS"
    },
    {
     "igdb_id": 64508,
     "name": "Kid Klown in Crazy Chase 2: Love Love Hani Soudatsusen",
     "year": 1996,
-    "url": "https://www.igdb.com/games/kid-klown-in-crazy-chase-2-love-love-hani-soudatsusen"
+    "url": "https://www.igdb.com/games/kid-klown-in-crazy-chase-2-love-love-hani-soudatsusen",
+    "type": "Main Game",
+    "platforms": "PS3, PS1, PSP"
    },
    {
     "igdb_id": 150239,
     "name": "OshiRabu: Waifus Over Husbandos - Love or Die",
     "year": 2021,
-    "url": "https://www.igdb.com/games/oshirabu-waifus-over-husbandos-love-or-die"
+    "url": "https://www.igdb.com/games/oshirabu-waifus-over-husbandos-love-or-die",
+    "type": "Main Game",
+    "platforms": "PC, Switch"
    },
    {
     "igdb_id": 172713,
     "name": "Love of Renai Koutei of Love!",
     "year": 2013,
-    "url": "https://www.igdb.com/games/love-of-renai-koutei-of-love"
+    "url": "https://www.igdb.com/games/love-of-renai-koutei-of-love",
+    "type": "Main Game",
+    "platforms": "PC, Vita"
    }
   ]
  },
@@ -2089,31 +2239,41 @@
     "igdb_id": 3133,
     "name": "FIFA Soccer 10",
     "year": 2009,
-    "url": "https://www.igdb.com/games/fifa-soccer-10"
+    "url": "https://www.igdb.com/games/fifa-soccer-10",
+    "type": "Main Game",
+    "platforms": "PS3, X360"
+   },
+   {
+    "igdb_id": 240334,
+    "name": "FIFA Soccer 10",
+    "year": 2009,
+    "url": "https://www.igdb.com/games/fifa-soccer-10--4",
+    "type": "Port",
+    "platforms": "Android, iOS"
    },
    {
     "igdb_id": 240335,
     "name": "FIFA Soccer 10",
     "year": 2009,
-    "url": "https://www.igdb.com/games/fifa-soccer-10--5"
+    "url": "https://www.igdb.com/games/fifa-soccer-10--5",
+    "type": "Port",
+    "platforms": "PSP"
    },
    {
     "igdb_id": 240332,
     "name": "FIFA Soccer 10",
     "year": 2009,
-    "url": "https://www.igdb.com/games/fifa-soccer-10--2"
+    "url": "https://www.igdb.com/games/fifa-soccer-10--2",
+    "type": "Port",
+    "platforms": "Wii"
    },
    {
     "igdb_id": 240333,
     "name": "FIFA Soccer 10",
     "year": 2009,
-    "url": "https://www.igdb.com/games/fifa-soccer-10--3"
-   },
-   {
-    "igdb_id": 240336,
-    "name": "FIFA Soccer 10",
-    "year": 2009,
-    "url": "https://www.igdb.com/games/fifa-soccer-10--6"
+    "url": "https://www.igdb.com/games/fifa-soccer-10--3",
+    "type": "Port",
+    "platforms": "NDS"
    }
   ]
  },
@@ -2132,31 +2292,41 @@
     "igdb_id": 240320,
     "name": "FIFA Soccer 08",
     "year": 2007,
-    "url": "https://www.igdb.com/games/fifa-soccer-08--7"
+    "url": "https://www.igdb.com/games/fifa-soccer-08--7",
+    "type": "Port",
+    "platforms": "Genesis/MegaDrive, Mobile"
    },
    {
     "igdb_id": 240319,
     "name": "FIFA Soccer 08",
     "year": 2007,
-    "url": "https://www.igdb.com/games/fifa-soccer-08--6"
+    "url": "https://www.igdb.com/games/fifa-soccer-08--6",
+    "type": "Port",
+    "platforms": "PSP"
    },
    {
     "igdb_id": 240316,
     "name": "FIFA Soccer 08",
     "year": 2007,
-    "url": "https://www.igdb.com/games/fifa-soccer-08--4"
+    "url": "https://www.igdb.com/games/fifa-soccer-08--4",
+    "type": "Port",
+    "platforms": "Mobile"
    },
    {
     "igdb_id": 229182,
     "name": "FIFA Soccer 08",
     "year": 2007,
-    "url": "https://www.igdb.com/games/fifa-soccer-08--1"
+    "url": "https://www.igdb.com/games/fifa-soccer-08--1",
+    "type": "Port",
+    "platforms": "Wii"
    },
    {
     "igdb_id": 3135,
     "name": "FIFA Soccer 08",
     "year": 2007,
-    "url": "https://www.igdb.com/games/fifa-soccer-08"
+    "url": "https://www.igdb.com/games/fifa-soccer-08",
+    "type": "Main Game",
+    "platforms": "PS3, X360"
    }
   ]
  },
@@ -2203,25 +2373,33 @@
     "igdb_id": 95013,
     "name": "Far Cry Classic",
     "year": 2014,
-    "url": "https://www.igdb.com/games/far-cry-classic"
+    "url": "https://www.igdb.com/games/far-cry-classic",
+    "type": "Port",
+    "platforms": "PS3, X360"
    },
    {
     "igdb_id": 86389,
     "name": "Far Cry 3: Classic Edition",
     "year": 2018,
-    "url": "https://www.igdb.com/games/far-cry-3-classic-edition"
+    "url": "https://www.igdb.com/games/far-cry-3-classic-edition",
+    "type": "Port",
+    "platforms": "Series X|S, PS4, Switch 2, PS5, XONE"
    },
    {
     "igdb_id": 188063,
     "name": "Far Cry 3: Blood Dragon - Classic Edition",
     "year": 2021,
-    "url": "https://www.igdb.com/games/far-cry-3-blood-dragon-classic-edition"
+    "url": "https://www.igdb.com/games/far-cry-3-blood-dragon-classic-edition",
+    "type": "Port",
+    "platforms": "Series X|S, PS4, Switch 2, PS5, XONE"
    },
    {
     "igdb_id": 529,
     "name": "Far Cry 3",
     "year": 2012,
-    "url": "https://www.igdb.com/games/far-cry-3"
+    "url": "https://www.igdb.com/games/far-cry-3",
+    "type": "Main Game",
+    "platforms": "PS3, PC, X360"
    }
   ]
  },
@@ -2268,7 +2446,9 @@
     "igdb_id": 327467,
     "name": "Grand Theft Auto: Director's Cut",
     "year": 1999,
-    "url": "https://www.igdb.com/games/grand-theft-auto-directors-cut"
+    "url": "https://www.igdb.com/games/grand-theft-auto-directors-cut",
+    "type": "Bundle",
+    "platforms": "PC, DOS, PS1"
    }
   ]
  },
@@ -2291,13 +2471,17 @@
     "igdb_id": 698,
     "name": "FIFA 2001: Major League Soccer",
     "year": 2000,
-    "url": "https://www.igdb.com/games/fifa-2001-major-league-soccer"
+    "url": "https://www.igdb.com/games/fifa-2001-major-league-soccer",
+    "type": "Main Game",
+    "platforms": "PC, PS2"
    },
    {
     "igdb_id": 240243,
     "name": "FIFA 2001: Major League Soccer",
     "year": 2000,
-    "url": "https://www.igdb.com/games/fifa-2001-major-league-soccer--1"
+    "url": "https://www.igdb.com/games/fifa-2001-major-league-soccer--1",
+    "type": "Port",
+    "platforms": "PS1"
    }
   ]
  },
@@ -2376,31 +2560,41 @@
     "igdb_id": 7528,
     "name": "King's Quest VIII: The Mask of Eternity",
     "year": 1998,
-    "url": "https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity"
+    "url": "https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 48148,
     "name": "King of Kings: The Early Years",
     "year": 1991,
-    "url": "https://www.igdb.com/games/king-of-kings-the-early-years"
+    "url": "https://www.igdb.com/games/king-of-kings-the-early-years",
+    "type": "Main Game",
+    "platforms": "NES"
    },
    {
     "igdb_id": 325720,
     "name": "DCS World: A-10C Operation Agile Spear Campaign by Combat King Simulations",
     "year": 2022,
-    "url": "https://www.igdb.com/games/dcs-world-a-10c-operation-agile-spear-campaign-by-combat-king-simulations"
+    "url": "https://www.igdb.com/games/dcs-world-a-10c-operation-agile-spear-campaign-by-combat-king-simulations",
+    "type": "DLC",
+    "platforms": "PC"
    },
    {
     "igdb_id": 15429,
     "name": "The King of Fighters '98",
     "year": 1998,
-    "url": "https://www.igdb.com/games/the-king-of-fighters-98"
+    "url": "https://www.igdb.com/games/the-king-of-fighters-98",
+    "type": "Main Game",
+    "platforms": "Arcade, neogeoaes, PS3, Wii, Android, iOS, PS1, PSP, ?"
    },
    {
     "igdb_id": 113104,
     "name": "The King of Fighters XV",
     "year": 2022,
-    "url": "https://www.igdb.com/games/the-king-of-fighters-xv"
+    "url": "https://www.igdb.com/games/the-king-of-fighters-xv",
+    "type": "Main Game",
+    "platforms": "Series X|S, PS4, PC, PS5, XONE"
    }
   ]
  },
@@ -2463,31 +2657,41 @@
     "igdb_id": 171914,
     "name": "Oblivious Garden: Carmina Burana - Oblivious Garden: White Day",
     "year": null,
-    "url": "https://www.igdb.com/games/oblivious-garden-carmina-burana-oblivious-garden-white-day"
+    "url": "https://www.igdb.com/games/oblivious-garden-carmina-burana-oblivious-garden-white-day",
+    "type": "DLC",
+    "platforms": ""
    },
    {
     "igdb_id": 121022,
     "name": "The Sims 4: Romantic Garden Stuff",
     "year": 2016,
-    "url": "https://www.igdb.com/games/the-sims-4-romantic-garden-stuff"
+    "url": "https://www.igdb.com/games/the-sims-4-romantic-garden-stuff",
+    "type": "Pack / Addon",
+    "platforms": "Series X|S, PS4, PC, PS5, Mac, XONE"
    },
    {
     "igdb_id": 391495,
     "name": "The Garden of Garden Gnome",
     "year": null,
-    "url": "https://www.igdb.com/games/the-garden-of-garden-gnome"
+    "url": "https://www.igdb.com/games/the-garden-of-garden-gnome",
+    "type": "Main Game",
+    "platforms": "PC, Mac"
    },
    {
     "igdb_id": 255922,
     "name": "Gnomes Garden: Life Seeds - Collector's Edition",
     "year": 2023,
-    "url": "https://www.igdb.com/games/gnomes-garden-life-seeds-collectors-edition--1"
+    "url": "https://www.igdb.com/games/gnomes-garden-life-seeds-collectors-edition--1",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 286203,
     "name": "Garden Life: Garden Party Pack",
     "year": 2022,
-    "url": "https://www.igdb.com/games/garden-life-garden-party-pack"
+    "url": "https://www.igdb.com/games/garden-life-garden-party-pack",
+    "type": "Pack / Addon",
+    "platforms": "Series X|S, PS4, PC, PS5, XONE, Switch"
    }
   ]
  },
@@ -2526,7 +2730,9 @@
     "igdb_id": 123647,
     "name": "Midnight Scenes Episode 2: The Goodbye Note",
     "year": 2018,
-    "url": "https://www.igdb.com/games/midnight-scenes-episode-2-the-goodbye-note"
+    "url": "https://www.igdb.com/games/midnight-scenes-episode-2-the-goodbye-note",
+    "type": "Main Game",
+    "platforms": "PC, Mac"
    }
   ]
  },
@@ -2549,31 +2755,41 @@
     "igdb_id": 264825,
     "name": "Guilty Gear: Strive - Guilty Gear 25th Anniversary: Special Additional Color Pack",
     "year": 2023,
-    "url": "https://www.igdb.com/games/guilty-gear-strive-guilty-gear-25th-anniversary-special-additional-color-pack"
+    "url": "https://www.igdb.com/games/guilty-gear-strive-guilty-gear-25th-anniversary-special-additional-color-pack",
+    "type": "Pack / Addon",
+    "platforms": "Series X|S, PS4, PC, PS5, XONE"
    },
    {
     "igdb_id": 5600,
     "name": "Metal Gear: Ghost Babel",
     "year": 2000,
-    "url": "https://www.igdb.com/games/metal-gear-ghost-babel--1"
+    "url": "https://www.igdb.com/games/metal-gear-ghost-babel--1",
+    "type": "Main Game",
+    "platforms": "GBC"
    },
    {
     "igdb_id": 133917,
     "name": "Metal Gear",
     "year": 1987,
-    "url": "https://www.igdb.com/games/metal-gear--1"
+    "url": "https://www.igdb.com/games/metal-gear--1",
+    "type": "Port",
+    "platforms": "C64, DOS, famicom, NES"
    },
    {
     "igdb_id": 264824,
     "name": "Guilty Gear: Strive - Guilty Gear 25th Anniversary: Appreciation Color Pack",
     "year": 2023,
-    "url": "https://www.igdb.com/games/guilty-gear-strive-guilty-gear-25th-anniversary-appreciation-color-pack"
+    "url": "https://www.igdb.com/games/guilty-gear-strive-guilty-gear-25th-anniversary-appreciation-color-pack",
+    "type": "Pack / Addon",
+    "platforms": "Series X|S, PS4, PC, PS5, XONE"
    },
    {
     "igdb_id": 9143,
     "name": "Guilty Gear X2 #Reload",
     "year": 2003,
-    "url": "https://www.igdb.com/games/guilty-gear-x2-number-reload"
+    "url": "https://www.igdb.com/games/guilty-gear-x2-number-reload",
+    "type": "Expanded Game",
+    "platforms": "Arcade, XBOX, PC, PSP, X360, PS2"
    }
   ]
  },
@@ -2608,31 +2824,41 @@
     "igdb_id": 361131,
     "name": "Mario Kart Tour: Super Mario Kart Tour",
     "year": 2020,
-    "url": "https://www.igdb.com/games/mario-kart-tour-super-mario-kart-tour"
+    "url": "https://www.igdb.com/games/mario-kart-tour-super-mario-kart-tour",
+    "type": "Season",
+    "platforms": "Android, iOS"
    },
    {
     "igdb_id": 329252,
     "name": "Barcode Battler II: Super Mario Kart - Banana",
     "year": null,
-    "url": "https://www.igdb.com/games/barcode-battler-ii-super-mario-kart-banana"
+    "url": "https://www.igdb.com/games/barcode-battler-ii-super-mario-kart-banana",
+    "type": "Pack / Addon",
+    "platforms": "Handheld"
    },
    {
     "igdb_id": 329246,
     "name": "Barcode Battler II: Super Mario Kart - Peach",
     "year": null,
-    "url": "https://www.igdb.com/games/barcode-battler-ii-super-mario-kart-peach"
+    "url": "https://www.igdb.com/games/barcode-battler-ii-super-mario-kart-peach",
+    "type": "Pack / Addon",
+    "platforms": "Handheld"
    },
    {
     "igdb_id": 329271,
     "name": "Barcode Battler II: Super Mario Kart - Koura. R",
     "year": null,
-    "url": "https://www.igdb.com/games/barcode-battler-ii-super-mario-kart-koura-r"
+    "url": "https://www.igdb.com/games/barcode-battler-ii-super-mario-kart-koura-r",
+    "type": "Pack / Addon",
+    "platforms": "Handheld"
    },
    {
     "igdb_id": 198458,
     "name": "Super Mario Kart: Super Circuit Demake",
     "year": 2022,
-    "url": "https://www.igdb.com/games/super-mario-kart-super-circuit-demake"
+    "url": "https://www.igdb.com/games/super-mario-kart-super-circuit-demake",
+    "type": "Mod",
+    "platforms": "SNES"
    }
   ]
  },
@@ -2707,31 +2933,41 @@
     "igdb_id": 21718,
     "name": "Marvel Pinball: Captain America",
     "year": 2011,
-    "url": "https://www.igdb.com/games/marvel-pinball-captain-america"
+    "url": "https://www.igdb.com/games/marvel-pinball-captain-america",
+    "type": "DLC",
+    "platforms": "PS3, PS4, Android, PC, iOS, WiiU, Vita, XONE"
    },
    {
     "igdb_id": 23807,
     "name": "Captain America: The Winter Soldier",
     "year": 2014,
-    "url": "https://www.igdb.com/games/captain-america-the-winter-soldier"
+    "url": "https://www.igdb.com/games/captain-america-the-winter-soldier",
+    "type": "Main Game",
+    "platforms": "Android, iOS"
    },
    {
     "igdb_id": 72710,
     "name": "Fox's Peter Pan & The Pirates: The Revenge of Captain Hook",
     "year": 1991,
-    "url": "https://www.igdb.com/games/foxs-peter-pan-and-the-pirates-the-revenge-of-captain-hook"
+    "url": "https://www.igdb.com/games/foxs-peter-pan-and-the-pirates-the-revenge-of-captain-hook",
+    "type": "Main Game",
+    "platforms": "NES"
    },
    {
     "igdb_id": 38340,
     "name": "Captain Tsubasa III: Koutei no Chousen",
     "year": 1992,
-    "url": "https://www.igdb.com/games/captain-tsubasa-iii-koutei-no-chousen"
+    "url": "https://www.igdb.com/games/captain-tsubasa-iii-koutei-no-chousen",
+    "type": "Main Game",
+    "platforms": "SFAM"
    },
    {
     "igdb_id": 136381,
     "name": "Captain Toad: Treasure Tracker + Special Episode",
     "year": 2019,
-    "url": "https://www.igdb.com/games/captain-toad-treasure-tracker-plus-special-episode"
+    "url": "https://www.igdb.com/games/captain-toad-treasure-tracker-plus-special-episode",
+    "type": "Bundle",
+    "platforms": "Switch"
    }
   ]
  },
@@ -2822,31 +3058,41 @@
     "igdb_id": 224180,
     "name": "Another_World",
     "year": 2020,
-    "url": "https://www.igdb.com/games/another-world--2"
+    "url": "https://www.igdb.com/games/another-world--2",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 176847,
     "name": "Another World",
     "year": 2019,
-    "url": "https://www.igdb.com/games/another-world--1"
+    "url": "https://www.igdb.com/games/another-world--1",
+    "type": "Main Game",
+    "platforms": "Linux, PC"
    },
    {
     "igdb_id": 343437,
     "name": "Another World",
     "year": 2005,
-    "url": "https://www.igdb.com/games/another-world--5"
+    "url": "https://www.igdb.com/games/another-world--5",
+    "type": "Port",
+    "platforms": "?, zod, Mobile"
    },
    {
     "igdb_id": 283618,
     "name": "Another World",
     "year": 2021,
-    "url": "https://www.igdb.com/games/another-world--4"
+    "url": "https://www.igdb.com/games/another-world--4",
+    "type": "Main Game",
+    "platforms": "browser"
    },
    {
     "igdb_id": 343435,
     "name": "Another World",
     "year": 2013,
-    "url": "https://www.igdb.com/games/another-world"
+    "url": "https://www.igdb.com/games/another-world",
+    "type": "Expanded Game",
+    "platforms": "Jaguar"
    }
   ]
  },
@@ -2885,31 +3131,41 @@
     "igdb_id": 137294,
     "name": "The Sims 4: Journey to Batuu",
     "year": 2020,
-    "url": "https://www.igdb.com/games/the-sims-4-journey-to-batuu"
+    "url": "https://www.igdb.com/games/the-sims-4-journey-to-batuu",
+    "type": "DLC",
+    "platforms": "Series X|S, PS4, PC, PS5, Mac, XONE"
    },
    {
     "igdb_id": 27959,
     "name": "Shin Megami Tensei: Strange Journey Redux",
     "year": 2017,
-    "url": "https://www.igdb.com/games/shin-megami-tensei-strange-journey-redux"
+    "url": "https://www.igdb.com/games/shin-megami-tensei-strange-journey-redux",
+    "type": "Remake",
+    "platforms": "3DS"
    },
    {
     "igdb_id": 286114,
     "name": "AFK Journey",
     "year": 2024,
-    "url": "https://www.igdb.com/games/afk-journey"
+    "url": "https://www.igdb.com/games/afk-journey",
+    "type": "Main Game",
+    "platforms": "Android, PC, iOS"
    },
    {
     "igdb_id": 198467,
     "name": "Journey to the West: A Super Mario Bros. ROM Hack",
     "year": 2022,
-    "url": "https://www.igdb.com/games/journey-to-the-west-a-super-mario-bros-rom-hack"
+    "url": "https://www.igdb.com/games/journey-to-the-west-a-super-mario-bros-rom-hack",
+    "type": "Mod",
+    "platforms": "NES"
    },
    {
     "igdb_id": 28125,
     "name": "Layton's Mystery Journey: Katrielle and the Millionaire's Conspiracy",
     "year": 2017,
-    "url": "https://www.igdb.com/games/laytons-mystery-journey-katrielle-and-the-millionaires-conspiracy"
+    "url": "https://www.igdb.com/games/laytons-mystery-journey-katrielle-and-the-millionaires-conspiracy",
+    "type": "Main Game",
+    "platforms": "3DS, Android, iOS"
    }
   ]
  },
