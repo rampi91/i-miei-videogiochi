@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:16:11+00:00",
+ "updated": "2026-11-30T19:32:24+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -1232,14 +1232,16 @@
    ],
    "Anno": 1991,
    "ID IGDB": null,
-   "igdb_id": 224180,
+   "igdb_id": 430660,
    "igdb_match": "media",
    "igdb": {
-    "name": "Another_World",
-    "url": "https://www.igdb.com/games/another-world--2",
-    "year": 2020,
-    "developers": [],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7gak.jpg",
+    "name": "Another World",
+    "url": "https://www.igdb.com/games/another-world--8",
+    "year": null,
+    "developers": [
+     "Maelstrom"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codez7.jpg",
     "rating": null,
     "rating_count": null,
     "critic_rating": null,
@@ -8958,22 +8960,21 @@
    ],
    "Anno": 2004,
    "ID IGDB": null,
-   "igdb_id": 95013,
-   "igdb_match": "media",
+   "igdb_id": 529,
+   "igdb_match": "bassa",
    "igdb": {
-    "name": "Far Cry Classic",
-    "url": "https://www.igdb.com/games/far-cry-classic",
-    "year": 2014,
+    "name": "Far Cry 3",
+    "url": "https://www.igdb.com/games/far-cry-3",
+    "year": 2012,
     "developers": [
-     "Crytek",
-     "Crytek Frankfurt"
+     "Ubisoft Montreal"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xek.jpg",
-    "rating": 76.85260752929099,
-    "rating_count": 19,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": 76.85260752929099
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vpd.jpg",
+    "rating": 83.44610354278069,
+    "rating_count": 2252,
+    "critic_rating": 89.53333333333333,
+    "critic_count": 15,
+    "total_rating": 86.48971843805701
    },
    "rows": [
     {
@@ -9580,19 +9581,21 @@
    ],
    "Anno": 2007,
    "ID IGDB": null,
-   "igdb_id": 240320,
+   "igdb_id": 3135,
    "igdb_match": "bassa",
    "igdb": {
     "name": "FIFA Soccer 08",
-    "url": "https://www.igdb.com/games/fifa-soccer-08--7",
+    "url": "https://www.igdb.com/games/fifa-soccer-08",
     "year": 2007,
-    "developers": [],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co75zn.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "developers": [
+     "EA Canada"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co71g4.jpg",
+    "rating": 73.00512778017341,
+    "rating_count": 103,
+    "critic_rating": 76.66666666666667,
+    "critic_count": 3,
+    "total_rating": 74.83589722342003
    },
    "rows": [
     {
@@ -11443,21 +11446,21 @@
    "Saga": null,
    "Anno": 2014,
    "ID IGDB": null,
-   "igdb_id": 264825,
-   "igdb_match": "bassa",
+   "igdb_id": 15311,
+   "igdb_match": "media",
    "igdb": {
-    "name": "Guilty Gear: Strive - Guilty Gear 25th Anniversary: Special Additional Color Pack",
-    "url": "https://www.igdb.com/games/guilty-gear-strive-guilty-gear-25th-anniversary-special-additional-color-pack",
-    "year": 2023,
+    "name": "Gear Up",
+    "url": "https://www.igdb.com/games/gear-up",
+    "year": 2015,
     "developers": [
-     "Arc System Works"
+     "Doctor Entertainment"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co713e.jpg",
-    "rating": null,
-    "rating_count": null,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa3m0.jpg",
+    "rating": 80.0,
+    "rating_count": 3,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": null
+    "total_rating": 80.0
    },
    "rows": [
     {
@@ -13801,16 +13804,14 @@
    "Saga": null,
    "Anno": null,
    "ID IGDB": null,
-   "igdb_id": 123322,
+   "igdb_id": 170838,
    "igdb_match": "bassa",
    "igdb": {
-    "name": "Home Sheep Home: Farmageddon Party Edition",
-    "url": "https://www.igdb.com/games/home-sheep-home-farmageddon-party-edition",
-    "year": 2019,
-    "developers": [
-     "Mobile Pie"
-    ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7gbc.jpg",
+    "name": "Home Designer: Home Sweet Home",
+    "url": "https://www.igdb.com/games/home-designer-home-sweet-home",
+    "year": 2021,
+    "developers": [],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ed9.jpg",
     "rating": null,
     "rating_count": null,
     "critic_rating": null,
@@ -15440,21 +15441,21 @@
    "Saga": null,
    "Anno": 2012,
    "ID IGDB": null,
-   "igdb_id": 137294,
-   "igdb_match": "bassa",
+   "igdb_id": 1352,
+   "igdb_match": "alta",
    "igdb": {
-    "name": "The Sims 4: Journey to Batuu",
-    "url": "https://www.igdb.com/games/the-sims-4-journey-to-batuu",
-    "year": 2020,
+    "name": "Journey",
+    "url": "https://www.igdb.com/games/journey",
+    "year": 2012,
     "developers": [
-     "Maxis"
+     "ThatGameCompany"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fro.jpg",
-    "rating": 51.67089136262621,
-    "rating_count": 6,
-    "critic_rating": 75.0,
-    "critic_count": 2,
-    "total_rating": 63.3354456813131
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9lk.jpg",
+    "rating": 85.44828393562324,
+    "rating_count": 1192,
+    "critic_rating": 93.85714285714286,
+    "critic_count": 14,
+    "total_rating": 89.65271339638305
    },
    "rows": [
     {
@@ -17904,19 +17905,21 @@
    ],
    "Anno": 2019,
    "ID IGDB": null,
-   "igdb_id": 338478,
-   "igdb_match": "bassa",
+   "igdb_id": 85663,
+   "igdb_match": "alta",
    "igdb": {
-    "name": "Mario Kart Tour: Holiday Tour",
-    "url": "https://www.igdb.com/games/mario-kart-tour-holiday-tour",
+    "name": "Mario Kart Tour",
+    "url": "https://www.igdb.com/games/mario-kart-tour",
     "year": 2019,
-    "developers": [],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9mj5.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "developers": [
+     "Nintendo Entertainment Planning & Development"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafir.jpg",
+    "rating": 57.52304627193379,
+    "rating_count": 56,
+    "critic_rating": 50.33333333333334,
+    "critic_count": 3,
+    "total_rating": 53.92818980263357
    },
    "rows": [
     {
@@ -18088,21 +18091,21 @@
    ],
    "Anno": null,
    "ID IGDB": null,
-   "igdb_id": 109421,
+   "igdb_id": 89103,
    "igdb_match": "bassa",
    "igdb": {
-    "name": "Marvel's Spider-Man: Turf Wars",
-    "url": "https://www.igdb.com/games/marvels-spider-man-turf-wars",
-    "year": 2018,
+    "name": "Marvel Spider-Man Unlimited",
+    "url": "https://www.igdb.com/games/marvel-spider-man-unlimited",
+    "year": 2014,
     "developers": [
-     "Insomniac Games"
+     "Gameloft"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4w2p.jpg",
-    "rating": 71.99557660021688,
-    "rating_count": 46,
-    "critic_rating": 65.0,
-    "critic_count": 5,
-    "total_rating": 68.49778830010844
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co53gr.jpg",
+    "rating": 72.64003705904342,
+    "rating_count": 9,
+    "critic_rating": null,
+    "critic_count": null,
+    "total_rating": 72.64003705904342
    },
    "rows": [
     {
@@ -21416,16 +21419,14 @@
    "Saga": null,
    "Anno": 2021,
    "ID IGDB": null,
-   "igdb_id": 324654,
+   "igdb_id": 136636,
    "igdb_match": "bassa",
    "igdb": {
-    "name": "JR East Train Simulator: Nambu Line (Kawasaki to Tachikawa) E233-8000 series Nambu Branchi Line (Hamakawasaki to Shitte) 205-1000 series Tsurumi Line (Tsurumi to Ogimachi,Okawa,Umi-Shibaura) 205-1100 series",
-    "url": "https://www.igdb.com/games/jr-east-train-simulator-nambu-line-kawasaki-to-tachikawa-e233-8000-series-nambu-branchi-line-hamakawasaki-to-shitte-205-1000-series-tsurumi-line-tsurumi-to-ogimachi-okawa-umi-shibaura-205-1100-series",
-    "year": 2023,
-    "developers": [
-     "ONGAKUKAN"
-    ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co99sm.jpg",
+    "name": "One Line Coloring",
+    "url": "https://www.igdb.com/games/one-line-coloring",
+    "year": 2020,
+    "developers": [],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2exu.jpg",
     "rating": null,
     "rating_count": null,
     "critic_rating": null,
@@ -27322,19 +27323,21 @@
    ],
    "Anno": 1992,
    "ID IGDB": null,
-   "igdb_id": 361131,
-   "igdb_match": "bassa",
+   "igdb_id": 2332,
+   "igdb_match": "alta",
    "igdb": {
-    "name": "Mario Kart Tour: Super Mario Kart Tour",
-    "url": "https://www.igdb.com/games/mario-kart-tour-super-mario-kart-tour",
-    "year": 2020,
-    "developers": [],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabiz.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "name": "Super Mario Kart",
+    "url": "https://www.igdb.com/games/super-mario-kart",
+    "year": 1992,
+    "developers": [
+     "Nintendo Entertainment Analysis & Development"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co21w8.jpg",
+    "rating": 81.82852717881546,
+    "rating_count": 465,
+    "critic_rating": 90.0,
+    "critic_count": 1,
+    "total_rating": 85.91426358940774
    },
    "rows": [
     {
@@ -28055,21 +28058,21 @@
    "Saga": null,
    "Anno": 2021,
    "ID IGDB": null,
-   "igdb_id": 21718,
-   "igdb_match": "bassa",
+   "igdb_id": 114666,
+   "igdb_match": "alta",
    "igdb": {
-    "name": "Marvel Pinball: Captain America",
-    "url": "https://www.igdb.com/games/marvel-pinball-captain-america",
-    "year": 2011,
+    "name": "The Captain",
+    "url": "https://www.igdb.com/games/the-captain",
+    "year": 2021,
     "developers": [
-     "Zen Studios"
+     "Sysiac Games"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6vdf.jpg",
-    "rating": null,
-    "rating_count": null,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3za5.jpg",
+    "rating": 64.03412932279697,
+    "rating_count": 5,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": null
+    "total_rating": 64.03412932279697
    },
    "rows": [
     {
@@ -28427,14 +28430,16 @@
    "Saga": null,
    "Anno": 2018,
    "ID IGDB": null,
-   "igdb_id": 171914,
+   "igdb_id": 215156,
    "igdb_match": "bassa",
    "igdb": {
-    "name": "Oblivious Garden: Carmina Burana - Oblivious Garden: White Day",
-    "url": "https://www.igdb.com/games/oblivious-garden-carmina-burana-oblivious-garden-white-day",
-    "year": null,
-    "developers": [],
-    "cover": null,
+    "name": "Garden Tails",
+    "url": "https://www.igdb.com/games/garden-tails",
+    "year": 2019,
+    "developers": [
+     "Little West 12th Pseudios"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co55mf.jpg",
     "rating": null,
     "rating_count": null,
     "critic_rating": null,
@@ -30436,21 +30441,21 @@
    ],
    "Anno": 1998,
    "ID IGDB": null,
-   "igdb_id": 266699,
-   "igdb_match": "media",
+   "igdb_id": 1157,
+   "igdb_match": "bassa",
    "igdb": {
-    "name": "Tomb Raider III",
-    "url": "https://www.igdb.com/games/tomb-raider-iii",
-    "year": 2024,
+    "name": "Tomb Raider III: Adventures of Lara Croft",
+    "url": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft",
+    "year": 1998,
     "developers": [
-     "Aspyr Media"
+     "Core Design"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9fnk.jpg",
-    "rating": 79.8065967354382,
-    "rating_count": 7,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3h9u.jpg",
+    "rating": 77.0031949649471,
+    "rating_count": 194,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 79.8065967354382
+    "total_rating": 77.0031949649471
    },
    "rows": [
     {
