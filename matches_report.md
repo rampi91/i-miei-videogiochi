@@ -226,7 +226,7 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 - **Subnautica: Below Zero**: ID 107315 «Subnautica: Below Zero» (2021), tipo Standalone Expansion, piattaforme Series X|S, PS4, Switch 2, PC, PS5, Mac, XONE, Switch https://www.igdb.com/games/subnautica-below-zero
 - **The Legend of Zelda: Link’s Awakening DX**: ID 1027 «The Legend of Zelda: Link's Awakening DX» (1998), tipo Expanded Game, piattaforme GBC, 3DS https://www.igdb.com/games/the-legend-of-zelda-link-s-awakening-dx
 
-## Gruppo F: il nome su IGDB non assomiglia al titolo in Notion (possibile ID sbagliato o refuso) (5)
+## Gruppo F: il nome su IGDB non assomiglia al titolo in Notion (possibile ID sbagliato o refuso) (4)
 
 - **FIFA 09**: ID 3134 «FIFA Soccer 09» (2008), tipo Main Game, piattaforme PS3, X360 https://www.igdb.com/games/fifa-soccer-09
     gioco principale 1: ID 20679 «FIFA Manager 09» (2008), piattaforme PC https://www.igdb.com/games/fifa-manager-09
@@ -234,9 +234,6 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     gioco principale 1: ID 20686 «FIFA Manager 13» (2012), piattaforme PC https://www.igdb.com/games/fifa-manager-13
 - **Harry Potter e la Pietra Filosofale**: ID 341 «Harry Potter and the Sorcerer's Stone» (2001), tipo Main Game, piattaforme PS1 https://www.igdb.com/games/harry-potter-and-the-sorcerer-s-stone
 - **LEGO Star Wars: La Saga Completa**: ID 2682 «LEGO Star Wars: The Complete Saga» (2007), tipo Main Game, piattaforme PS3, Wii, Android, PC, iOS, Mac, X360 https://www.igdb.com/games/lego-star-wars-the-complete-saga
-- **WHAT THE GOLF?**: ID 64369 «WGT Golf» (2013), tipo Main Game, piattaforme Android, PC, iOS, Mac https://www.igdb.com/games/wgt-golf
-    gioco principale 1: ID 228553 «The King of Golf» (1999), piattaforme GBC https://www.igdb.com/games/the-king-of-golf
-    gioco principale 2: ID 223126 «Neko Golf: Anime Golf» (2022), piattaforme Android, iOS https://www.igdb.com/games/neko-golf-anime-golf
 
 ## Gruppo G: ID non trovato su IGDB (refuso?) (0)
 

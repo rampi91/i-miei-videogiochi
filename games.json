@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:45:13+00:00",
+ "updated": "2026-11-30T20:00:23+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -7074,22 +7074,22 @@
    "Ambientazione": "Mille e una notte / Disney",
    "Saga": null,
    "Anno": 1993,
-   "ID IGDB": 198669,
-   "igdb_id": 198669,
+   "ID IGDB": 2473,
+   "igdb_id": 2473,
    "igdb_match": "notion",
    "igdb": {
     "name": "Disney's Aladdin",
-    "url": "https://www.igdb.com/games/disneys-aladdin--5",
+    "url": "https://www.igdb.com/games/disney-s-aladdin",
     "year": 1993,
     "developers": [
-     "Tiger Electronics"
+     "Capcom"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4wtk.jpg",
-    "rating": null,
-    "rating_count": null,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7fan.jpg",
+    "rating": 80.69124114358544,
+    "rating_count": 196,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": null
+    "total_rating": 80.69124114358544
    },
    "rows": [
     {
@@ -12466,11 +12466,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 89.23873281591499,
-    "rating_count": 325,
+    "rating": 89.26575975757135,
+    "rating_count": 326,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 92.95269974129083
+    "total_rating": 92.96621321211902
    },
    "rows": [
     {
@@ -31760,22 +31760,22 @@
    "Ambientazione": "Parodia / golf / umorismo",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": 64369,
-   "igdb_id": 64369,
+   "ID IGDB": 87983,
+   "igdb_id": 87983,
    "igdb_match": "notion",
    "igdb": {
-    "name": "WGT Golf",
-    "url": "https://www.igdb.com/games/wgt-golf",
-    "year": 2013,
+    "name": "What the Golf?",
+    "url": "https://www.igdb.com/games/what-the-golf",
+    "year": 2019,
     "developers": [
-     "World Golf Tour"
+     "Triband"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ek7.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rgr.jpg",
+    "rating": 76.66151475272527,
+    "rating_count": 44,
+    "critic_rating": 87.66666666666667,
+    "critic_count": 3,
+    "total_rating": 82.16409070969597
    },
    "rows": [
     {
