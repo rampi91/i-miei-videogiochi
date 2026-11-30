@@ -70,9 +70,13 @@ def kind(g):
 def plats(g):
     return ", ".join(p.get("abbreviation") or p.get("name", "?") for p in g.get("platforms", []))
 
+def main_search(token, q, limit=10):
+    """Cerca solo tra i 'giochi principali' (game_type 0): niente port, DLC, bundle, remaster."""
+    return igdb(token, f'search "{q}"; fields {FIELDS}; where game_type = 0; limit {limit};')
+
 def best_match(token, title, year):
     q = title.replace('"', '')
-    cands = igdb(token, f'search "{q}"; fields {FIELDS}; limit 10;')
+    cands = main_search(token, q) or igdb(token, f'search "{q}"; fields {FIELDS}; limit 10;')
     scored = []
     for g in cands:
         exact = norm(g["name"]) == norm(title)
@@ -89,7 +93,7 @@ def best_match(token, title, year):
     elif exact: conf = "media"
     else: conf = "bassa"
     return {"igdb_id": g["id"], "name": g["name"], "year": gy, "confidence": conf, "url": g.get("url"),
-            "candidates": candidates}
+            "candidates": candidates, "main_only": True}
 
 def igdb_details(token, ids):
     out = {}
@@ -153,7 +157,7 @@ def main():
         if notion_id:                       # priorità al valore scritto in Notion
             cache[title] = {"igdb_id": int(notion_id), "confidence": "notion"}
         elif (title not in cache or cache[title].get("confidence") == "nessuna"
-              or (cache[title].get("confidence") in ("bassa", "media") and ("candidates" not in cache[title] or "type" not in cache[title]["candidates"][0]))):
+              or (cache[title].get("confidence") in ("bassa", "media") and "main_only" not in cache[title])):
             year = next((r.get("Anno") for r in rs if r.get("Anno")), None)
             m = best_match(token, title, int(year) if year else None)
             cache[title] = m or {"igdb_id": None, "confidence": "nessuna"}
@@ -192,29 +196,49 @@ def main():
                                  f"piattaforme {c.get('platforms') or '?'}, ID {c['igdb_id']} {c.get('url') or ''}")
         lines.append("")
     n = lambda c: sum(1 for m in cache.values() if m.get("confidence") == c)
-    # ID già in Notion che non sono "giochi principali"
+    # ID già in Notion da rivedere, divisi in gruppi
     nid = {t: m["igdb_id"] for t, m in cache.items() if m.get("confidence") == "notion"}
     info, canon = resolve_canonical(token, set(nid.values()))
-    sus = []
+    groups = {k: [] for k in ("A", "B", "C", "D", "E", "F", "G")}
     for t, i in sorted(nid.items()):
         g = info.get(i)
-        if not g: sus.append((t, i, None)); continue
-        if g["type"] not in (None, "Main Game") or g["version_parent"] or canon[i] != i:
-            sus.append((t, i, g))
-    lines += ["## ID da controllare (la voce IGDB non è un gioco principale)", "",
-              "Se è indicato un ID principale, di solito conviene sostituire l'ID in Notion con quello. "
-              "Per remaster/remake decidi tu.", ""]
-    for t, i, g in sus:
-        if not g:
-            lines.append(f"- **{t}**: ID {i} non trovato su IGDB"); continue
-        lines.append(f"- **{t}**: ID {i} «{g['name']}» ({g['year'] or '?'}), tipo {g['type'] or '?'}, "
-                     f"piattaforme {g['platforms'] or '?'} {g['url'] or ''}")
-        c = canon[i]
-        if c != i and c in info:
-            p = info[c]
-            lines.append(f"    → principale proposto: ID {c} «{p['name']}» ({p['year'] or '?'}), "
-                         f"tipo {p['type'] or '?'}, piattaforme {p['platforms'] or '?'} {p['url'] or ''}")
-    lines += ["", f"Voci da controllare: {len(sus)} su {len(nid)}.", ""]
+        if not g: groups["G"].append((t, i, None)); continue
+        ty = g["type"]
+        if canon[i] != i and canon[i] in info: groups["A"].append((t, i, g))
+        elif ty in ("Port", "Update", "Season", "Pack / Addon", "DLC", "Expansion", "Mod", "Episode"):
+            groups["B"].append((t, i, g))
+        elif ty in ("Remaster", "Remake"): groups["C"].append((t, i, g))
+        elif ty in ("Bundle",): groups["D"].append((t, i, g))
+        elif ty in ("Expanded Game", "Standalone Expansion"): groups["E"].append((t, i, g))
+        elif not (norm(g["name"]) in norm(t) or norm(t) in norm(g["name"])):
+            groups["F"].append((t, i, g))
+    titles = {
+        "A": "Gruppo A: port o versioni con gioco principale collegato (sostituire con l'ID principale)",
+        "B": "Gruppo B: port, DLC, update o simili senza gioco principale collegato",
+        "C": "Gruppo C: remaster e remake",
+        "D": "Gruppo D: bundle e raccolte",
+        "E": "Gruppo E: edizioni ampliate ed espansioni autonome",
+        "F": "Gruppo F: il nome su IGDB non assomiglia al titolo in Notion (possibile ID sbagliato o refuso)",
+        "G": "Gruppo G: ID non trovato su IGDB (refuso?)"}
+    lines += ["# ID già in Notion da rivedere", ""]
+    for k, label in titles.items():
+        lines += [f"## {label} ({len(groups[k])})", ""]
+        for t, i, g in groups[k]:
+            if not g:
+                lines.append(f"- **{t}**: ID {i} non trovato su IGDB"); continue
+            lines.append(f"- **{t}**: ID {i} «{g['name']}» ({g['year'] or '?'}), tipo {g['type'] or '?'}, "
+                         f"piattaforme {g['platforms'] or '?'} {g['url'] or ''}")
+            if k == "A":
+                p = info.get(canon[i])
+                if p:
+                    lines.append(f"    → principale: ID {canon[i]} «{p['name']}» ({p['year'] or '?'}), "
+                                 f"tipo {p['type'] or '?'}, piattaforme {p['platforms'] or '?'} {p['url'] or ''}")
+            elif k in ("B", "C", "D", "E", "F"):
+                found = main_search(token, re.sub(r'["]', '', t), 3)
+                for j, c in enumerate([c for c in found if c["id"] != i][:3], 1):
+                    lines.append(f"    gioco principale {j}: ID {c['id']} «{c['name']}» ({year_of(c) or '?'}), "
+                                 f"piattaforme {plats(c) or '?'} {c.get('url') or ''}")
+        lines.append("")
     lines += [f"Riepilogo: alta {n('alta')}, media {n('media')}, bassa {n('bassa')}, nessuna {n('nessuna')}, da Notion {n('notion')}."]
     open("matches_report.md", "w").write("\n".join(lines))
     print(lines[-1])
