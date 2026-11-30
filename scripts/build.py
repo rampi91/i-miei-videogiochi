@@ -41,6 +41,7 @@ def notion_rows():
 # ---------- IGDB ----------
 FIELDS = ("name,slug,url,first_release_date,version_parent,cover.image_id,"
           "rating,rating_count,aggregated_rating,aggregated_rating_count,total_rating,"
+          "game_type.type,parent_game,platforms.abbreviation,"
           "involved_companies.developer,involved_companies.company.name")
 
 def igdb_token():
@@ -62,6 +63,13 @@ def year_of(g):
     ts = g.get("first_release_date")
     return datetime.fromtimestamp(ts, timezone.utc).year if ts else None
 
+def kind(g):
+    gt = g.get("game_type")
+    return gt.get("type") if isinstance(gt, dict) else None
+
+def plats(g):
+    return ", ".join(p.get("abbreviation") or p.get("name", "?") for p in g.get("platforms", []))
+
 def best_match(token, title, year):
     q = title.replace('"', '')
     cands = igdb(token, f'search "{q}"; fields {FIELDS}; limit 10;')
@@ -74,7 +82,8 @@ def best_match(token, title, year):
         scored.append((s, exact, gy, g))
     if not scored: return None
     scored.sort(key=lambda x: -x[0]); s, exact, gy, g = scored[0]
-    candidates = [{"igdb_id": c[3]["id"], "name": c[3]["name"], "year": c[2], "url": c[3].get("url")}
+    candidates = [{"igdb_id": c[3]["id"], "name": c[3]["name"], "year": c[2], "url": c[3].get("url"),
+                   "type": kind(c[3]), "platforms": plats(c[3])}
                   for c in scored[:5]]
     if exact and (not year or gy == year): conf = "alta"
     elif exact: conf = "media"
@@ -98,6 +107,35 @@ def igdb_details(token, ids):
                 "total_rating": g.get("total_rating")}
     return out
 
+def resolve_canonical(token, ids):
+    """Per ogni ID: informazioni sulla voce IGDB e ID del gioco principale proposto
+    (si risale da versioni -> version_parent, da port -> parent_game)."""
+    info = {}
+    def load(want):
+        want = sorted(i for i in want if i not in info)
+        for i in range(0, len(want), 200):
+            chunk = ",".join(map(str, want[i:i+200]))
+            for g in igdb(token, f"where id = ({chunk}); fields {FIELDS}; limit 200;"):
+                info[g["id"]] = {"name": g["name"], "year": year_of(g), "url": g.get("url"),
+                                 "type": kind(g), "platforms": plats(g),
+                                 "version_parent": g.get("version_parent"), "parent_game": g.get("parent_game")}
+    load(ids)
+    def up(i):
+        g = info.get(i)
+        if not g: return None
+        if g["version_parent"]: return g["version_parent"]
+        if g["type"] == "Port" and g["parent_game"]: return g["parent_game"]
+        return None
+    for _ in range(4):
+        load({up(i) for i in list(info) if up(i)})
+    canon = {}
+    for i in ids:
+        c, seen = i, set()
+        while up(c) and c not in seen:
+            seen.add(c); c = up(c)
+        canon[i] = c
+    return info, canon
+
 # ---------- main ----------
 def main():
     rows = notion_rows()
@@ -115,7 +153,7 @@ def main():
         if notion_id:                       # priorità al valore scritto in Notion
             cache[title] = {"igdb_id": int(notion_id), "confidence": "notion"}
         elif (title not in cache or cache[title].get("confidence") == "nessuna"
-              or (cache[title].get("confidence") in ("bassa", "media") and "candidates" not in cache[title])):
+              or (cache[title].get("confidence") in ("bassa", "media") and ("candidates" not in cache[title] or "type" not in cache[title]["candidates"][0]))):
             year = next((r.get("Anno") for r in rs if r.get("Anno")), None)
             m = best_match(token, title, int(year) if year else None)
             cache[title] = m or {"igdb_id": None, "confidence": "nessuna"}
@@ -150,9 +188,33 @@ def main():
             lines.append(f"- **{t}** → {m.get('name', '—')} ({m.get('year', '?')}), ID {m.get('igdb_id', '—')} {m.get('url') or ''}")
             if conf in ("nessuna", "bassa"):
                 for i, c in enumerate(m.get("candidates", []), 1):
-                    lines.append(f"    {i}. {c['name']} ({c.get('year') or '?'}), ID {c['igdb_id']} {c.get('url') or ''}")
+                    lines.append(f"    {i}. {c['name']} ({c.get('year') or '?'}), tipo {c.get('type') or '?'}, "
+                                 f"piattaforme {c.get('platforms') or '?'}, ID {c['igdb_id']} {c.get('url') or ''}")
         lines.append("")
     n = lambda c: sum(1 for m in cache.values() if m.get("confidence") == c)
+    # ID già in Notion che non sono "giochi principali"
+    nid = {t: m["igdb_id"] for t, m in cache.items() if m.get("confidence") == "notion"}
+    info, canon = resolve_canonical(token, set(nid.values()))
+    sus = []
+    for t, i in sorted(nid.items()):
+        g = info.get(i)
+        if not g: sus.append((t, i, None)); continue
+        if g["type"] not in (None, "Main Game") or g["version_parent"] or canon[i] != i:
+            sus.append((t, i, g))
+    lines += ["## ID da controllare (la voce IGDB non è un gioco principale)", "",
+              "Se è indicato un ID principale, di solito conviene sostituire l'ID in Notion con quello. "
+              "Per remaster/remake decidi tu.", ""]
+    for t, i, g in sus:
+        if not g:
+            lines.append(f"- **{t}**: ID {i} non trovato su IGDB"); continue
+        lines.append(f"- **{t}**: ID {i} «{g['name']}» ({g['year'] or '?'}), tipo {g['type'] or '?'}, "
+                     f"piattaforme {g['platforms'] or '?'} {g['url'] or ''}")
+        c = canon[i]
+        if c != i and c in info:
+            p = info[c]
+            lines.append(f"    → principale proposto: ID {c} «{p['name']}» ({p['year'] or '?'}), "
+                         f"tipo {p['type'] or '?'}, piattaforme {p['platforms'] or '?'} {p['url'] or ''}")
+    lines += ["", f"Voci da controllare: {len(sus)} su {len(nid)}.", ""]
     lines += [f"Riepilogo: alta {n('alta')}, media {n('media')}, bassa {n('bassa')}, nessuna {n('nessuna')}, da Notion {n('notion')}."]
     open("matches_report.md", "w").write("\n".join(lines))
     print(lines[-1])
