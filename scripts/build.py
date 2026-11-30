@@ -77,12 +77,17 @@ def main_search(token, q, limit=10):
 
 def best_match(token, title, year):
     q = title.replace('"', '')
-    cands = main_search(token, q) or igdb(token, f'search "{q}"; fields {FIELDS}; limit 10;')
+    seen, cands = set(), []
+    for g in main_search(token, q) + igdb(token, f'search "{q}"; fields {FIELDS}; limit 10;'):
+        if g["id"] not in seen:
+            seen.add(g["id"]); cands.append(g)
     scored = []
     for g in cands:
         exact = norm(g["name"]) == norm(title)
         gy = year_of(g)
         s = (3 if exact else 0) - (2 if g.get("version_parent") else 0)
+        s += 1 if kind(g) == "Main Game" else 0      # a parità di nome, meglio il gioco principale
+        s -= 1 if kind(g) in ("Port", "Bundle") else 0
         if year and gy: s += 2 if gy == year else 1 if abs(gy - year) == 1 else 0
         scored.append((s, exact, gy, g))
     if not scored: return None
