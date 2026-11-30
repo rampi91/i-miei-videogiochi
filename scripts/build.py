@@ -2,7 +2,7 @@
 """Legge il database Notion (solo lettura), abbina i giochi a IGDB e scrive
 games.json, matches.json (cache degli abbinamenti) e matches_report.md.
 Non scrive mai su Notion."""
-import json, os, re, sys, time, unicodedata
+import difflib, json, os, re, sys, time, unicodedata
 from datetime import datetime, timezone
 import requests
 
@@ -56,7 +56,8 @@ def igdb(token, body):
     r.raise_for_status(); return r.json()
 
 def norm(s):
-    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    s = (s or "").replace("’", "").replace("'", "")
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", " ", s.replace("&", "and")).strip()
 
 def year_of(g):
@@ -185,12 +186,13 @@ def main():
     lines = ["# Abbinamenti IGDB da controllare", "",
              "Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. "
              "Se l'ID è giusto, scrivilo nella colonna **ID IGDB** di Notion (stesso numero su tutte le righe del gioco).", ""]
-    for conf, label in (("nessuna", "Nessun abbinamento"), ("bassa", "Fiducia bassa"), ("media", "Fiducia media")):
+    for conf, label in (("nessuna", "Nessun abbinamento"), ("bassa", "Fiducia bassa"), ("media", "Fiducia media"),
+                        ("alta", "Fiducia alta (titoli senza ID in Notion)")):
         items = [(t, m) for t, m in sorted(cache.items()) if m.get("confidence") == conf]
         lines += [f"## {label} ({len(items)})", ""]
         for t, m in items:
             lines.append(f"- **{t}** → {m.get('name', '—')} ({m.get('year', '?')}), ID {m.get('igdb_id', '—')} {m.get('url') or ''}")
-            if conf in ("nessuna", "bassa"):
+            if conf in ("nessuna", "bassa", "alta"):
                 for i, c in enumerate(m.get("candidates", []), 1):
                     lines.append(f"    {i}. {c['name']} ({c.get('year') or '?'}), tipo {c.get('type') or '?'}, "
                                  f"piattaforme {c.get('platforms') or '?'}, ID {c['igdb_id']} {c.get('url') or ''}")
@@ -210,7 +212,8 @@ def main():
         elif ty in ("Remaster", "Remake"): groups["C"].append((t, i, g))
         elif ty in ("Bundle",): groups["D"].append((t, i, g))
         elif ty in ("Expanded Game", "Standalone Expansion"): groups["E"].append((t, i, g))
-        elif not (norm(g["name"]) in norm(t) or norm(t) in norm(g["name"])):
+        elif not (norm(g["name"]) in norm(t) or norm(t) in norm(g["name"])
+                  or difflib.SequenceMatcher(None, norm(g["name"]), norm(t)).ratio() >= 0.8):
             groups["F"].append((t, i, g))
     titles = {
         "A": "Gruppo A: port o versioni con gioco principale collegato (sostituire con l'ID principale)",
@@ -235,7 +238,9 @@ def main():
                                  f"tipo {p['type'] or '?'}, piattaforme {p['platforms'] or '?'} {p['url'] or ''}")
             elif k in ("B", "C", "D", "E", "F"):
                 found = main_search(token, re.sub(r'["]', '', t), 3)
-                for j, c in enumerate([c for c in found if c["id"] != i][:3], 1):
+                noise = re.compile(r"edition|deluxe|collector|bundle|\bpack\b", re.I)
+                found = [c for c in found if c["id"] != i and (not noise.search(c["name"]) or noise.search(t))]
+                for j, c in enumerate(found[:3], 1):
                     lines.append(f"    gioco principale {j}: ID {c['id']} «{c['name']}» ({year_of(c) or '?'}), "
                                  f"piattaforme {plats(c) or '?'} {c.get('url') or ''}")
         lines.append("")
