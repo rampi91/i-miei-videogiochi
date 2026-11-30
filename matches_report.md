@@ -185,8 +185,6 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 Se è indicato un ID principale, di solito conviene sostituire l'ID in Notion con quello. Per remaster/remake decidi tu.
 
 - **Alien Hominid**: ID 2690 «Alien Hominid» (2004), tipo Expanded Game, piattaforme XBOX, NGC, PS2 https://www.igdb.com/games/alien-hominid
-- **BioShock**: ID 214791 «BioShock» (2014), tipo Port, piattaforme iOS https://www.igdb.com/games/bioshock--3
-    → principale proposto: ID 20 «BioShock» (2007), tipo Main Game, piattaforme PS3, PC, Mac, X360 https://www.igdb.com/games/bioshock
 - **Cart Life**: ID 252496 «Cart Life» (?), tipo Expanded Game, piattaforme PC https://www.igdb.com/games/cart-life--1
 - **Castlevania Anniversary Collection**: ID 116138 «Castlevania Anniversary Collection» (2019), tipo Bundle, piattaforme PS4, PC, XONE, Switch https://www.igdb.com/games/castlevania-anniversary-collection
 - **Castlevania: Dracula X**: ID 16476 «Castlevania: Dracula X» (1995), tipo Remake, piattaforme ?, SNES, 3DS, WiiU, SFAM https://www.igdb.com/games/castlevania-dracula-x
@@ -195,30 +193,13 @@ Se è indicato un ID principale, di solito conviene sostituire l'ID in Notion co
 - **Dead Cells**: ID 351296 «Dead Cells+» (2022), tipo Bundle, piattaforme iOS https://www.igdb.com/games/dead-cells-plus
 - **Dead Island: Riptide**: ID 1833 «Dead Island: Riptide» (2013), tipo Standalone Expansion, piattaforme PS3, PC, X360 https://www.igdb.com/games/dead-island-riptide
 - **Delores: A Thimbleweed Park Mini-Adventure**: ID 134408 «Delores: A Thimbleweed Park Mini-Adventure» (2020), tipo Standalone Expansion, piattaforme Linux, PC, Mac https://www.igdb.com/games/delores-a-thimbleweed-park-mini-adventure
-- **Disney’s The Jungle Book**: ID 204616 «Disney's The Jungle Book» (1994), tipo Port, piattaforme SNES, SFAM https://www.igdb.com/games/disneys-the-jungle-book--4
-    → principale proposto: ID 6480 «Disney's The Jungle Book» (1994), tipo Main Game, piattaforme Genesis/MegaDrive, PC https://www.igdb.com/games/disneys-the-jungle-book--3
-- **FIFA 09**: ID 240317 «FIFA 09» (2009), tipo Port, piattaforme ? https://www.igdb.com/games/fifa-09
-    → principale proposto: ID 3134 «FIFA Soccer 09» (2008), tipo Main Game, piattaforme PS3, X360 https://www.igdb.com/games/fifa-soccer-09
-- **FIFA 13**: ID 240397 «FIFA 13» (2012), tipo Port, piattaforme Mobile https://www.igdb.com/games/fifa-13--4
-    → principale proposto: ID 2153 «FIFA Soccer 13» (2012), tipo Main Game, piattaforme PS3, PC, X360 https://www.igdb.com/games/fifa-soccer-13
-- **FIFA 2000**: ID 229742 «FIFA 2000» (1999), tipo Port, piattaforme GBC https://www.igdb.com/games/fifa-2000
-    → principale proposto: ID 126294 «FIFA 2000: Major League Soccer» (1999), tipo Main Game, piattaforme N64, PC, PS1 https://www.igdb.com/games/fifa-2000-major-league-soccer
-- **Far Cry 2**: ID 317303 «Far Cry 2» (2008), tipo Port, piattaforme Mobile https://www.igdb.com/games/far-cry-2--1
-    → principale proposto: ID 361 «Far Cry 2» (2008), tipo Main Game, piattaforme PS3, PC, X360 https://www.igdb.com/games/far-cry-2
 - **Far Cry 3 Blood Dragon**: ID 2001 «Far Cry 3: Blood Dragon» (2013), tipo Standalone Expansion, piattaforme Stadia, PS3, PC, X360 https://www.igdb.com/games/far-cry-3-blood-dragon
-- **Final Fantasy VII**: ID 207026 «Final Fantasy VII» (2015), tipo Port, piattaforme PS4, PC, XONE, Switch https://www.igdb.com/games/final-fantasy-vii--6
-    → principale proposto: ID 427 «Final Fantasy VII» (1997), tipo Expanded Game, piattaforme PS3, PS1, PSP https://www.igdb.com/games/final-fantasy-vii
+- **Final Fantasy VII**: ID 427 «Final Fantasy VII» (1997), tipo Expanded Game, piattaforme PS3, PS1, PSP https://www.igdb.com/games/final-fantasy-vii
 - **Final Fantasy VII Rebirth**: ID 133236 «Final Fantasy VII Rebirth» (2024), tipo Remake, piattaforme Series X|S, Switch 2, PC, PS5 https://www.igdb.com/games/final-fantasy-vii-rebirth
 - **Final Fantasy VII Remake**: ID 11169 «Final Fantasy VII Remake» (2020), tipo Remake, piattaforme Series X|S, PS4, Switch 2, PC, PS5 https://www.igdb.com/games/final-fantasy-vii-remake
 - **Final Fantasy VII Remake & Rebirth Twin Pack**: ID 266737 «Final Fantasy VII Remake & Rebirth: Twin Pack» (2024), tipo Bundle, piattaforme PC, PS5 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack
-- **Fortnite**: ID 231090 «Fortnite» (2018), tipo Port, piattaforme Android, PC https://www.igdb.com/games/fortnite--2
-    → principale proposto: ID 1905 «Fortnite» (2020), tipo Main Game, piattaforme Series X|S, PS4, Switch 2, Android, PC, iOS, PS5, Mac, XONE, Switch https://www.igdb.com/games/fortnite
 - **GRIS + Neva Bundle**: ID 320697 «Gris + Neva Bundle» (2024), tipo Bundle, piattaforme Series X|S, PS4, PC, PS5, XONE, Switch https://www.igdb.com/games/gris-plus-neva-bundle
-- **Ghostbusters: The Video Game**: ID 210296 «Ghostbusters: The Video Game» (2009), tipo Port, piattaforme Wii, PSP, PS2 https://www.igdb.com/games/ghostbusters-the-video-game--2
-    → principale proposto: ID 566 «Ghostbusters: The Video Game» (2009), tipo Main Game, piattaforme PS3, PC, X360 https://www.igdb.com/games/ghostbusters-the-video-game
 - **Gran Turismo 5**: ID 1602 «Gran Turismo 5» (2010), tipo Expanded Game, piattaforme PS3 https://www.igdb.com/games/gran-turismo-5
-- **Grand Theft Auto II**: ID 200403 «Grand Theft Auto 2» (1999), tipo Port, piattaforme PS1 https://www.igdb.com/games/grand-theft-auto-2--2
-    → principale proposto: ID 819 «Grand Theft Auto 2» (1999), tipo Main Game, piattaforme PC, DC https://www.igdb.com/games/grand-theft-auto-2
 - **Grand Theft Auto: The Trilogy**: ID 5850 «Grand Theft Auto: The Trilogy» (2005), tipo Bundle, piattaforme XBOX, PS4, PC, Mac, PS2 https://www.igdb.com/games/grand-theft-auto-the-trilogy
 - **Guacamelee! Super Turbo Championship Edition**: ID 8862 «Guacamelee! Super Turbo Championship Edition» (2014), tipo Expanded Game, piattaforme PS4, PC, WiiU, X360, XONE, Switch https://www.igdb.com/games/guacamelee-super-turbo-championship-edition
 - **Marvel’s Spider-Man: Miles Morales**: ID 134581 «Marvel's Spider-Man: Miles Morales» (2020), tipo Standalone Expansion, piattaforme PS4, PC, PS5 https://www.igdb.com/games/marvels-spider-man-miles-morales
@@ -226,12 +207,6 @@ Se è indicato un ID principale, di solito conviene sostituire l'ID in Notion co
     → principale proposto: ID 134581 «Marvel's Spider-Man: Miles Morales» (2020), tipo Standalone Expansion, piattaforme PS4, PC, PS5 https://www.igdb.com/games/marvels-spider-man-miles-morales
 - **Monument Valley 2**: ID 210764 «Monument Valley 2+» (2022), tipo Expanded Game, piattaforme iOS https://www.igdb.com/games/monument-valley-2-plus--1
 - **Neva: Prologue**: ID 389430 «Neva: Prologue» (2026), tipo DLC, piattaforme Series X|S, PS4, Linux, PC, PS5, XONE, Switch https://www.igdb.com/games/neva-prologue
-- **Prince of Persia**: ID 284765 «Prince of Persia» (1990), tipo Port, piattaforme ? https://www.igdb.com/games/prince-of-persia--7
-    → principale proposto: ID 2472 «Prince of Persia» (1989), tipo Main Game, piattaforme Apple][ https://www.igdb.com/games/prince-of-persia--2
-- **Rayman 2: The Great Escape**: ID 193313 «Rayman 2: The Great Escape» (1999), tipo Port, piattaforme PC https://www.igdb.com/games/rayman-2-the-great-escape--1
-    → principale proposto: ID 843 «Rayman 2: The Great Escape» (1999), tipo Main Game, piattaforme N64 https://www.igdb.com/games/rayman-2-the-great-escape
-- **Rayman Legends**: ID 1968 «Rayman Legends» (2013), tipo Port, piattaforme Stadia, PS3, PS4, PC, X360, XONE https://www.igdb.com/games/rayman-legends
-    → principale proposto: ID 193359 «Rayman Legends» (2013), tipo Main Game, piattaforme WiiU, Vita https://www.igdb.com/games/rayman-legends--1
 - **Rise of the Tomb Raider: 20 Years Celebration**: ID 23331 «Rise of the Tomb Raider: 20 Year Celebration» (2016), tipo Bundle, piattaforme Stadia, PS4, Linux, Switch 2, PSVR, PC, Mac, XONE https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration
     → principale proposto: ID 7323 «Rise of the Tomb Raider» (2015), tipo Main Game, piattaforme Stadia, PS4, Linux, PSVR, PC, Mac, X360, XONE https://www.igdb.com/games/rise-of-the-tomb-raider
 - **STALCRAFT: X**: ID 325586 «Stalcraft: X - Operations» (2025), tipo Update, piattaforme PC https://www.igdb.com/games/stalcraft-x-operations
@@ -243,9 +218,7 @@ Se è indicato un ID principale, di solito conviene sostituire l'ID in Notion co
 - **The Last of Us Parte I**: ID 204350 «The Last of Us Part I» (2022), tipo Remake, piattaforme PC, PS5 https://www.igdb.com/games/the-last-of-us-part-i
 - **The Legend of Zelda: Link’s Awakening DX**: ID 1027 «The Legend of Zelda: Link's Awakening DX» (1998), tipo Expanded Game, piattaforme GBC, 3DS https://www.igdb.com/games/the-legend-of-zelda-link-s-awakening-dx
 - **Tomb Raider: Legacy of Atlantis**: ID 381235 «Tomb Raider: Legacy of Atlantis» (2027), tipo Remake, piattaforme Series X|S, Switch 2, PC, PS5 https://www.igdb.com/games/tomb-raider-legacy-of-atlantis
-- **forma.8 GO**: ID 103121 «forma.8 GO» (2017), tipo Port, piattaforme iOS https://www.igdb.com/games/forma-dot-8-go
-    → principale proposto: ID 27277 «Forma.8» (2017), tipo Main Game, piattaforme PS4, Android, PC, iOS, Mac, WiiU, Vita, XONE, Switch https://www.igdb.com/games/forma-dot-8
 
-Voci da controllare: 43 su 450.
+Voci da controllare: 30 su 450.
 
 Riepilogo: alta 0, media 4, bassa 26, nessuna 28, da Notion 450.

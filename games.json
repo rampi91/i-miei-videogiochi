@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:46:33+00:00",
+ "updated": "2026-11-30T19:04:31+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -2342,23 +2342,23 @@
     "BioShock"
    ],
    "Anno": 2013,
-   "ID IGDB": 214791,
-   "igdb_id": 214791,
+   "ID IGDB": 20,
+   "igdb_id": 20,
    "igdb_match": "notion",
    "igdb": {
     "name": "BioShock",
-    "url": "https://www.igdb.com/games/bioshock--3",
-    "year": 2014,
+    "url": "https://www.igdb.com/games/bioshock",
+    "year": 2007,
     "developers": [
-     "2K Australia",
-     "2K Boston"
+     "2K Boston",
+     "2K Australia"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaypr.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mli.jpg",
+    "rating": 86.67695136692939,
+    "rating_count": 3252,
+    "critic_rating": 92.625,
+    "critic_count": 8,
+    "total_rating": 89.6509756834647
    },
    "rows": [
     {
@@ -7132,22 +7132,23 @@
    "Ambientazione": "Giungla / Disney",
    "Saga": null,
    "Anno": 1993,
-   "ID IGDB": 204616,
-   "igdb_id": 204616,
+   "ID IGDB": 6480,
+   "igdb_id": 6480,
    "igdb_match": "notion",
    "igdb": {
     "name": "Disney's The Jungle Book",
-    "url": "https://www.igdb.com/games/disneys-the-jungle-book--4",
+    "url": "https://www.igdb.com/games/disneys-the-jungle-book--3",
     "year": 1994,
     "developers": [
-     "Virgin Interactive Entertainment"
+     "Eurocom Entertainment Software",
+     "Virgin Games USA"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ntw.jpg",
-    "rating": 77.2822577153334,
-    "rating_count": 10,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": 77.2822577153334
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2u3i.jpg",
+    "rating": 81.54911016399504,
+    "rating_count": 56,
+    "critic_rating": 70.0,
+    "critic_count": 1,
+    "total_rating": 75.77455508199752
    },
    "rows": [
     {
@@ -8762,20 +8763,22 @@
     "Far Cry"
    ],
    "Anno": 2002,
-   "ID IGDB": 317303,
-   "igdb_id": 317303,
+   "ID IGDB": 361,
+   "igdb_id": 361,
    "igdb_match": "notion",
    "igdb": {
     "name": "Far Cry 2",
-    "url": "https://www.igdb.com/games/far-cry-2--1",
+    "url": "https://www.igdb.com/games/far-cry-2",
     "year": 2008,
-    "developers": [],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9cnj.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "developers": [
+     "Ubisoft Montreal"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vpo.jpg",
+    "rating": 72.24051466374482,
+    "rating_count": 571,
+    "critic_rating": 57.66666666666666,
+    "critic_count": 6,
+    "total_rating": 64.95359066520574
    },
    "rows": [
     {
@@ -8835,11 +8838,11 @@
      "Ubisoft Montreal"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vpd.jpg",
-    "rating": 83.44594863682077,
+    "rating": 83.44610354278069,
     "rating_count": 2252,
     "critic_rating": 89.53333333333333,
     "critic_count": 15,
-    "total_rating": 86.48964098507705
+    "total_rating": 86.48971843805701
    },
    "rows": [
     {
@@ -9637,22 +9640,22 @@
     "FIFA"
    ],
    "Anno": 2008,
-   "ID IGDB": 240317,
-   "igdb_id": 240317,
+   "ID IGDB": 3134,
+   "igdb_id": 3134,
    "igdb_match": "notion",
    "igdb": {
-    "name": "FIFA 09",
-    "url": "https://www.igdb.com/games/fifa-09",
-    "year": 2009,
+    "name": "FIFA Soccer 09",
+    "url": "https://www.igdb.com/games/fifa-soccer-09",
+    "year": 2008,
     "developers": [
      "EA Canada"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9oj5.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2073.jpg",
+    "rating": 67.65357119277508,
+    "rating_count": 96,
+    "critic_rating": 79.5,
+    "critic_count": 4,
+    "total_rating": 73.57678559638754
    },
    "rows": [
     {
@@ -9763,20 +9766,22 @@
     "FIFA"
    ],
    "Anno": 2012,
-   "ID IGDB": 240397,
-   "igdb_id": 240397,
+   "ID IGDB": 2153,
+   "igdb_id": 2153,
    "igdb_match": "notion",
    "igdb": {
-    "name": "FIFA 13",
-    "url": "https://www.igdb.com/games/fifa-13--4",
+    "name": "FIFA Soccer 13",
+    "url": "https://www.igdb.com/games/fifa-soccer-13",
     "year": 2012,
-    "developers": [],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6xr1.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "developers": [
+     "EA Canada"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co206y.jpg",
+    "rating": 75.18090802613838,
+    "rating_count": 214,
+    "critic_rating": 85.06666666666666,
+    "critic_count": 13,
+    "total_rating": 80.12378734640252
    },
    "rows": [
     {
@@ -9824,20 +9829,22 @@
     "FIFA"
    ],
    "Anno": 1999,
-   "ID IGDB": 229742,
-   "igdb_id": 229742,
+   "ID IGDB": 126294,
+   "igdb_id": 126294,
    "igdb_match": "notion",
    "igdb": {
-    "name": "FIFA 2000",
-    "url": "https://www.igdb.com/games/fifa-2000",
+    "name": "FIFA 2000: Major League Soccer",
+    "url": "https://www.igdb.com/games/fifa-2000-major-league-soccer",
     "year": 1999,
-    "developers": [],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5xvr.jpg",
-    "rating": null,
-    "rating_count": null,
+    "developers": [
+     "Electronic Arts"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1u5w.jpg",
+    "rating": 69.77104761582648,
+    "rating_count": 43,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": null
+    "total_rating": 69.77104761582648
    },
    "rows": [
     {
@@ -10322,23 +10329,22 @@
     "Final Fantasy"
    ],
    "Anno": null,
-   "ID IGDB": 207026,
-   "igdb_id": 207026,
+   "ID IGDB": 427,
+   "igdb_id": 427,
    "igdb_match": "notion",
    "igdb": {
     "name": "Final Fantasy VII",
-    "url": "https://www.igdb.com/games/final-fantasy-vii--6",
-    "year": 2015,
+    "url": "https://www.igdb.com/games/final-fantasy-vii",
+    "year": 1997,
     "developers": [
-     "Square Enix Business Division 3",
-     "DotEmu"
+     "Square Product Development Division 1"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobn9o.jpg",
-    "rating": 88.61908135407367,
-    "rating_count": 43,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": 88.61908135407367
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2kx2.jpg",
+    "rating": 90.66245760579491,
+    "rating_count": 1639,
+    "critic_rating": 85.0,
+    "critic_count": 4,
+    "total_rating": 87.83122880289746
    },
    "rows": [
     {
@@ -11190,20 +11196,22 @@
     "forma.8"
    ],
    "Anno": 2017,
-   "ID IGDB": 103121,
-   "igdb_id": 103121,
+   "ID IGDB": 27277,
+   "igdb_id": 27277,
    "igdb_match": "notion",
    "igdb": {
-    "name": "forma.8 GO",
-    "url": "https://www.igdb.com/games/forma-dot-8-go",
+    "name": "Forma.8",
+    "url": "https://www.igdb.com/games/forma-dot-8",
     "year": 2017,
-    "developers": [],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1mj3.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "developers": [
+     "MixedBag"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wly.jpg",
+    "rating": 75.44470063371521,
+    "rating_count": 19,
+    "critic_rating": 78.33333333333333,
+    "critic_count": 6,
+    "total_rating": 76.88901698352427
    },
    "rows": [
     {
@@ -11252,22 +11260,22 @@
    "Ambientazione": "Cartoon / battle royale",
    "Saga": null,
    "Anno": 2017,
-   "ID IGDB": 231090,
-   "igdb_id": 231090,
+   "ID IGDB": 1905,
+   "igdb_id": 1905,
    "igdb_match": "notion",
    "igdb": {
     "name": "Fortnite",
-    "url": "https://www.igdb.com/games/fortnite--2",
-    "year": 2018,
+    "url": "https://www.igdb.com/games/fortnite",
+    "year": 2020,
     "developers": [
-     "Tencent Games"
+     "Epic Games"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ztm.jpg",
-    "rating": 60.38349741647111,
-    "rating_count": 34,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": 60.38349741647111
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coda0c.jpg",
+    "rating": 71.13011030788441,
+    "rating_count": 1022,
+    "critic_rating": 82.6,
+    "critic_count": 5,
+    "total_rating": 76.8650551539422
    },
    "rows": [
     {
@@ -11615,23 +11623,23 @@
    "Ambientazione": "Anni ’80 / soprannaturale / New York",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": 210296,
-   "igdb_id": 210296,
+   "ID IGDB": 566,
+   "igdb_id": 566,
    "igdb_match": "notion",
    "igdb": {
     "name": "Ghostbusters: The Video Game",
-    "url": "https://www.igdb.com/games/ghostbusters-the-video-game--2",
+    "url": "https://www.igdb.com/games/ghostbusters-the-video-game",
     "year": 2009,
     "developers": [
-     "War Drum Studios",
-     "Red Fly Studio"
+     "Threewave Software",
+     "Terminal Reality"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaqt.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2q8p.jpg",
+    "rating": 74.97557340968241,
+    "rating_count": 62,
+    "critic_rating": 69.85714285714286,
+    "critic_count": 7,
+    "total_rating": 72.41635813341264
    },
    "rows": [
     {
@@ -12220,22 +12228,22 @@
     "Grand Theft Auto"
    ],
    "Anno": 1999,
-   "ID IGDB": 200403,
-   "igdb_id": 200403,
+   "ID IGDB": 819,
+   "igdb_id": 819,
    "igdb_match": "notion",
    "igdb": {
     "name": "Grand Theft Auto 2",
-    "url": "https://www.igdb.com/games/grand-theft-auto-2--2",
+    "url": "https://www.igdb.com/games/grand-theft-auto-2",
     "year": 1999,
     "developers": [
      "DMA Design"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4s1j.jpg",
-    "rating": 73.29431912020931,
-    "rating_count": 33,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": 73.29431912020931
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb2.jpg",
+    "rating": 78.48433110059051,
+    "rating_count": 553,
+    "critic_rating": 70.0,
+    "critic_count": 1,
+    "total_rating": 74.24216555029525
    },
    "rows": [
     {
@@ -23265,22 +23273,22 @@
     "Prince of Persia"
    ],
    "Anno": 1989,
-   "ID IGDB": 284765,
-   "igdb_id": 284765,
+   "ID IGDB": 2472,
+   "igdb_id": 2472,
    "igdb_match": "notion",
    "igdb": {
     "name": "Prince of Persia",
-    "url": "https://www.igdb.com/games/prince-of-persia--7",
-    "year": 1990,
+    "url": "https://www.igdb.com/games/prince-of-persia--2",
+    "year": 1989,
     "developers": [
      "Brøderbund Software"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ped.jpg",
-    "rating": null,
-    "rating_count": null,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vww.jpg",
+    "rating": 81.44036225990008,
+    "rating_count": 268,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": null
+    "total_rating": 81.44036225990008
    },
    "rows": [
     {
@@ -23790,22 +23798,22 @@
     "Rayman"
    ],
    "Anno": 1999,
-   "ID IGDB": 193313,
-   "igdb_id": 193313,
+   "ID IGDB": 843,
+   "igdb_id": 843,
    "igdb_match": "notion",
    "igdb": {
     "name": "Rayman 2: The Great Escape",
-    "url": "https://www.igdb.com/games/rayman-2-the-great-escape--1",
+    "url": "https://www.igdb.com/games/rayman-2-the-great-escape",
     "year": 1999,
     "developers": [
      "Ubisoft Montpellier"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54kj.jpg",
-    "rating": 69.05125555003615,
-    "rating_count": 23,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": 69.05125555003615
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co81im.jpg",
+    "rating": 79.75571873475775,
+    "rating_count": 208,
+    "critic_rating": 90.0,
+    "critic_count": 0,
+    "total_rating": 84.87785936737887
    },
    "rows": [
     {
@@ -23854,22 +23862,22 @@
     "Rayman"
    ],
    "Anno": 2013,
-   "ID IGDB": 1968,
-   "igdb_id": 1968,
+   "ID IGDB": 193359,
+   "igdb_id": 193359,
    "igdb_match": "notion",
    "igdb": {
     "name": "Rayman Legends",
-    "url": "https://www.igdb.com/games/rayman-legends",
+    "url": "https://www.igdb.com/games/rayman-legends--1",
     "year": 2013,
     "developers": [
      "Ubisoft Montpellier"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ma8.jpg",
-    "rating": 84.52890644300554,
-    "rating_count": 655,
-    "critic_rating": 80.875,
-    "critic_count": 13,
-    "total_rating": 82.70195322150278
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4jot.jpg",
+    "rating": 82.41678767836967,
+    "rating_count": 39,
+    "critic_rating": 0.0,
+    "critic_count": 0,
+    "total_rating": 41.20839383918484
    },
    "rows": [
     {
