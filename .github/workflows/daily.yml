@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: aggiorna-catalogo
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
