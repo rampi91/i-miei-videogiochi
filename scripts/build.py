@@ -10,6 +10,7 @@ NOTION_TOKEN = os.environ["NOTION_TOKEN"]
 TWITCH_ID = os.environ["TWITCH_CLIENT_ID"]
 TWITCH_SECRET = os.environ["TWITCH_CLIENT_SECRET"]
 DATA_SOURCE_ID = "42d98d58-47cc-4ade-b251-cb43fdecc79f"
+SEARCH_VERSION = 3   # da aumentare quando cambiano le regole di ricerca: gli abbinamenti non confermati vengono rifatti
 GAME_LEVEL = ["Genere", "Caratteristiche", "Prospettiva", "Ambientazione", "Saga", "Anno", "ID IGDB"]
 
 # ---------- Notion (solo lettura) ----------
@@ -101,7 +102,7 @@ def best_match(token, title, year):
     if kind(g) not in (None, "Main Game"):   # il nome coincide ma la voce non è un gioco principale: da rivedere
         conf = "bassa"
     return {"igdb_id": g["id"], "name": g["name"], "year": gy, "confidence": conf, "url": g.get("url"),
-            "type": kind(g), "candidates": candidates, "main_only": True}
+            "type": kind(g), "candidates": candidates, "v": SEARCH_VERSION}
 
 def igdb_details(token, ids):
     out = {}
@@ -165,7 +166,7 @@ def main():
         if notion_id:                       # priorità al valore scritto in Notion
             cache[title] = {"igdb_id": int(notion_id), "confidence": "notion"}
         elif (title not in cache or cache[title].get("confidence") == "nessuna"
-              or (cache[title].get("confidence") in ("bassa", "media") and "main_only" not in cache[title])):
+              or cache[title].get("v") != SEARCH_VERSION):   # regole di ricerca cambiate: rifà l'abbinamento
             year = next((r.get("Anno") for r in rs if r.get("Anno")), None)
             m = best_match(token, title, int(year) if year else None)
             cache[title] = m or {"igdb_id": None, "confidence": "nessuna"}
