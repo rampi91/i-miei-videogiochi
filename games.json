@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:37:15+00:00",
+ "updated": "2026-12-01T13:47:38+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -8960,21 +8960,22 @@
    ],
    "Anno": 2004,
    "ID IGDB": null,
-   "igdb_id": 529,
+   "igdb_id": 95013,
    "igdb_match": "bassa",
    "igdb": {
-    "name": "Far Cry 3",
-    "url": "https://www.igdb.com/games/far-cry-3",
-    "year": 2012,
+    "name": "Far Cry Classic",
+    "url": "https://www.igdb.com/games/far-cry-classic",
+    "year": 2014,
     "developers": [
-     "Ubisoft Montreal"
+     "Crytek",
+     "Crytek Frankfurt"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vpd.jpg",
-    "rating": 83.44610354278069,
-    "rating_count": 2253,
-    "critic_rating": 89.53333333333333,
-    "critic_count": 15,
-    "total_rating": 86.48971843805701
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xek.jpg",
+    "rating": 76.85260752929099,
+    "rating_count": 19,
+    "critic_rating": null,
+    "critic_count": null,
+    "total_rating": 76.85260752929099
    },
    "rows": [
     {
@@ -18091,21 +18092,21 @@
    ],
    "Anno": null,
    "ID IGDB": null,
-   "igdb_id": 89103,
-   "igdb_match": "bassa",
+   "igdb_id": 19565,
+   "igdb_match": "alta",
    "igdb": {
-    "name": "Marvel Spider-Man Unlimited",
-    "url": "https://www.igdb.com/games/marvel-spider-man-unlimited",
-    "year": 2014,
+    "name": "Marvel's Spider-Man",
+    "url": "https://www.igdb.com/games/marvels-spider-man",
+    "year": 2018,
     "developers": [
-     "Gameloft"
+     "Insomniac Games"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co53gr.jpg",
-    "rating": 72.64003705904342,
-    "rating_count": 9,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": 72.64003705904342
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.jpg",
+    "rating": 87.08808810611964,
+    "rating_count": 2207,
+    "critic_rating": 89.6875,
+    "critic_count": 16,
+    "total_rating": 88.38779405305982
    },
    "rows": [
     {

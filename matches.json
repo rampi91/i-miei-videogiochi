@@ -169,6 +169,7 @@
   "year": 1997,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 705,
@@ -177,9 +178,33 @@
     "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98",
     "type": "Main Game",
     "platforms": "N64, PC, PS1"
+   },
+   {
+    "igdb_id": 228796,
+    "name": "FIFA: Road to World Cup 98",
+    "year": 1997,
+    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98--3",
+    "type": "Port",
+    "platforms": "SNES, Genesis/MegaDrive"
+   },
+   {
+    "igdb_id": 228794,
+    "name": "FIFA: Road to World Cup 98",
+    "year": 1997,
+    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98--1",
+    "type": "Port",
+    "platforms": "Game Boy"
+   },
+   {
+    "igdb_id": 228795,
+    "name": "FIFA: Road to World Cup 98",
+    "year": 1997,
+    "url": "https://www.igdb.com/games/fifa-road-to-world-cup-98--2",
+    "type": "Port",
+    "platforms": "Saturn"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Quake III Arena": {
   "igdb_id": 355,
@@ -227,6 +252,7 @@
   "year": 2021,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/home-designer-home-sweet-home",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 170838,
@@ -269,7 +295,7 @@
     "platforms": "PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Nobody Wants to Die": {
   "igdb_id": 290911,
@@ -308,12 +334,21 @@
   "confidence": "notion"
  },
  "Marvel’s Spider-Man": {
-  "igdb_id": 89103,
-  "name": "Marvel Spider-Man Unlimited",
-  "year": 2014,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/marvel-spider-man-unlimited",
+  "igdb_id": 19565,
+  "name": "Marvel's Spider-Man",
+  "year": 2018,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/marvels-spider-man",
+  "type": "Main Game",
   "candidates": [
+   {
+    "igdb_id": 19565,
+    "name": "Marvel's Spider-Man",
+    "year": 2018,
+    "url": "https://www.igdb.com/games/marvels-spider-man",
+    "type": "Main Game",
+    "platforms": "PS4"
+   },
    {
     "igdb_id": 89103,
     "name": "Marvel Spider-Man Unlimited",
@@ -329,14 +364,6 @@
     "url": "https://www.igdb.com/games/marvel-spider-man",
     "type": "Main Game",
     "platforms": "Handheld"
-   },
-   {
-    "igdb_id": 19565,
-    "name": "Marvel's Spider-Man",
-    "year": 2018,
-    "url": "https://www.igdb.com/games/marvels-spider-man",
-    "type": "Main Game",
-    "platforms": "PS4"
    },
    {
     "igdb_id": 127044,
@@ -355,7 +382,7 @@
     "platforms": "PS5"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Once Human": {
   "igdb_id": 204538,
@@ -439,6 +466,7 @@
   "year": 2025,
   "confidence": "media",
   "url": "https://www.igdb.com/games/peak--1",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 349524,
@@ -481,7 +509,7 @@
     "platforms": "PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "2 Dreams": {
   "igdb_id": 382927,
@@ -489,6 +517,7 @@
   "year": 1998,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/tower-dream-2",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 382927,
@@ -531,7 +560,7 @@
     "platforms": "PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Amazing Breaker": {
   "igdb_id": 65493,
@@ -575,6 +604,7 @@
   "year": 2013,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 206234,
@@ -617,7 +647,7 @@
     "platforms": "PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Jelly Splash": {
   "igdb_id": null,
@@ -757,6 +787,7 @@
   "year": 2018,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/abandoned--5",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 343778,
@@ -799,7 +830,7 @@
     "platforms": ""
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Get aCC_e55": {
   "igdb_id": 186586,
@@ -835,6 +866,7 @@
   "year": 2021,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/escape-machine-city-airborne",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 144824,
@@ -845,7 +877,7 @@
     "platforms": "Android, PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Stranger Cases": {
   "igdb_id": 107567,
@@ -869,6 +901,7 @@
   "year": 1983,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 69833,
@@ -911,7 +944,7 @@
     "platforms": "PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "JELLIES!": {
   "igdb_id": 221430,
@@ -931,6 +964,7 @@
   "year": 2011,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/the-oregon-trail-american-settler",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 63611,
@@ -973,7 +1007,7 @@
     "platforms": "PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Full of Stars": {
   "igdb_id": 76033,
@@ -981,6 +1015,7 @@
   "year": 2017,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/a-sky-full-of-stars",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 76033,
@@ -1007,23 +1042,23 @@
     "platforms": "PC"
    },
    {
+    "igdb_id": 74384,
+    "name": "Star Ocean: The Last Hope - 4K & Full HD Remaster",
+    "year": 2017,
+    "url": "https://www.igdb.com/games/star-ocean-the-last-hope-4k-and-full-hd-remaster",
+    "type": "Remaster",
+    "platforms": "PS4, PC"
+   },
+   {
     "igdb_id": 204098,
     "name": "It's Full of Stars",
     "year": null,
     "url": "https://www.igdb.com/games/its-full-of-stars",
     "type": "Main Game",
     "platforms": "PC"
-   },
-   {
-    "igdb_id": 197578,
-    "name": "Star Math: Interstellar Rogue 2",
-    "year": 2022,
-    "url": "https://www.igdb.com/games/star-math-interstellar-rogue-2",
-    "type": "Main Game",
-    "platforms": "PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Mr. Square": {
   "igdb_id": null,
@@ -1043,6 +1078,7 @@
   "year": 2019,
   "confidence": "alta",
   "url": "https://www.igdb.com/games/mario-kart-tour",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 85663,
@@ -1051,9 +1087,41 @@
     "url": "https://www.igdb.com/games/mario-kart-tour",
     "type": "Main Game",
     "platforms": "Android, iOS"
+   },
+   {
+    "igdb_id": 338478,
+    "name": "Mario Kart Tour: Holiday Tour",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/mario-kart-tour-holiday-tour",
+    "type": "Season",
+    "platforms": "Android, iOS"
+   },
+   {
+    "igdb_id": 338476,
+    "name": "Mario Kart Tour: Winter Tour",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/mario-kart-tour-winter-tour",
+    "type": "Season",
+    "platforms": "Android, iOS"
+   },
+   {
+    "igdb_id": 338475,
+    "name": "Mario Kart Tour: Paris Tour",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/mario-kart-tour-paris-tour",
+    "type": "Season",
+    "platforms": "Android, iOS"
+   },
+   {
+    "igdb_id": 338473,
+    "name": "Mario Kart Tour: Tokyo Tour",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/mario-kart-tour-tokyo-tour",
+    "type": "Season",
+    "platforms": "Android, iOS"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Grand Theft Auto VI": {
   "igdb_id": 52189,
@@ -1165,6 +1233,7 @@
   "year": 2024,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack",
+  "type": "Bundle",
   "candidates": [
    {
     "igdb_id": 266737,
@@ -1183,7 +1252,7 @@
     "platforms": "PC, PS5"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Batman: The Telltale Series": {
   "igdb_id": 14746,
@@ -1207,6 +1276,7 @@
   "year": 1998,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 1157,
@@ -1217,6 +1287,14 @@
     "platforms": "PS3, PC, Mac, PS1, PSP"
    },
    {
+    "igdb_id": 266699,
+    "name": "Tomb Raider III",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/tomb-raider-iii",
+    "type": "Remaster",
+    "platforms": "Series X|S, PS4, PC, PS5, XONE, Switch"
+   },
+   {
     "igdb_id": 43689,
     "name": "Tomb Raider III: Adventures of Lara Croft - Collector's Edition",
     "year": 2012,
@@ -1225,7 +1303,7 @@
     "platforms": "PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Tomb Raider II": {
   "igdb_id": 1156,
@@ -1237,6 +1315,7 @@
   "year": 1996,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/tomb-raider",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 912,
@@ -1245,9 +1324,41 @@
     "url": "https://www.igdb.com/games/tomb-raider",
     "type": "Main Game",
     "platforms": "?, PS3, N64, PC, DOS, Saturn, PS1, PSP"
+   },
+   {
+    "igdb_id": 315978,
+    "name": "The Rescue 1-4",
+    "year": 2001,
+    "url": "https://www.igdb.com/games/the-rescue-1-4",
+    "type": "Mod",
+    "platforms": "PC"
+   },
+   {
+    "igdb_id": 315366,
+    "name": "Tomb Raider: The Kurtis Trent Chronicles - Chapter 1",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/tomb-raider-the-kurtis-trent-chronicles-chapter-1",
+    "type": "Mod",
+    "platforms": "PC"
+   },
+   {
+    "igdb_id": 154439,
+    "name": "Tomb Raider 1+2+3",
+    "year": 2012,
+    "url": "https://www.igdb.com/games/tomb-raider-1-plus-2-plus-3",
+    "type": "Bundle",
+    "platforms": "PC"
+   },
+   {
+    "igdb_id": 299439,
+    "name": "Tomb Raider Collection 1",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/tomb-raider-collection-1",
+    "type": "Bundle",
+    "platforms": "Evercade"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Little Nightmares": {
   "igdb_id": 9174,
@@ -1923,6 +2034,7 @@
   "year": 2020,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/one-line-coloring",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 136636,
@@ -1965,7 +2077,7 @@
     "platforms": "PC, Mac"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "The Vanishing of Ethan Carter": {
   "igdb_id": 2939,
@@ -1997,6 +2109,7 @@
   "year": 2019,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/love-love-love",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 284242,
@@ -2039,7 +2152,7 @@
     "platforms": "Linux, PC, Mac"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Doors: Paradox": {
   "igdb_id": 174803,
@@ -2155,6 +2268,7 @@
   "year": 2009,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/fifa-soccer-10",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 3133,
@@ -2171,9 +2285,33 @@
     "url": "https://www.igdb.com/games/fifa-manager-10",
     "type": "Main Game",
     "platforms": "PC"
+   },
+   {
+    "igdb_id": 240334,
+    "name": "FIFA Soccer 10",
+    "year": 2009,
+    "url": "https://www.igdb.com/games/fifa-soccer-10--4",
+    "type": "Port",
+    "platforms": "Android, iOS"
+   },
+   {
+    "igdb_id": 240335,
+    "name": "FIFA Soccer 10",
+    "year": 2009,
+    "url": "https://www.igdb.com/games/fifa-soccer-10--5",
+    "type": "Port",
+    "platforms": "PSP"
+   },
+   {
+    "igdb_id": 240332,
+    "name": "FIFA Soccer 10",
+    "year": 2009,
+    "url": "https://www.igdb.com/games/fifa-soccer-10--2",
+    "type": "Port",
+    "platforms": "Wii"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "FIFA 09": {
   "igdb_id": 3134,
@@ -2185,6 +2323,7 @@
   "year": 2007,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/fifa-soccer-08",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 3135,
@@ -2201,9 +2340,33 @@
     "url": "https://www.igdb.com/games/fifa-manager-08",
     "type": "Main Game",
     "platforms": "PC"
+   },
+   {
+    "igdb_id": 240320,
+    "name": "FIFA Soccer 08",
+    "year": 2007,
+    "url": "https://www.igdb.com/games/fifa-soccer-08--7",
+    "type": "Port",
+    "platforms": "Genesis/MegaDrive, Mobile"
+   },
+   {
+    "igdb_id": 240319,
+    "name": "FIFA Soccer 08",
+    "year": 2007,
+    "url": "https://www.igdb.com/games/fifa-soccer-08--6",
+    "type": "Port",
+    "platforms": "PSP"
+   },
+   {
+    "igdb_id": 240316,
+    "name": "FIFA Soccer 08",
+    "year": 2007,
+    "url": "https://www.igdb.com/games/fifa-soccer-08--4",
+    "type": "Port",
+    "platforms": "Mobile"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Far Cry 2": {
   "igdb_id": 361,
@@ -2238,12 +2401,21 @@
   "confidence": "notion"
  },
  "Far Cry Classic": {
-  "igdb_id": 529,
-  "name": "Far Cry 3",
-  "year": 2012,
+  "igdb_id": 95013,
+  "name": "Far Cry Classic",
+  "year": 2014,
   "confidence": "bassa",
-  "url": "https://www.igdb.com/games/far-cry-3",
+  "url": "https://www.igdb.com/games/far-cry-classic",
+  "type": "Port",
   "candidates": [
+   {
+    "igdb_id": 95013,
+    "name": "Far Cry Classic",
+    "year": 2014,
+    "url": "https://www.igdb.com/games/far-cry-classic",
+    "type": "Port",
+    "platforms": "PS3, X360"
+   },
    {
     "igdb_id": 529,
     "name": "Far Cry 3",
@@ -2251,9 +2423,25 @@
     "url": "https://www.igdb.com/games/far-cry-3",
     "type": "Main Game",
     "platforms": "PS3, PC, X360"
+   },
+   {
+    "igdb_id": 86389,
+    "name": "Far Cry 3: Classic Edition",
+    "year": 2018,
+    "url": "https://www.igdb.com/games/far-cry-3-classic-edition",
+    "type": "Port",
+    "platforms": "Series X|S, PS4, Switch 2, PS5, XONE"
+   },
+   {
+    "igdb_id": 188063,
+    "name": "Far Cry 3: Blood Dragon - Classic Edition",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/far-cry-3-blood-dragon-classic-edition",
+    "type": "Port",
+    "platforms": "Series X|S, PS4, Switch 2, PS5, XONE"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Far Cry 3 Blood Dragon": {
   "igdb_id": 2001,
@@ -2293,6 +2481,7 @@
   "year": 1999,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/grand-theft-auto-directors-cut",
+  "type": "Bundle",
   "candidates": [
    {
     "igdb_id": 327467,
@@ -2303,7 +2492,7 @@
     "platforms": "PC, DOS, PS1"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Grand Theft Auto": {
   "igdb_id": 980,
@@ -2319,6 +2508,7 @@
   "year": 2000,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/fifa-2001-major-league-soccer",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 698,
@@ -2327,9 +2517,17 @@
     "url": "https://www.igdb.com/games/fifa-2001-major-league-soccer",
     "type": "Main Game",
     "platforms": "PC, PS2"
+   },
+   {
+    "igdb_id": 240243,
+    "name": "FIFA 2001: Major League Soccer",
+    "year": 2000,
+    "url": "https://www.igdb.com/games/fifa-2001-major-league-soccer--1",
+    "type": "Port",
+    "platforms": "PS1"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Disney/Pixar Monsters & Co. L’Isola dello Spavento": {
   "igdb_id": null,
@@ -2401,6 +2599,7 @@
   "year": 1998,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 7528,
@@ -2443,7 +2642,7 @@
     "platforms": "PC, Mac, DOS"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Everything": {
   "igdb_id": 27910,
@@ -2499,6 +2698,7 @@
   "year": 2019,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/garden-tails",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 215156,
@@ -2541,7 +2741,7 @@
     "platforms": "PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Peregrin": {
   "igdb_id": 29934,
@@ -2573,6 +2773,7 @@
   "year": 2018,
   "confidence": "bassa",
   "url": "https://www.igdb.com/games/midnight-scenes-episode-2-the-goodbye-note",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 123647,
@@ -2583,7 +2784,7 @@
     "platforms": "PC, Mac"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "King Rabbit - Puzzle": {
   "igdb_id": 111196,
@@ -2599,6 +2800,7 @@
   "year": 2015,
   "confidence": "media",
   "url": "https://www.igdb.com/games/gear-up",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 15311,
@@ -2641,7 +2843,7 @@
     "platforms": "PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Drawful 2": {
   "igdb_id": 19083,
@@ -2669,6 +2871,7 @@
   "year": 1992,
   "confidence": "alta",
   "url": "https://www.igdb.com/games/super-mario-kart",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 2332,
@@ -2711,7 +2914,7 @@
     "platforms": "PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Prince of Persia 2: The Shadow and the Flame": {
   "igdb_id": 3164,
@@ -2779,6 +2982,7 @@
   "year": 2021,
   "confidence": "alta",
   "url": "https://www.igdb.com/games/the-captain",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 114666,
@@ -2821,7 +3025,7 @@
     "platforms": "SFAM"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Stories Untold": {
   "igdb_id": 27094,
@@ -2905,6 +3109,7 @@
   "year": null,
   "confidence": "media",
   "url": "https://www.igdb.com/games/another-world--8",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 430660,
@@ -2947,7 +3152,7 @@
     "platforms": "PC"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "WARP": {
   "igdb_id": 2347,
@@ -2979,6 +3184,7 @@
   "year": 2012,
   "confidence": "alta",
   "url": "https://www.igdb.com/games/journey",
+  "type": "Main Game",
   "candidates": [
    {
     "igdb_id": 1352,
@@ -3021,7 +3227,7 @@
     "platforms": "PC, iOS"
    }
   ],
-  "main_only": true
+  "v": 3
  },
  "Limbo": {
   "igdb_id": 1331,

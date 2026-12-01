@@ -33,130 +33,152 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 - **Sackboy: una grande avventura** → — (?), ID None 
 - **Sky: Figli della Luce** → — (?), ID None 
 
-## Fiducia bassa (23)
+## Fiducia bassa (22)
 
-- **2 Dreams** → Tower Dream 2 (1998), ID 382927 https://www.igdb.com/games/tower-dream-2
+- **2 Dreams** → Tower Dream 2 (1998), tipo Main Game, ID 382927 https://www.igdb.com/games/tower-dream-2
     1. Tower Dream 2 (1998), tipo Main Game, piattaforme PS1, ID 382927 https://www.igdb.com/games/tower-dream-2
     2. My Home Dream 2 (1999), tipo Main Game, piattaforme PS1, ID 419694 https://www.igdb.com/games/my-home-dream-2
     3. How 2 Dreams (2022), tipo Main Game, piattaforme PC, ID 224118 https://www.igdb.com/games/how-2-dreams
     4. Dare to Dream 2 (?), tipo Main Game, piattaforme ?, ID 397567 https://www.igdb.com/games/dare-to-dream-2
     5. Dungeon Dreams 2 (2024), tipo Main Game, piattaforme PC, ID 217296 https://www.igdb.com/games/dungeon-dreams-2
-- **Dots** → Dot Kareshi: We're 8bit Lovers! II - Tenku no Kissu (2013), ID 206234 https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu
+- **Dots** → Dot Kareshi: We're 8bit Lovers! II - Tenku no Kissu (2013), tipo Main Game, ID 206234 https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu
     1. Dot Kareshi: We're 8bit Lovers! II - Tenku no Kissu (2013), tipo Main Game, piattaforme PC, ID 206234 https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu
     2. Dot Kareshi: We're 8bit Lovers! III - Yami no Hanayome (2013), tipo Main Game, piattaforme PC, ID 206232 https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-iii-yami-no-hanayome
     3. Dot Kareshi: We're 8bit Lovers! I - Densetsu no Otome (2013), tipo Main Game, piattaforme PC, ID 206242 https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-i-densetsu-no-otome
     4. Dot to Dot: Connect the Dots (?), tipo Main Game, piattaforme ?, ID 97186 https://www.igdb.com/games/dot-to-dot-connect-the-dots
     5. Dot & Dot Dungeons (2024), tipo Main Game, piattaforme PC, ID 295766 https://www.igdb.com/games/dot-and-dot-dungeons
-- **Escape Machine City** → Escape Machine City: Airborne (2021), ID 144824 https://www.igdb.com/games/escape-machine-city-airborne
+- **Escape Machine City** → Escape Machine City: Airborne (2021), tipo Main Game, ID 144824 https://www.igdb.com/games/escape-machine-city-airborne
     1. Escape Machine City: Airborne (2021), tipo Main Game, piattaforme Android, PC, ID 144824 https://www.igdb.com/games/escape-machine-city-airborne
-- **FIFA 08** → FIFA Soccer 08 (2007), ID 3135 https://www.igdb.com/games/fifa-soccer-08
+- **FIFA 08** → FIFA Soccer 08 (2007), tipo Main Game, ID 3135 https://www.igdb.com/games/fifa-soccer-08
     1. FIFA Soccer 08 (2007), tipo Main Game, piattaforme PS3, X360, ID 3135 https://www.igdb.com/games/fifa-soccer-08
     2. FIFA Manager 08 (2007), tipo Main Game, piattaforme PC, ID 20678 https://www.igdb.com/games/fifa-manager-08
-- **FIFA 10** → FIFA Soccer 10 (2009), ID 3133 https://www.igdb.com/games/fifa-soccer-10
+    3. FIFA Soccer 08 (2007), tipo Port, piattaforme Genesis/MegaDrive, Mobile, ID 240320 https://www.igdb.com/games/fifa-soccer-08--7
+    4. FIFA Soccer 08 (2007), tipo Port, piattaforme PSP, ID 240319 https://www.igdb.com/games/fifa-soccer-08--6
+    5. FIFA Soccer 08 (2007), tipo Port, piattaforme Mobile, ID 240316 https://www.igdb.com/games/fifa-soccer-08--4
+- **FIFA 10** → FIFA Soccer 10 (2009), tipo Main Game, ID 3133 https://www.igdb.com/games/fifa-soccer-10
     1. FIFA Soccer 10 (2009), tipo Main Game, piattaforme PS3, X360, ID 3133 https://www.igdb.com/games/fifa-soccer-10
     2. FIFA Manager 10 (2009), tipo Main Game, piattaforme PC, ID 20680 https://www.igdb.com/games/fifa-manager-10
-- **FIFA 2001** → FIFA 2001: Major League Soccer (2000), ID 698 https://www.igdb.com/games/fifa-2001-major-league-soccer
+    3. FIFA Soccer 10 (2009), tipo Port, piattaforme Android, iOS, ID 240334 https://www.igdb.com/games/fifa-soccer-10--4
+    4. FIFA Soccer 10 (2009), tipo Port, piattaforme PSP, ID 240335 https://www.igdb.com/games/fifa-soccer-10--5
+    5. FIFA Soccer 10 (2009), tipo Port, piattaforme Wii, ID 240332 https://www.igdb.com/games/fifa-soccer-10--2
+- **FIFA 2001** → FIFA 2001: Major League Soccer (2000), tipo Main Game, ID 698 https://www.igdb.com/games/fifa-2001-major-league-soccer
     1. FIFA 2001: Major League Soccer (2000), tipo Main Game, piattaforme PC, PS2, ID 698 https://www.igdb.com/games/fifa-2001-major-league-soccer
-- **FIFA 98** → FIFA: Road to World Cup 98 (1997), ID 705 https://www.igdb.com/games/fifa-road-to-world-cup-98
+    2. FIFA 2001: Major League Soccer (2000), tipo Port, piattaforme PS1, ID 240243 https://www.igdb.com/games/fifa-2001-major-league-soccer--1
+- **FIFA 98** → FIFA: Road to World Cup 98 (1997), tipo Main Game, ID 705 https://www.igdb.com/games/fifa-road-to-world-cup-98
     1. FIFA: Road to World Cup 98 (1997), tipo Main Game, piattaforme N64, PC, PS1, ID 705 https://www.igdb.com/games/fifa-road-to-world-cup-98
-- **Far Cry Classic** → Far Cry 3 (2012), ID 529 https://www.igdb.com/games/far-cry-3
-    1. Far Cry 3 (2012), tipo Main Game, piattaforme PS3, PC, X360, ID 529 https://www.igdb.com/games/far-cry-3
-- **Final Fantasy VII Rebirth Twin Pack** → Final Fantasy VII Remake & Rebirth: Twin Pack (2024), ID 266737 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack
+    2. FIFA: Road to World Cup 98 (1997), tipo Port, piattaforme SNES, Genesis/MegaDrive, ID 228796 https://www.igdb.com/games/fifa-road-to-world-cup-98--3
+    3. FIFA: Road to World Cup 98 (1997), tipo Port, piattaforme Game Boy, ID 228794 https://www.igdb.com/games/fifa-road-to-world-cup-98--1
+    4. FIFA: Road to World Cup 98 (1997), tipo Port, piattaforme Saturn, ID 228795 https://www.igdb.com/games/fifa-road-to-world-cup-98--2
+- **Far Cry Classic** → Far Cry Classic (2014), tipo Port, ID 95013 https://www.igdb.com/games/far-cry-classic
+    1. Far Cry Classic (2014), tipo Port, piattaforme PS3, X360, ID 95013 https://www.igdb.com/games/far-cry-classic
+    2. Far Cry 3 (2012), tipo Main Game, piattaforme PS3, PC, X360, ID 529 https://www.igdb.com/games/far-cry-3
+    3. Far Cry 3: Classic Edition (2018), tipo Port, piattaforme Series X|S, PS4, Switch 2, PS5, XONE, ID 86389 https://www.igdb.com/games/far-cry-3-classic-edition
+    4. Far Cry 3: Blood Dragon - Classic Edition (2021), tipo Port, piattaforme Series X|S, PS4, Switch 2, PS5, XONE, ID 188063 https://www.igdb.com/games/far-cry-3-blood-dragon-classic-edition
+- **Final Fantasy VII Rebirth Twin Pack** → Final Fantasy VII Remake & Rebirth: Twin Pack (2024), tipo Bundle, ID 266737 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack
     1. Final Fantasy VII Remake & Rebirth: Twin Pack (2024), tipo Bundle, piattaforme PC, PS5, ID 266737 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack
     2. Final Fantasy VII Remake & Rebirth: Digital Deluxe Twin Pack (2024), tipo Bundle, piattaforme PC, PS5, ID 266738 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-digital-deluxe-twin-pack
-- **For The King** → King's Quest VIII: The Mask of Eternity (1998), ID 7528 https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity
+- **For The King** → King's Quest VIII: The Mask of Eternity (1998), tipo Main Game, ID 7528 https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity
     1. King's Quest VIII: The Mask of Eternity (1998), tipo Main Game, piattaforme PC, ID 7528 https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity
     2. King of Kings: The Early Years (1991), tipo Main Game, piattaforme NES, ID 48148 https://www.igdb.com/games/king-of-kings-the-early-years
     3. The King of Fighters '98 (1998), tipo Main Game, piattaforme Arcade, neogeoaes, PS3, Wii, Android, iOS, PS1, PSP, ?, ID 15429 https://www.igdb.com/games/the-king-of-fighters-98
     4. The King of Fighters XV (2022), tipo Main Game, piattaforme Series X|S, PS4, PC, PS5, XONE, ID 113104 https://www.igdb.com/games/the-king-of-fighters-xv
     5. King's Quest VII: The Princeless Bride (1994), tipo Main Game, piattaforme PC, Mac, DOS, ID 7514 https://www.igdb.com/games/king-s-quest-vii-the-princeless-bride--1
-- **Full of Stars** → A Sky Full of Stars (2017), ID 76033 https://www.igdb.com/games/a-sky-full-of-stars
+- **Full of Stars** → A Sky Full of Stars (2017), tipo Main Game, ID 76033 https://www.igdb.com/games/a-sky-full-of-stars
     1. A Sky Full of Stars (2017), tipo Main Game, piattaforme PC, ID 76033 https://www.igdb.com/games/a-sky-full-of-stars
     2. A Sky Full of Stars Fine Days (2016), tipo Main Game, piattaforme PC, ID 150234 https://www.igdb.com/games/a-sky-full-of-stars-fine-days
     3. A Sky Full of Stars Interstellar Focus (2018), tipo Main Game, piattaforme PC, ID 150590 https://www.igdb.com/games/a-sky-full-of-stars-interstellar-focus
-    4. It's Full of Stars (?), tipo Main Game, piattaforme PC, ID 204098 https://www.igdb.com/games/its-full-of-stars
-    5. Star Math: Interstellar Rogue 2 (2022), tipo Main Game, piattaforme PC, ID 197578 https://www.igdb.com/games/star-math-interstellar-rogue-2
-- **GTA Mission Pack #1: London 1969** → Grand Theft Auto: Director's Cut (1999), ID 327467 https://www.igdb.com/games/grand-theft-auto-directors-cut
+    4. Star Ocean: The Last Hope - 4K & Full HD Remaster (2017), tipo Remaster, piattaforme PS4, PC, ID 74384 https://www.igdb.com/games/star-ocean-the-last-hope-4k-and-full-hd-remaster
+    5. It's Full of Stars (?), tipo Main Game, piattaforme PC, ID 204098 https://www.igdb.com/games/its-full-of-stars
+- **GTA Mission Pack #1: London 1969** → Grand Theft Auto: Director's Cut (1999), tipo Bundle, ID 327467 https://www.igdb.com/games/grand-theft-auto-directors-cut
     1. Grand Theft Auto: Director's Cut (1999), tipo Bundle, piattaforme PC, DOS, PS1, ID 327467 https://www.igdb.com/games/grand-theft-auto-directors-cut
-- **Home** → Home Designer: Home Sweet Home (2021), ID 170838 https://www.igdb.com/games/home-designer-home-sweet-home
+- **Home** → Home Designer: Home Sweet Home (2021), tipo Main Game, ID 170838 https://www.igdb.com/games/home-designer-home-sweet-home
     1. Home Designer: Home Sweet Home (2021), tipo Main Game, piattaforme PC, Switch, ID 170838 https://www.igdb.com/games/home-designer-home-sweet-home
     2. Home Again Home Again (2020), tipo Main Game, piattaforme browser, ID 141627 https://www.igdb.com/games/home-again-home-again
     3. Home Sheep Home 2 (2014), tipo Main Game, piattaforme PC, iOS, Mac, ID 10415 https://www.igdb.com/games/home-sheep-home-2
     4. Home Sweet Home: Episode 2 (2019), tipo Main Game, piattaforme PC, ID 121331 https://www.igdb.com/games/home-sweet-home-episode-2
     5. Go home, go home? (2021), tipo Main Game, piattaforme PC, ID 147545 https://www.igdb.com/games/go-home-go-home
-- **LOVE** → Love Love Love (2019), ID 284242 https://www.igdb.com/games/love-love-love
+- **LOVE** → Love Love Love (2019), tipo Main Game, ID 284242 https://www.igdb.com/games/love-love-love
     1. Love Love Love (2019), tipo Main Game, piattaforme PC, ID 284242 https://www.igdb.com/games/love-love-love
     2. Kid Klown in Crazy Chase 2: Love Love Hani Soudatsusen (1996), tipo Main Game, piattaforme PS3, PS1, PSP, ID 64508 https://www.igdb.com/games/kid-klown-in-crazy-chase-2-love-love-hani-soudatsusen
     3. OshiRabu: Waifus Over Husbandos - Love or Die (2021), tipo Main Game, piattaforme PC, Switch, ID 150239 https://www.igdb.com/games/oshirabu-waifus-over-husbandos-love-or-die
     4. Love of Renai Koutei of Love! (2013), tipo Main Game, piattaforme PC, Vita, ID 172713 https://www.igdb.com/games/love-of-renai-koutei-of-love
     5. Love X Love (?), tipo Main Game, piattaforme Linux, PC, Mac, ID 422083 https://www.igdb.com/games/love-x-love
-- **Marvel’s Spider-Man** → Marvel Spider-Man Unlimited (2014), ID 89103 https://www.igdb.com/games/marvel-spider-man-unlimited
-    1. Marvel Spider-Man Unlimited (2014), tipo Main Game, piattaforme Win Phone, Android, iOS, ID 89103 https://www.igdb.com/games/marvel-spider-man-unlimited
-    2. Marvel Spider-Man (1991), tipo Main Game, piattaforme Handheld, ID 198900 https://www.igdb.com/games/marvel-spider-man
-    3. Marvel's Spider-Man (2018), tipo Main Game, piattaforme PS4, ID 19565 https://www.igdb.com/games/marvels-spider-man
-    4. Marvel's Spider-Man 2 (2023), tipo Main Game, piattaforme PC, PS5, ID 127044 https://www.igdb.com/games/marvels-spider-man-2
-    5. Marvel's Spider-Man: The Great Web (?), tipo Main Game, piattaforme PS5, ID 378149 https://www.igdb.com/games/marvels-spider-man-the-great-web
-- **Midnight Scenes Episode 2** → Midnight Scenes Episode 2: The Goodbye Note (2018), ID 123647 https://www.igdb.com/games/midnight-scenes-episode-2-the-goodbye-note
+- **Midnight Scenes Episode 2** → Midnight Scenes Episode 2: The Goodbye Note (2018), tipo Main Game, ID 123647 https://www.igdb.com/games/midnight-scenes-episode-2-the-goodbye-note
     1. Midnight Scenes Episode 2: The Goodbye Note (2018), tipo Main Game, piattaforme PC, Mac, ID 123647 https://www.igdb.com/games/midnight-scenes-episode-2-the-goodbye-note
-- **Only One** → One on One: Dr. J vs. Larry Bird (1983), ID 69833 https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird
+- **Only One** → One on One: Dr. J vs. Larry Bird (1983), tipo Main Game, ID 69833 https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird
     1. One on One: Dr. J vs. Larry Bird (1983), tipo Main Game, piattaforme colecovision, Atari7800, Atari8bit, ?, C64, ZXS, ?, ?, Mac, Amiga, Apple][, ID 69833 https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird
     2. One Piece: Yume no Luffy Kaizoku-dan Tanjou! (2001), tipo Main Game, piattaforme GBC, ID 75739 https://www.igdb.com/games/one-piece-yume-no-luffy-kaizoku-dan-tanjou
     3. One Boss One Fight (2024), tipo Main Game, piattaforme PC, Mac, ID 323646 https://www.igdb.com/games/one-boss-one-fight
     4. Jordan vs. Bird: One on One (1988), tipo Main Game, piattaforme C64, DOS, ID 18837 https://www.igdb.com/games/jordan-vs-bird-one-on-one
     5. Lim Beyond One-on-One Basketball (2023), tipo Main Game, piattaforme PC, ID 254782 https://www.igdb.com/games/lim-beyond-one-on-one-basketball
-- **Out of Line** → One Line Coloring (2020), ID 136636 https://www.igdb.com/games/one-line-coloring
+- **Out of Line** → One Line Coloring (2020), tipo Main Game, ID 136636 https://www.igdb.com/games/one-line-coloring
     1. One Line Coloring (2020), tipo Main Game, piattaforme PC, iOS, Switch, ID 136636 https://www.igdb.com/games/one-line-coloring
     2. A Clockwork Ley-Line: Flowers Falling in the Morning Mist (2015), tipo Main Game, piattaforme PC, ID 54772 https://www.igdb.com/games/a-clockwork-ley-line-flowers-falling-in-the-morning-mist
     3. Line Drop: Spirit Catcher (2013), tipo Main Game, piattaforme Android, iOS, ID 63134 https://www.igdb.com/games/line-drop-spirit-catcher
     4. One Piece: Maboroshi no Grand Line Boukenki! (2002), tipo Main Game, piattaforme GBC, ID 75744 https://www.igdb.com/games/one-piece-maboroshi-no-grand-line-boukenki--1
     5. Thomas & Friends: Building the New Line (2002), tipo Main Game, piattaforme PC, Mac, ID 23780 https://www.igdb.com/games/thomas-and-friends-building-the-new-line
-- **The Gardens Between** → Garden Tails (2019), ID 215156 https://www.igdb.com/games/garden-tails
+- **The Gardens Between** → Garden Tails (2019), tipo Main Game, ID 215156 https://www.igdb.com/games/garden-tails
     1. Garden Tails (2019), tipo Main Game, piattaforme Android, iOS, Mac, ID 215156 https://www.igdb.com/games/garden-tails
     2. The Garden of Garden Gnome (?), tipo Main Game, piattaforme PC, Mac, ID 391495 https://www.igdb.com/games/the-garden-of-garden-gnome
     3. Gnomes Garden: Life Seeds - Collector's Edition (2023), tipo Main Game, piattaforme PC, ID 255922 https://www.igdb.com/games/gnomes-garden-life-seeds-collectors-edition--1
     4. Indoor Gardening Create Your Own Home Garden (2024), tipo Main Game, piattaforme Switch, ID 328515 https://www.igdb.com/games/indoor-gardening-create-your-own-home-garden
     5. Garden & Bird (2025), tipo Main Game, piattaforme PC, ID 346084 https://www.igdb.com/games/garden-and-bird
-- **The Trail** → The Oregon Trail: American Settler (2011), ID 63611 https://www.igdb.com/games/the-oregon-trail-american-settler
+- **The Trail** → The Oregon Trail: American Settler (2011), tipo Main Game, ID 63611 https://www.igdb.com/games/the-oregon-trail-american-settler
     1. The Oregon Trail: American Settler (2011), tipo Main Game, piattaforme iOS, ID 63611 https://www.igdb.com/games/the-oregon-trail-american-settler
     2. Trail Out (2022), tipo Main Game, piattaforme Series X|S, PC, PS5, Switch, ID 188913 https://www.igdb.com/games/trail-out
     3. Ronin Trail (?), tipo Main Game, piattaforme PC, ID 206588 https://www.igdb.com/games/ronin-trail
     4. Vapor Trail (1989), tipo Main Game, piattaforme Arcade, Genesis/MegaDrive, ID 39996 https://www.igdb.com/games/vapor-trail
     5. Truth Trail: Exorcism of Deception (2024), tipo Main Game, piattaforme PC, ID 338605 https://www.igdb.com/games/truth-trail-exorcism-of-deception
-- **Through Abandoned** → Abandoned (2018), ID 343778 https://www.igdb.com/games/abandoned--5
+- **Through Abandoned** → Abandoned (2018), tipo Main Game, ID 343778 https://www.igdb.com/games/abandoned--5
     1. Abandoned (2018), tipo Main Game, piattaforme PC, ID 343778 https://www.igdb.com/games/abandoned--5
     2. Through Abandoned: The Refuge (2019), tipo Main Game, piattaforme PC, ID 115225 https://www.igdb.com/games/through-abandoned-the-refuge
     3. Through Abandoned 2: The Forest (2016), tipo Main Game, piattaforme PC, ID 31779 https://www.igdb.com/games/through-abandoned-2-the-forest
     4. The Abandoned (2016), tipo Main Game, piattaforme iOS, ID 174471 https://www.igdb.com/games/the-abandoned
     5. The Abandoned (?), tipo Main Game, piattaforme ?, ID 315182 https://www.igdb.com/games/the-abandoned--2
-- **Tomb Raider I** → Tomb Raider (1996), ID 912 https://www.igdb.com/games/tomb-raider
+- **Tomb Raider I** → Tomb Raider (1996), tipo Main Game, ID 912 https://www.igdb.com/games/tomb-raider
     1. Tomb Raider (1996), tipo Main Game, piattaforme ?, PS3, N64, PC, DOS, Saturn, PS1, PSP, ID 912 https://www.igdb.com/games/tomb-raider
-- **Tomb Raider III** → Tomb Raider III: Adventures of Lara Croft (1998), ID 1157 https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft
+    2. The Rescue 1-4 (2001), tipo Mod, piattaforme PC, ID 315978 https://www.igdb.com/games/the-rescue-1-4
+    3. Tomb Raider: The Kurtis Trent Chronicles - Chapter 1 (2020), tipo Mod, piattaforme PC, ID 315366 https://www.igdb.com/games/tomb-raider-the-kurtis-trent-chronicles-chapter-1
+    4. Tomb Raider 1+2+3 (2012), tipo Bundle, piattaforme PC, ID 154439 https://www.igdb.com/games/tomb-raider-1-plus-2-plus-3
+    5. Tomb Raider Collection 1 (2024), tipo Bundle, piattaforme Evercade, ID 299439 https://www.igdb.com/games/tomb-raider-collection-1
+- **Tomb Raider III** → Tomb Raider III: Adventures of Lara Croft (1998), tipo Main Game, ID 1157 https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft
     1. Tomb Raider III: Adventures of Lara Croft (1998), tipo Main Game, piattaforme PS3, PC, Mac, PS1, PSP, ID 1157 https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft
-    2. Tomb Raider III: Adventures of Lara Croft - Collector's Edition (2012), tipo Main Game, piattaforme PC, ID 43689 https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft-collectors-edition
+    2. Tomb Raider III (2024), tipo Remaster, piattaforme Series X|S, PS4, PC, PS5, XONE, Switch, ID 266699 https://www.igdb.com/games/tomb-raider-iii
+    3. Tomb Raider III: Adventures of Lara Croft - Collector's Edition (2012), tipo Main Game, piattaforme PC, ID 43689 https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft-collectors-edition
 
 ## Fiducia media (3)
 
-- **Another World** → Another World (None), ID 430660 https://www.igdb.com/games/another-world--8
-- **Gear Up** → Gear Up (2015), ID 15311 https://www.igdb.com/games/gear-up
-- **Peak** → Peak (2025), ID 349524 https://www.igdb.com/games/peak--1
+- **Another World** → Another World (None), tipo Main Game, ID 430660 https://www.igdb.com/games/another-world--8
+- **Gear Up** → Gear Up (2015), tipo Main Game, ID 15311 https://www.igdb.com/games/gear-up
+- **Peak** → Peak (2025), tipo Main Game, ID 349524 https://www.igdb.com/games/peak--1
 
-## Fiducia alta (titoli senza ID in Notion) (4)
+## Fiducia alta (titoli senza ID in Notion) (5)
 
-- **Journey** → Journey (2012), ID 1352 https://www.igdb.com/games/journey
+- **Journey** → Journey (2012), tipo Main Game, ID 1352 https://www.igdb.com/games/journey
     1. Journey (2012), tipo Main Game, piattaforme PS3, PS4, PC, iOS, ID 1352 https://www.igdb.com/games/journey
     2. AFK Journey (2024), tipo Main Game, piattaforme Android, PC, iOS, ID 286114 https://www.igdb.com/games/afk-journey
     3. Layton's Mystery Journey: Katrielle and the Millionaire's Conspiracy (2017), tipo Main Game, piattaforme 3DS, Android, iOS, ID 28125 https://www.igdb.com/games/laytons-mystery-journey-katrielle-and-the-millionaires-conspiracy
     4. Fuu3's Fuun Journey (?), tipo Main Game, piattaforme PC, ID 265927 https://www.igdb.com/games/fuu3-s-fuun-journey
     5. The Longest Journey (1999), tipo Main Game, piattaforme PC, iOS, ID 895 https://www.igdb.com/games/the-longest-journey
-- **Mario Kart Tour** → Mario Kart Tour (2019), ID 85663 https://www.igdb.com/games/mario-kart-tour
+- **Mario Kart Tour** → Mario Kart Tour (2019), tipo Main Game, ID 85663 https://www.igdb.com/games/mario-kart-tour
     1. Mario Kart Tour (2019), tipo Main Game, piattaforme Android, iOS, ID 85663 https://www.igdb.com/games/mario-kart-tour
-- **Super Mario Kart** → Super Mario Kart (1992), ID 2332 https://www.igdb.com/games/super-mario-kart
+    2. Mario Kart Tour: Holiday Tour (2019), tipo Season, piattaforme Android, iOS, ID 338478 https://www.igdb.com/games/mario-kart-tour-holiday-tour
+    3. Mario Kart Tour: Winter Tour (2019), tipo Season, piattaforme Android, iOS, ID 338476 https://www.igdb.com/games/mario-kart-tour-winter-tour
+    4. Mario Kart Tour: Paris Tour (2019), tipo Season, piattaforme Android, iOS, ID 338475 https://www.igdb.com/games/mario-kart-tour-paris-tour
+    5. Mario Kart Tour: Tokyo Tour (2019), tipo Season, piattaforme Android, iOS, ID 338473 https://www.igdb.com/games/mario-kart-tour-tokyo-tour
+- **Marvel’s Spider-Man** → Marvel's Spider-Man (2018), tipo Main Game, ID 19565 https://www.igdb.com/games/marvels-spider-man
+    1. Marvel's Spider-Man (2018), tipo Main Game, piattaforme PS4, ID 19565 https://www.igdb.com/games/marvels-spider-man
+    2. Marvel Spider-Man Unlimited (2014), tipo Main Game, piattaforme Win Phone, Android, iOS, ID 89103 https://www.igdb.com/games/marvel-spider-man-unlimited
+    3. Marvel Spider-Man (1991), tipo Main Game, piattaforme Handheld, ID 198900 https://www.igdb.com/games/marvel-spider-man
+    4. Marvel's Spider-Man 2 (2023), tipo Main Game, piattaforme PC, PS5, ID 127044 https://www.igdb.com/games/marvels-spider-man-2
+    5. Marvel's Spider-Man: The Great Web (?), tipo Main Game, piattaforme PS5, ID 378149 https://www.igdb.com/games/marvels-spider-man-the-great-web
+- **Super Mario Kart** → Super Mario Kart (1992), tipo Main Game, ID 2332 https://www.igdb.com/games/super-mario-kart
     1. Super Mario Kart (1992), tipo Main Game, piattaforme SNES, Wii, WiiU, New 3DS, SFAM, ID 2332 https://www.igdb.com/games/super-mario-kart
     2. Mario Kart: Super Circuit (2001), tipo Main Game, piattaforme 3DS, WiiU, GBA, ID 2343 https://www.igdb.com/games/mario-kart-super-circuit
     3. New Super Mario Kart (2006), tipo Main Game, piattaforme PC, ID 250049 https://www.igdb.com/games/new-super-mario-kart
     4. Super Mario Kart NES (?), tipo Main Game, piattaforme PC, ID 250038 https://www.igdb.com/games/super-mario-kart-nes
     5. New Super Mario Kart 2 (2007), tipo Main Game, piattaforme PC, ID 250058 https://www.igdb.com/games/new-super-mario-kart-2
-- **The Captain** → The Captain (2021), ID 114666 https://www.igdb.com/games/the-captain
+- **The Captain** → The Captain (2021), tipo Main Game, ID 114666 https://www.igdb.com/games/the-captain
     1. The Captain (2021), tipo Main Game, piattaforme Linux, PC, Mac, Switch, ID 114666 https://www.igdb.com/games/the-captain
     2. The Captain is Dead (2021), tipo Main Game, piattaforme PC, iOS, ID 121386 https://www.igdb.com/games/the-captain-is-dead
     3. Captain America: The Winter Soldier (2014), tipo Main Game, piattaforme Android, iOS, ID 23807 https://www.igdb.com/games/captain-america-the-winter-soldier
@@ -238,4 +260,4 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 ## Gruppo G: ID non trovato su IGDB (refuso?) (0)
 
 
-Riepilogo: alta 4, media 3, bassa 23, nessuna 28, da Notion 450.
+Riepilogo: alta 5, media 3, bassa 22, nessuna 28, da Notion 450.
