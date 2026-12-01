@@ -98,8 +98,10 @@ def best_match(token, title, year):
     if exact and (not year or gy == year): conf = "alta"
     elif exact: conf = "media"
     else: conf = "bassa"
+    if kind(g) not in (None, "Main Game"):   # il nome coincide ma la voce non è un gioco principale: da rivedere
+        conf = "bassa"
     return {"igdb_id": g["id"], "name": g["name"], "year": gy, "confidence": conf, "url": g.get("url"),
-            "candidates": candidates, "main_only": True}
+            "type": kind(g), "candidates": candidates, "main_only": True}
 
 def igdb_details(token, ids):
     out = {}
@@ -196,7 +198,8 @@ def main():
         items = [(t, m) for t, m in sorted(cache.items()) if m.get("confidence") == conf]
         lines += [f"## {label} ({len(items)})", ""]
         for t, m in items:
-            lines.append(f"- **{t}** → {m.get('name', '—')} ({m.get('year', '?')}), ID {m.get('igdb_id', '—')} {m.get('url') or ''}")
+            tipo = f", tipo {m['type']}" if m.get("type") else ""
+            lines.append(f"- **{t}** → {m.get('name', '—')} ({m.get('year', '?')}){tipo}, ID {m.get('igdb_id', '—')} {m.get('url') or ''}")
             if conf in ("nessuna", "bassa", "alta"):
                 for i, c in enumerate(m.get("candidates", []), 1):
                     lines.append(f"    {i}. {c['name']} ({c.get('year') or '?'}), tipo {c.get('type') or '?'}, "
