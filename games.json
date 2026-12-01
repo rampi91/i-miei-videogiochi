@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:00:23+00:00",
+ "updated": "2026-12-01T06:31:00+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -2190,11 +2190,11 @@
      "E-Line Media"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co292r.jpg",
-    "rating": 54.75251378701628,
-    "rating_count": 25,
+    "rating": 54.76955079847096,
+    "rating_count": 26,
     "critic_rating": 69.75,
     "critic_count": 4,
-    "total_rating": 62.25125689350814
+    "total_rating": 62.25977539923548
    },
    "rows": [
     {
@@ -10219,11 +10219,11 @@
      "Square"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2xx4.jpg",
-    "rating": 70.01501338625235,
-    "rating_count": 68,
+    "rating": 70.01773017246022,
+    "rating_count": 69,
     "critic_rating": 40.0,
     "critic_count": 1,
-    "total_rating": 55.00750669312617
+    "total_rating": 55.00886508623011
    },
    "rows": [
     {
@@ -10281,11 +10281,11 @@
      "Square"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2127.jpg",
-    "rating": 69.94751692573261,
-    "rating_count": 45,
+    "rating": 69.94275674662107,
+    "rating_count": 46,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 69.94751692573261
+    "total_rating": 69.94275674662107
    },
    "rows": [
     {
@@ -11274,11 +11274,11 @@
      "Epic Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coda0c.jpg",
-    "rating": 71.13011030788441,
-    "rating_count": 1022,
+    "rating": 71.13082872520297,
+    "rating_count": 1023,
     "critic_rating": 82.6,
     "critic_count": 5,
-    "total_rating": 76.8650551539422
+    "total_rating": 76.86541436260148
    },
    "rows": [
     {
@@ -12466,11 +12466,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 89.26575975757135,
-    "rating_count": 326,
+    "rating": 89.33117667344995,
+    "rating_count": 328,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 92.96621321211902
+    "total_rating": 92.99892167005831
    },
    "rows": [
     {
@@ -15177,11 +15177,11 @@
      "Hazelight Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
-    "rating": 88.39945894107319,
-    "rating_count": 1194,
+    "rating": 88.39964117370474,
+    "rating_count": 1195,
     "critic_rating": 90.26666666666667,
     "critic_count": 15,
-    "total_rating": 89.33306280386992
+    "total_rating": 89.33315392018571
    },
    "rows": [
     {
@@ -23349,11 +23349,11 @@
      "Interprog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ek1.jpg",
-    "rating": 70.99780551564733,
-    "rating_count": 47,
+    "rating": 70.9899345743543,
+    "rating_count": 48,
     "critic_rating": 30.0,
     "critic_count": 1,
-    "total_rating": 50.49890275782366
+    "total_rating": 50.49496728717715
    },
    "rows": [
     {
@@ -28565,11 +28565,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
-    "rating": 92.85688339898108,
-    "rating_count": 3651,
+    "rating": 92.85665259899898,
+    "rating_count": 3652,
     "critic_rating": 91.53846153846153,
     "critic_count": 13,
-    "total_rating": 92.19767246872131
+    "total_rating": 92.19755706873025
    },
    "rows": [
     {
@@ -28693,11 +28693,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1gq.jpg",
-    "rating": 92.83917477910519,
-    "rating_count": 826,
+    "rating": 92.83798677540764,
+    "rating_count": 827,
     "critic_rating": 77.33333333333333,
     "critic_count": 12,
-    "total_rating": 85.08625405621926
+    "total_rating": 85.08566005437049
    },
    "rows": [
     {
@@ -28789,11 +28789,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ziw.jpg",
-    "rating": 90.39254705602048,
-    "rating_count": 1844,
+    "rating": 90.39267912935938,
+    "rating_count": 1845,
     "critic_rating": 95.18181818181819,
     "critic_count": 11,
-    "total_rating": 92.78718261891933
+    "total_rating": 92.78724865558878
    },
    "rows": [
     {
@@ -30451,11 +30451,11 @@
      "Core Design"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3h9u.jpg",
-    "rating": 77.0031949649471,
-    "rating_count": 194,
+    "rating": 77.00354313845031,
+    "rating_count": 195,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 77.0031949649471
+    "total_rating": 77.00354313845031
    },
    "rows": [
     {
