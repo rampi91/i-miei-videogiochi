@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:31:15+00:00",
+ "updated": "2026-12-03T14:22:44+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -3297,11 +3297,11 @@
      "Splash Damage"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1pxk.jpg",
-    "rating": 44.01609009514929,
-    "rating_count": 81,
+    "rating": 44.02336833637422,
+    "rating_count": 82,
     "critic_rating": 73.375,
     "critic_count": 8,
-    "total_rating": 58.69554504757465
+    "total_rating": 58.69918416818711
    },
    "rows": [
     {
@@ -3648,17 +3648,17 @@
    "Ambientazione": "Vita quotidiana / lavoro / venditori ambulanti",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": 252496,
-   "igdb_id": 252496,
-   "igdb_match": "notion",
+   "ID IGDB": null,
+   "igdb_id": 50179,
+   "igdb_match": "alta",
    "igdb": {
     "name": "Cart Life",
-    "url": "https://www.igdb.com/games/cart-life--1",
-    "year": null,
+    "url": "https://www.igdb.com/games/cart-life",
+    "year": 2010,
     "developers": [
      "Richard Hofmeier"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lka.jpg",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5a84.jpg",
     "rating": null,
     "rating_count": null,
     "critic_rating": null,
@@ -3765,9 +3765,9 @@
     "Castlevania"
    ],
    "Anno": 2019,
-   "ID IGDB": 116138,
+   "ID IGDB": null,
    "igdb_id": 116138,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Castlevania Anniversary Collection",
     "url": "https://www.igdb.com/games/castlevania-anniversary-collection",
@@ -3828,9 +3828,9 @@
     "Castlevania"
    ],
    "Anno": 1995,
-   "ID IGDB": 16476,
+   "ID IGDB": null,
    "igdb_id": 16476,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Castlevania: Dracula X",
     "url": "https://www.igdb.com/games/castlevania-dracula-x",
@@ -5987,23 +5987,23 @@
    "Ambientazione": "Dark fantasy / castello / pixel art",
    "Saga": null,
    "Anno": null,
-   "ID IGDB": 351296,
-   "igdb_id": 351296,
-   "igdb_match": "notion",
+   "ID IGDB": null,
+   "igdb_id": 26855,
+   "igdb_match": "alta",
    "igdb": {
-    "name": "Dead Cells+",
-    "url": "https://www.igdb.com/games/dead-cells-plus",
-    "year": 2022,
+    "name": "Dead Cells",
+    "url": "https://www.igdb.com/games/dead-cells",
+    "year": 2018,
     "developers": [
      "Motion Twin",
      "Evil Empire"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa3hi.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7jfv.jpg",
+    "rating": 82.88885166020476,
+    "rating_count": 648,
+    "critic_rating": 90.08333333333333,
+    "critic_count": 12,
+    "total_rating": 86.48609249676905
    },
    "rows": [
     {
@@ -10333,22 +10333,22 @@
     "Final Fantasy"
    ],
    "Anno": null,
-   "ID IGDB": 427,
-   "igdb_id": 427,
-   "igdb_match": "notion",
+   "ID IGDB": null,
+   "igdb_id": 393025,
+   "igdb_match": "alta",
    "igdb": {
     "name": "Final Fantasy VII",
-    "url": "https://www.igdb.com/games/final-fantasy-vii",
+    "url": "https://www.igdb.com/games/final-fantasy-vii--12",
     "year": 1997,
     "developers": [
      "Square Product Development Division 1"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2kx2.jpg",
-    "rating": 90.66245760579491,
-    "rating_count": 1639,
-    "critic_rating": 85.0,
-    "critic_count": 4,
-    "total_rating": 87.83122880289746
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobny6.jpg",
+    "rating": 89.68649600939452,
+    "rating_count": 11,
+    "critic_rating": null,
+    "critic_count": null,
+    "total_rating": 89.68649600939452
    },
    "rows": [
     {
@@ -10395,9 +10395,9 @@
     "Final Fantasy"
    ],
    "Anno": null,
-   "ID IGDB": 133236,
+   "ID IGDB": null,
    "igdb_id": 133236,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Final Fantasy VII Rebirth",
     "url": "https://www.igdb.com/games/final-fantasy-vii-rebirth",
@@ -10552,9 +10552,9 @@
     "Final Fantasy"
    ],
    "Anno": null,
-   "ID IGDB": 11169,
+   "ID IGDB": null,
    "igdb_id": 11169,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Final Fantasy VII Remake",
     "url": "https://www.igdb.com/games/final-fantasy-vii-remake",
@@ -10736,9 +10736,9 @@
     "Final Fantasy"
    ],
    "Anno": null,
-   "ID IGDB": 266737,
+   "ID IGDB": null,
    "igdb_id": 266737,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Final Fantasy VII Remake & Rebirth: Twin Pack",
     "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack",
@@ -12104,9 +12104,9 @@
     "Gran Turismo"
    ],
    "Anno": 2010,
-   "ID IGDB": 1602,
+   "ID IGDB": null,
    "igdb_id": 1602,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Gran Turismo 5",
     "url": "https://www.igdb.com/games/gran-turismo-5",
@@ -12296,9 +12296,9 @@
     "Grand Theft Auto"
    ],
    "Anno": null,
-   "ID IGDB": 5850,
+   "ID IGDB": null,
    "igdb_id": 5850,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Grand Theft Auto: The Trilogy",
     "url": "https://www.igdb.com/games/grand-theft-auto-the-trilogy",
@@ -12467,11 +12467,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 89.09421706544059,
-    "rating_count": 340,
+    "rating": 89.64163732462382,
+    "rating_count": 342,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 92.88044186605363
+    "total_rating": 93.15415199564524
    },
    "rows": [
     {
@@ -12701,9 +12701,9 @@
     "Neva"
    ],
    "Anno": null,
-   "ID IGDB": 320697,
+   "ID IGDB": null,
    "igdb_id": 320697,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Gris + Neva Bundle",
     "url": "https://www.igdb.com/games/gris-plus-neva-bundle",
@@ -12957,9 +12957,9 @@
     "Guacamelee!"
    ],
    "Anno": 2013,
-   "ID IGDB": 8862,
+   "ID IGDB": null,
    "igdb_id": 8862,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Guacamelee! Super Turbo Championship Edition",
     "url": "https://www.igdb.com/games/guacamelee-super-turbo-championship-edition",
@@ -15115,11 +15115,11 @@
      "Kyle Thompson"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co47vv.jpg",
-    "rating": 80.27543396619946,
-    "rating_count": 27,
+    "rating": 81.38040383612223,
+    "rating_count": 28,
     "critic_rating": 81.0,
     "critic_count": 2,
-    "total_rating": 80.63771698309972
+    "total_rating": 81.19020191806112
    },
    "rows": [
     {
@@ -18279,9 +18279,9 @@
     "Spider-Man"
    ],
    "Anno": null,
-   "ID IGDB": 134581,
+   "ID IGDB": null,
    "igdb_id": 134581,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Marvel's Spider-Man: Miles Morales",
     "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales",
@@ -18345,9 +18345,9 @@
     "Spider-Man"
    ],
    "Anno": null,
-   "ID IGDB": 138947,
+   "ID IGDB": null,
    "igdb_id": 138947,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Marvel's Spider-Man: Miles Morales - Ultimate Edition",
     "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition",
@@ -19564,22 +19564,22 @@
     "Monument Valley"
    ],
    "Anno": 2017,
-   "ID IGDB": 210764,
-   "igdb_id": 210764,
-   "igdb_match": "notion",
+   "ID IGDB": null,
+   "igdb_id": 36749,
+   "igdb_match": "bassa",
    "igdb": {
-    "name": "Monument Valley 2+",
-    "url": "https://www.igdb.com/games/monument-valley-2-plus--1",
-    "year": 2022,
+    "name": "Monument Valley II",
+    "url": "https://www.igdb.com/games/monument-valley-ii",
+    "year": 2017,
     "developers": [
      "Ustwo Games"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6na0.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaev4.jpg",
+    "rating": 85.08897045204131,
+    "rating_count": 101,
+    "critic_rating": 80.0,
+    "critic_count": 1,
+    "total_rating": 82.54448522602065
    },
    "rows": [
     {
@@ -21613,11 +21613,11 @@
      "Night School Studio"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2hlq.jpg",
-    "rating": 76.18566836331476,
-    "rating_count": 424,
+    "rating": 76.18218651116149,
+    "rating_count": 425,
     "critic_rating": 78.5625,
     "critic_count": 16,
-    "total_rating": 77.37408418165738
+    "total_rating": 77.37234325558074
    },
    "rows": [
     {
@@ -24062,7 +24062,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
     "rating": 93.3219739155961,
-    "rating_count": 3968,
+    "rating_count": 3967,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
     "total_rating": 93.69039872250394
@@ -24354,11 +24354,11 @@
      "Housemarque"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wc1.jpg",
-    "rating": 83.09393744136881,
+    "rating": 83.09350843086976,
     "rating_count": 196,
     "critic_rating": 89.89473684210526,
     "critic_count": 19,
-    "total_rating": 86.49433714173703
+    "total_rating": 86.4941226364875
    },
    "rows": [
     {
@@ -24610,22 +24610,20 @@
     "Tomb Raider"
    ],
    "Anno": 2015,
-   "ID IGDB": 23331,
-   "igdb_id": 23331,
-   "igdb_match": "notion",
+   "ID IGDB": null,
+   "igdb_id": 42916,
+   "igdb_match": "bassa",
    "igdb": {
-    "name": "Rise of the Tomb Raider: 20 Year Celebration",
-    "url": "https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration",
+    "name": "Rise of the Tomb Raider: 20 Year Celebration - Collector's Edition",
+    "url": "https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration-collectors-edition",
     "year": 2016,
-    "developers": [
-     "Crystal Dynamics"
-    ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ib1.jpg",
-    "rating": 82.06604992489717,
-    "rating_count": 106,
-    "critic_rating": 80.0,
-    "critic_count": 8,
-    "total_rating": 81.0330249624486
+    "developers": [],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ich.jpg",
+    "rating": null,
+    "rating_count": null,
+    "critic_rating": null,
+    "critic_count": null,
+    "total_rating": null
    },
    "rows": [
     {
@@ -25245,22 +25243,22 @@
     "Samorost"
    ],
    "Anno": 2003,
-   "ID IGDB": 148352,
-   "igdb_id": 148352,
-   "igdb_match": "notion",
+   "ID IGDB": null,
+   "igdb_id": 15731,
+   "igdb_match": "bassa",
    "igdb": {
-    "name": "Samorost 1",
-    "url": "https://www.igdb.com/games/samorost-1",
-    "year": 2021,
+    "name": "Samorost",
+    "url": "https://www.igdb.com/games/samorost",
+    "year": 2003,
     "developers": [
      "Amanita Design"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co30wt.jpg",
-    "rating": 76.51087860191979,
-    "rating_count": 40,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2224.jpg",
+    "rating": 74.55179910187442,
+    "rating_count": 88,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 76.51087860191979
+    "total_rating": 74.55179910187442
    },
    "rows": [
     {
@@ -26771,9 +26769,9 @@
     "Stealth Inc."
    ],
    "Anno": 2013,
-   "ID IGDB": 20016,
+   "ID IGDB": null,
    "igdb_id": 20016,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Stealth Inc: A Clone in the Dark",
     "url": "https://www.igdb.com/games/stealth-inc-a-clone-in-the-dark",
@@ -27143,9 +27141,9 @@
     "Subnautica"
    ],
    "Anno": null,
-   "ID IGDB": 107315,
+   "ID IGDB": null,
    "igdb_id": 107315,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Subnautica: Below Zero",
     "url": "https://www.igdb.com/games/subnautica-below-zero",
@@ -28619,9 +28617,9 @@
     "The Last of Us"
    ],
    "Anno": null,
-   "ID IGDB": 340213,
+   "ID IGDB": null,
    "igdb_id": 340213,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "The Last of Us Complete",
     "url": "https://www.igdb.com/games/the-last-of-us-complete",
@@ -28683,9 +28681,9 @@
     "The Last of Us"
    ],
    "Anno": null,
-   "ID IGDB": 204350,
+   "ID IGDB": null,
    "igdb_id": 204350,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "The Last of Us Part I",
     "url": "https://www.igdb.com/games/the-last-of-us-part-i",
@@ -28908,9 +28906,9 @@
     "The Legend of Zelda"
    ],
    "Anno": 1993,
-   "ID IGDB": 1027,
+   "ID IGDB": null,
    "igdb_id": 1027,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "The Legend of Zelda: Link's Awakening DX",
     "url": "https://www.igdb.com/games/the-legend-of-zelda-link-s-awakening-dx",
@@ -30506,9 +30504,9 @@
     "Tomb Raider"
    ],
    "Anno": null,
-   "ID IGDB": 381235,
+   "ID IGDB": null,
    "igdb_id": 381235,
-   "igdb_match": "notion",
+   "igdb_match": "bassa",
    "igdb": {
     "name": "Tomb Raider: Legacy of Atlantis",
     "url": "https://www.igdb.com/games/tomb-raider-legacy-of-atlantis",
@@ -30607,7 +30605,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3gsl.jpg",
     "rating": 70.0,
-    "rating_count": 1,
+    "rating_count": 2,
     "critic_rating": null,
     "critic_count": null,
     "total_rating": 70.0

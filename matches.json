@@ -48,8 +48,31 @@
   "confidence": "notion"
  },
  "Cart Life": {
-  "igdb_id": 252496,
-  "confidence": "notion"
+  "igdb_id": 50179,
+  "name": "Cart Life",
+  "year": 2010,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/cart-life",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 50179,
+    "name": "Cart Life",
+    "year": 2010,
+    "url": "https://www.igdb.com/games/cart-life",
+    "type": "Main Game",
+    "platforms": "PC"
+   },
+   {
+    "igdb_id": 252496,
+    "name": "Cart Life",
+    "year": null,
+    "url": "https://www.igdb.com/games/cart-life--1",
+    "type": "Expanded Game",
+    "platforms": "PC"
+   }
+  ],
+  "v": 4
  },
  "Farsight": {
   "igdb_id": 403852,
@@ -204,7 +227,7 @@
     "platforms": "Saturn"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Quake III Arena": {
   "igdb_id": 355,
@@ -295,7 +318,7 @@
     "platforms": "PC"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Nobody Wants to Die": {
   "igdb_id": 290911,
@@ -311,11 +334,105 @@
  },
  "Final Fantasy VII Remake": {
   "igdb_id": 11169,
-  "confidence": "notion"
+  "name": "Final Fantasy VII Remake",
+  "year": 2020,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/final-fantasy-vii-remake",
+  "type": "Remake",
+  "candidates": [
+   {
+    "igdb_id": 11169,
+    "name": "Final Fantasy VII Remake",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake",
+    "type": "Remake",
+    "platforms": "Series X|S, PS4, Switch 2, PC, PS5"
+   },
+   {
+    "igdb_id": 144037,
+    "name": "Final Fantasy VII Remake: Episode Intermission",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-episode-intermission",
+    "type": "DLC",
+    "platforms": "Series X|S, Switch 2, PC, PS5"
+   },
+   {
+    "igdb_id": 405240,
+    "name": "Final Fantasy VII Remake: Mako Crystal",
+    "year": null,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-mako-crystal",
+    "type": "Pack / Addon",
+    "platforms": ""
+   },
+   {
+    "igdb_id": 405201,
+    "name": "Final Fantasy VII Remake: Shinra Bangle",
+    "year": null,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-shinra-bangle",
+    "type": "Pack / Addon",
+    "platforms": ""
+   },
+   {
+    "igdb_id": 405200,
+    "name": "Final Fantasy VII Remake: Corneo's Armlet",
+    "year": null,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-corneos-armlet",
+    "type": "Pack / Addon",
+    "platforms": ""
+   }
+  ],
+  "v": 4
  },
  "Final Fantasy VII Rebirth": {
   "igdb_id": 133236,
-  "confidence": "notion"
+  "name": "Final Fantasy VII Rebirth",
+  "year": 2024,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/final-fantasy-vii-rebirth",
+  "type": "Remake",
+  "candidates": [
+   {
+    "igdb_id": 133236,
+    "name": "Final Fantasy VII Rebirth",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-rebirth",
+    "type": "Remake",
+    "platforms": "Series X|S, Switch 2, PC, PS5"
+   },
+   {
+    "igdb_id": 266734,
+    "name": "Final Fantasy VII Rebirth: Deluxe Edition",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-rebirth-deluxe-edition",
+    "type": "Main Game",
+    "platforms": "PS5"
+   },
+   {
+    "igdb_id": 266735,
+    "name": "Final Fantasy VII Rebirth: Collector's Edition",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-rebirth-collectors-edition",
+    "type": "Main Game",
+    "platforms": "PS5"
+   },
+   {
+    "igdb_id": 266733,
+    "name": "Final Fantasy VII Rebirth: Digital Deluxe Edition",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-rebirth-digital-deluxe-edition",
+    "type": "Main Game",
+    "platforms": "Series X|S, Switch 2, PC, PS5"
+   },
+   {
+    "igdb_id": 266737,
+    "name": "Final Fantasy VII Remake & Rebirth: Twin Pack",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack",
+    "type": "Bundle",
+    "platforms": "PC, PS5"
+   }
+  ],
+  "v": 4
  },
  "Holstin": {
   "igdb_id": 229035,
@@ -382,7 +499,7 @@
     "platforms": "PS5"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Once Human": {
   "igdb_id": 204538,
@@ -509,7 +626,7 @@
     "platforms": "PC"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "2 Dreams": {
   "igdb_id": 382927,
@@ -560,7 +677,7 @@
     "platforms": "PC"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Amazing Breaker": {
   "igdb_id": 65493,
@@ -783,7 +900,7 @@
     "platforms": ""
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Get aCC_e55": {
   "igdb_id": 186586,
@@ -830,7 +947,7 @@
     "platforms": "Android, PC"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Stranger Cases": {
   "igdb_id": 107567,
@@ -889,20 +1006,20 @@
     "platforms": "Series X|S, PC, PS5, Switch"
    },
    {
-    "igdb_id": 206588,
-    "name": "Ronin Trail",
-    "year": null,
-    "url": "https://www.igdb.com/games/ronin-trail",
-    "type": "Main Game",
-    "platforms": "PC"
-   },
-   {
     "igdb_id": 39996,
     "name": "Vapor Trail",
     "year": 1989,
     "url": "https://www.igdb.com/games/vapor-trail",
     "type": "Main Game",
     "platforms": "Arcade, Genesis/MegaDrive"
+   },
+   {
+    "igdb_id": 206588,
+    "name": "Ronin Trail",
+    "year": null,
+    "url": "https://www.igdb.com/games/ronin-trail",
+    "type": "Main Game",
+    "platforms": "PC"
    },
    {
     "igdb_id": 338605,
@@ -913,7 +1030,7 @@
     "platforms": "PC"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Full of Stars": {
   "igdb_id": 76033,
@@ -964,7 +1081,7 @@
     "platforms": "PC"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Mr. Square": {
   "igdb_id": null,
@@ -1027,7 +1144,7 @@
     "platforms": "Android, iOS"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Grand Theft Auto VI": {
   "igdb_id": 52189,
@@ -1070,8 +1187,31 @@
   "confidence": "notion"
  },
  "Samorost 1": {
-  "igdb_id": 148352,
-  "confidence": "notion"
+  "igdb_id": 15731,
+  "name": "Samorost",
+  "year": 2003,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/samorost",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 15731,
+    "name": "Samorost",
+    "year": 2003,
+    "url": "https://www.igdb.com/games/samorost",
+    "type": "Main Game",
+    "platforms": "browser, PC, Mac"
+   },
+   {
+    "igdb_id": 148352,
+    "name": "Samorost 1",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/samorost-1",
+    "type": "Remaster",
+    "platforms": "Android, PC, iOS, Mac"
+   }
+  ],
+  "v": 4
  },
  "Pako Highway": {
   "igdb_id": 212448,
@@ -1131,7 +1271,30 @@
  },
  "Tomb Raider: Legacy of Atlantis": {
   "igdb_id": 381235,
-  "confidence": "notion"
+  "name": "Tomb Raider: Legacy of Atlantis",
+  "year": 2027,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/tomb-raider-legacy-of-atlantis",
+  "type": "Remake",
+  "candidates": [
+   {
+    "igdb_id": 381235,
+    "name": "Tomb Raider: Legacy of Atlantis",
+    "year": 2027,
+    "url": "https://www.igdb.com/games/tomb-raider-legacy-of-atlantis",
+    "type": "Remake",
+    "platforms": "Series X|S, Switch 2, PC, PS5"
+   },
+   {
+    "igdb_id": 418337,
+    "name": "Tomb Raider: Legacy of Atlantis - Deluxe Edition",
+    "year": 2027,
+    "url": "https://www.igdb.com/games/tomb-raider-legacy-of-atlantis-deluxe-edition",
+    "type": "Main Game",
+    "platforms": "Series X|S, Switch 2, PC, PS5"
+   }
+  ],
+  "v": 4
  },
  "Final Fantasy VII Rebirth Twin Pack": {
   "igdb_id": 266737,
@@ -1158,7 +1321,7 @@
     "platforms": "PC, PS5"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Batman: The Telltale Series": {
   "igdb_id": 14746,
@@ -1209,7 +1372,7 @@
     "platforms": "PC"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Tomb Raider II": {
   "igdb_id": 1156,
@@ -1264,15 +1427,38 @@
     "platforms": "Evercade"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Little Nightmares": {
   "igdb_id": 9174,
   "confidence": "notion"
  },
  "Rise of the Tomb Raider: 20 Years Celebration": {
-  "igdb_id": 23331,
-  "confidence": "notion"
+  "igdb_id": 42916,
+  "name": "Rise of the Tomb Raider: 20 Year Celebration - Collector's Edition",
+  "year": 2016,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration-collectors-edition",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 42916,
+    "name": "Rise of the Tomb Raider: 20 Year Celebration - Collector's Edition",
+    "year": 2016,
+    "url": "https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration-collectors-edition",
+    "type": "Main Game",
+    "platforms": "PS4"
+   },
+   {
+    "igdb_id": 23331,
+    "name": "Rise of the Tomb Raider: 20 Year Celebration",
+    "year": 2016,
+    "url": "https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration",
+    "type": "Bundle",
+    "platforms": "Stadia, PS4, Linux, Switch 2, PSVR, PC, Mac, XONE"
+   }
+  ],
+  "v": 4
  },
  "Starfield": {
   "igdb_id": 96437,
@@ -1320,7 +1506,22 @@
  },
  "GRIS + Neva Bundle": {
   "igdb_id": 320697,
-  "confidence": "notion"
+  "name": "Gris + Neva Bundle",
+  "year": 2024,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/gris-plus-neva-bundle",
+  "type": "Bundle",
+  "candidates": [
+   {
+    "igdb_id": 320697,
+    "name": "Gris + Neva Bundle",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/gris-plus-neva-bundle",
+    "type": "Bundle",
+    "platforms": "Series X|S, PS4, PC, PS5, XONE, Switch"
+   }
+  ],
+  "v": 4
  },
  "GRIS": {
   "igdb_id": 22917,
@@ -1339,8 +1540,55 @@
   "confidence": "notion"
  },
  "Final Fantasy VII": {
-  "igdb_id": 427,
-  "confidence": "notion"
+  "igdb_id": 393025,
+  "name": "Final Fantasy VII",
+  "year": 1997,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/final-fantasy-vii--12",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 393025,
+    "name": "Final Fantasy VII",
+    "year": 1997,
+    "url": "https://www.igdb.com/games/final-fantasy-vii--12",
+    "type": "Main Game",
+    "platforms": "PS1"
+   },
+   {
+    "igdb_id": 2406,
+    "name": "Final Fantasy VII",
+    "year": 2005,
+    "url": "https://www.igdb.com/games/final-fantasy-vii--1",
+    "type": "Main Game",
+    "platforms": "famicom"
+   },
+   {
+    "igdb_id": 350141,
+    "name": "Final Fantasy VII",
+    "year": null,
+    "url": "https://www.igdb.com/games/final-fantasy-vii--9",
+    "type": "Main Game",
+    "platforms": "N64, 64DD"
+   },
+   {
+    "igdb_id": 381337,
+    "name": "Final Fantasy VII",
+    "year": null,
+    "url": "https://www.igdb.com/games/final-fantasy-vii--10",
+    "type": "Main Game",
+    "platforms": "SFAM"
+   },
+   {
+    "igdb_id": 427,
+    "name": "Final Fantasy VII",
+    "year": 1997,
+    "url": "https://www.igdb.com/games/final-fantasy-vii",
+    "type": "Expanded Game",
+    "platforms": "PS3, PS1, PSP"
+   }
+  ],
+  "v": 4
  },
  "BELOW": {
   "igdb_id": null,
@@ -1484,7 +1732,38 @@
  },
  "The Last of Us Parte I": {
   "igdb_id": 204350,
-  "confidence": "notion"
+  "name": "The Last of Us Part I",
+  "year": 2022,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/the-last-of-us-part-i",
+  "type": "Remake",
+  "candidates": [
+   {
+    "igdb_id": 204350,
+    "name": "The Last of Us Part I",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/the-last-of-us-part-i",
+    "type": "Remake",
+    "platforms": "PC, PS5"
+   },
+   {
+    "igdb_id": 243296,
+    "name": "The Last of Us Part I: Digital Deluxe Edition",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/the-last-of-us-part-i-digital-deluxe-edition",
+    "type": "Main Game",
+    "platforms": "PC, PS5"
+   },
+   {
+    "igdb_id": 215089,
+    "name": "The Last of Us Part I: Firefly Edition",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/the-last-of-us-part-i-firefly-edition",
+    "type": "Remake",
+    "platforms": "PS5"
+   }
+  ],
+  "v": 4
  },
  "Marvel’s Spider-Man 2": {
   "igdb_id": 127044,
@@ -1564,11 +1843,73 @@
  },
  "The Last of Us Complete": {
   "igdb_id": 340213,
-  "confidence": "notion"
+  "name": "The Last of Us Complete",
+  "year": 2025,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/the-last-of-us-complete",
+  "type": "Bundle",
+  "candidates": [
+   {
+    "igdb_id": 340213,
+    "name": "The Last of Us Complete",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/the-last-of-us-complete",
+    "type": "Bundle",
+    "platforms": "PS5"
+   },
+   {
+    "igdb_id": 340226,
+    "name": "The Last of Us Complete: Collector's Edition",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/the-last-of-us-complete-collectors-edition",
+    "type": "Main Game",
+    "platforms": "PS5"
+   }
+  ],
+  "v": 4
  },
  "Marvel’s Spider-Man: Miles Morales": {
   "igdb_id": 134581,
-  "confidence": "notion"
+  "name": "Marvel's Spider-Man: Miles Morales",
+  "year": 2020,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales",
+  "type": "Standalone Expansion",
+  "candidates": [
+   {
+    "igdb_id": 134581,
+    "name": "Marvel's Spider-Man: Miles Morales",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales",
+    "type": "Standalone Expansion",
+    "platforms": "PS4, PC, PS5"
+   },
+   {
+    "igdb_id": 139968,
+    "name": "Marvel's Spider-Man: Miles Morales - Launch Edition",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-launch-edition",
+    "type": "Main Game",
+    "platforms": "PS4, PS5"
+   },
+   {
+    "igdb_id": 138947,
+    "name": "Marvel's Spider-Man: Miles Morales - Ultimate Edition",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition",
+    "type": "Bundle",
+    "platforms": "PS5"
+   },
+   {
+    "igdb_id": 262164,
+    "name": "Marvel's Spider-Man: Miles Morales - Ultimate Launch Edition",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-launch-edition",
+    "type": "Bundle",
+    "platforms": "PS5"
+   }
+  ],
+  "v": 4
  },
  "Horizon Forbidden West": {
   "igdb_id": 112874,
@@ -1668,7 +2009,30 @@
  },
  "Marvel’s Spider-Man: Miles Morales Ultimate Edition": {
   "igdb_id": 138947,
-  "confidence": "notion"
+  "name": "Marvel's Spider-Man: Miles Morales - Ultimate Edition",
+  "year": 2020,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition",
+  "type": "Bundle",
+  "candidates": [
+   {
+    "igdb_id": 138947,
+    "name": "Marvel's Spider-Man: Miles Morales - Ultimate Edition",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition",
+    "type": "Bundle",
+    "platforms": "PS5"
+   },
+   {
+    "igdb_id": 262164,
+    "name": "Marvel's Spider-Man: Miles Morales - Ultimate Launch Edition",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-launch-edition",
+    "type": "Bundle",
+    "platforms": "PS5"
+   }
+  ],
+  "v": 4
  },
  "Grand Theft Auto V": {
   "igdb_id": 1020,
@@ -1676,7 +2040,30 @@
  },
  "Grand Theft Auto: The Trilogy": {
   "igdb_id": 5850,
-  "confidence": "notion"
+  "name": "Grand Theft Auto: The Trilogy",
+  "year": 2005,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/grand-theft-auto-the-trilogy",
+  "type": "Bundle",
+  "candidates": [
+   {
+    "igdb_id": 5850,
+    "name": "Grand Theft Auto: The Trilogy",
+    "year": 2005,
+    "url": "https://www.igdb.com/games/grand-theft-auto-the-trilogy",
+    "type": "Bundle",
+    "platforms": "XBOX, PS4, PC, Mac, PS2"
+   },
+   {
+    "igdb_id": 53070,
+    "name": "Grand Theft Auto: The Trilogy - The Definitive Edition",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/grand-theft-auto-the-trilogy-the-definitive-edition--1",
+    "type": "Bundle",
+    "platforms": "Series X|S, PS4, Android, PC, iOS, PS5, XONE, Switch"
+   }
+  ],
+  "v": 4
  },
  "The Last of Us Parte II": {
   "igdb_id": 26192,
@@ -1684,7 +2071,30 @@
  },
  "Subnautica: Below Zero": {
   "igdb_id": 107315,
-  "confidence": "notion"
+  "name": "Subnautica: Below Zero",
+  "year": 2021,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/subnautica-below-zero",
+  "type": "Standalone Expansion",
+  "candidates": [
+   {
+    "igdb_id": 107315,
+    "name": "Subnautica: Below Zero",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/subnautica-below-zero",
+    "type": "Standalone Expansion",
+    "platforms": "Series X|S, PS4, Switch 2, PC, PS5, Mac, XONE, Switch"
+   },
+   {
+    "igdb_id": 143025,
+    "name": "Subnautica + Subnautica Below Zero Double Pack",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/subnautica-plus-subnautica-below-zero-double-pack",
+    "type": "Bundle",
+    "platforms": "PS4, PC, PS5, XONE, Switch"
+   }
+  ],
+  "v": 4
  },
  "Subnautica": {
   "igdb_id": 9254,
@@ -1700,11 +2110,81 @@
  },
  "Final Fantasy VII Remake & Rebirth Twin Pack": {
   "igdb_id": 266737,
-  "confidence": "notion"
+  "name": "Final Fantasy VII Remake & Rebirth: Twin Pack",
+  "year": 2024,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack",
+  "type": "Bundle",
+  "candidates": [
+   {
+    "igdb_id": 266737,
+    "name": "Final Fantasy VII Remake & Rebirth: Twin Pack",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack",
+    "type": "Bundle",
+    "platforms": "PC, PS5"
+   },
+   {
+    "igdb_id": 266738,
+    "name": "Final Fantasy VII Remake & Rebirth: Digital Deluxe Twin Pack",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-digital-deluxe-twin-pack",
+    "type": "Bundle",
+    "platforms": "PC, PS5"
+   }
+  ],
+  "v": 4
  },
  "Dead Cells": {
-  "igdb_id": 351296,
-  "confidence": "notion"
+  "igdb_id": 26855,
+  "name": "Dead Cells",
+  "year": 2018,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/dead-cells",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 26855,
+    "name": "Dead Cells",
+    "year": 2018,
+    "url": "https://www.igdb.com/games/dead-cells",
+    "type": "Main Game",
+    "platforms": "PS4, Linux, Android, PC, iOS, PS5, Mac, XONE, Switch"
+   },
+   {
+    "igdb_id": 351296,
+    "name": "Dead Cells+",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/dead-cells-plus",
+    "type": "Bundle",
+    "platforms": "iOS"
+   },
+   {
+    "igdb_id": 142877,
+    "name": "Dead Cells: Fatal Falls",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/dead-cells-fatal-falls",
+    "type": "DLC",
+    "platforms": "Series X|S, PS4, Linux, Android, PC, iOS, PS5, Mac, XONE, Switch"
+   },
+   {
+    "igdb_id": 127256,
+    "name": "Dead Cells: The Bad Seed",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/dead-cells-the-bad-seed",
+    "type": "DLC",
+    "platforms": "Series X|S, PS4, Linux, Android, PC, iOS, PS5, Mac, XONE, Switch"
+   },
+   {
+    "igdb_id": 339611,
+    "name": "BlazBlue: Entropy Effect x Dead Cells",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/blazblue-entropy-effect-x-dead-cells",
+    "type": "Update",
+    "platforms": "Android, PC, iOS, Mac"
+   }
+  ],
+  "v": 4
  },
  "Prince of Persia The Lost Crown": {
   "igdb_id": 252476,
@@ -1820,7 +2300,30 @@
  },
  "Castlevania Anniversary Collection": {
   "igdb_id": 116138,
-  "confidence": "notion"
+  "name": "Castlevania Anniversary Collection",
+  "year": 2019,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/castlevania-anniversary-collection",
+  "type": "Bundle",
+  "candidates": [
+   {
+    "igdb_id": 116138,
+    "name": "Castlevania Anniversary Collection",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/castlevania-anniversary-collection",
+    "type": "Bundle",
+    "platforms": "PS4, PC, XONE, Switch"
+   },
+   {
+    "igdb_id": 384321,
+    "name": "Castlevania: Anniversary Collection - Ultimate Edition",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/castlevania-anniversary-collection-ultimate-edition",
+    "type": "Main Game",
+    "platforms": "PS4, Switch"
+   }
+  ],
+  "v": 4
  },
  "SimCity Societies": {
   "igdb_id": 1491,
@@ -1924,11 +2427,73 @@
  },
  "Guacamelee! Super Turbo Championship Edition": {
   "igdb_id": 8862,
-  "confidence": "notion"
+  "name": "Guacamelee! Super Turbo Championship Edition",
+  "year": 2014,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/guacamelee-super-turbo-championship-edition",
+  "type": "Expanded Game",
+  "candidates": [
+   {
+    "igdb_id": 8862,
+    "name": "Guacamelee! Super Turbo Championship Edition",
+    "year": 2014,
+    "url": "https://www.igdb.com/games/guacamelee-super-turbo-championship-edition",
+    "type": "Expanded Game",
+    "platforms": "PS4, PC, WiiU, X360, XONE, Switch"
+   }
+  ],
+  "v": 4
  },
  "Monument Valley 2": {
-  "igdb_id": 210764,
-  "confidence": "notion"
+  "igdb_id": 36749,
+  "name": "Monument Valley II",
+  "year": 2017,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/monument-valley-ii",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 36749,
+    "name": "Monument Valley II",
+    "year": 2017,
+    "url": "https://www.igdb.com/games/monument-valley-ii",
+    "type": "Main Game",
+    "platforms": "Series X|S, PS4, Android, PC, iOS, PS5, Mac, XONE, Switch"
+   },
+   {
+    "igdb_id": 210764,
+    "name": "Monument Valley 2+",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/monument-valley-2-plus--1",
+    "type": "Expanded Game",
+    "platforms": "iOS"
+   },
+   {
+    "igdb_id": 255779,
+    "name": "Monument Valley II: The Lost Forest",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/monument-valley-ii-the-lost-forest",
+    "type": "DLC",
+    "platforms": "Android, PC, iOS, Mac"
+   },
+   {
+    "igdb_id": 203388,
+    "name": "Monument Valley II: Panoramic Edition",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/monument-valley-ii-panoramic-edition",
+    "type": "Expanded Game",
+    "platforms": "Series X|S, PS4, PC, PS5, XONE, Switch"
+   },
+   {
+    "igdb_id": 341446,
+    "name": "Monument Valley 1&2 Bundle",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/monument-valley-1-and-2-bundle",
+    "type": "Bundle",
+    "platforms": "Series X|S, PS4, PS5, XONE, Switch"
+   }
+  ],
+  "v": 4
  },
  "Spirit of the North": {
   "igdb_id": 107141,
@@ -1983,7 +2548,7 @@
     "platforms": "PC, Mac"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "The Vanishing of Ethan Carter": {
   "igdb_id": 2939,
@@ -2058,7 +2623,7 @@
     "platforms": "Linux, PC, Mac"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Doors: Paradox": {
   "igdb_id": 174803,
@@ -2166,7 +2731,54 @@
  },
  "Gran Turismo 5": {
   "igdb_id": 1602,
-  "confidence": "notion"
+  "name": "Gran Turismo 5",
+  "year": 2010,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/gran-turismo-5",
+  "type": "Expanded Game",
+  "candidates": [
+   {
+    "igdb_id": 1602,
+    "name": "Gran Turismo 5",
+    "year": 2010,
+    "url": "https://www.igdb.com/games/gran-turismo-5",
+    "type": "Expanded Game",
+    "platforms": "PS3"
+   },
+   {
+    "igdb_id": 20426,
+    "name": "Gran Turismo",
+    "year": 2009,
+    "url": "https://www.igdb.com/games/gran-turismo--1",
+    "type": "Main Game",
+    "platforms": "PSP"
+   },
+   {
+    "igdb_id": 1599,
+    "name": "Gran Turismo 5 Prologue",
+    "year": 2007,
+    "url": "https://www.igdb.com/games/gran-turismo-5-prologue",
+    "type": "Main Game",
+    "platforms": "PS3"
+   },
+   {
+    "igdb_id": 138381,
+    "name": "Gran Turismo 5: Signature Edition",
+    "year": 2010,
+    "url": "https://www.igdb.com/games/gran-turismo-5-signature-edition",
+    "type": "Main Game",
+    "platforms": "PS3"
+   },
+   {
+    "igdb_id": 138380,
+    "name": "Gran Turismo 5: Collector's Edition",
+    "year": 2010,
+    "url": "https://www.igdb.com/games/gran-turismo-5-collectors-edition",
+    "type": "Main Game",
+    "platforms": "PS3"
+   }
+  ],
+  "v": 4
  },
  "FIFA 10": {
   "igdb_id": 3133,
@@ -2253,7 +2865,7 @@
     "platforms": "Series X|S, PS4, Switch 2, PS5, XONE"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Far Cry 3 Blood Dragon": {
   "igdb_id": 2001,
@@ -2304,7 +2916,7 @@
     "platforms": "PC, DOS, PS1"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Grand Theft Auto": {
   "igdb_id": 980,
@@ -2339,7 +2951,7 @@
     "platforms": "PS1"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Disney/Pixar Monsters & Co. L’Isola dello Spavento": {
   "igdb_id": null,
@@ -2454,7 +3066,7 @@
     "platforms": "PC, Mac, DOS"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Everything": {
   "igdb_id": 27910,
@@ -2549,7 +3161,7 @@
     "platforms": "PC, Mac"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "King Rabbit - Puzzle": {
   "igdb_id": 111196,
@@ -2577,7 +3189,30 @@
  },
  "The Legend of Zelda: Link’s Awakening DX": {
   "igdb_id": 1027,
-  "confidence": "notion"
+  "name": "The Legend of Zelda: Link's Awakening DX",
+  "year": 1998,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/the-legend-of-zelda-link-s-awakening-dx",
+  "type": "Expanded Game",
+  "candidates": [
+   {
+    "igdb_id": 1027,
+    "name": "The Legend of Zelda: Link's Awakening DX",
+    "year": 1998,
+    "url": "https://www.igdb.com/games/the-legend-of-zelda-link-s-awakening-dx",
+    "type": "Expanded Game",
+    "platforms": "GBC, 3DS"
+   },
+   {
+    "igdb_id": 242028,
+    "name": "The Legend of Zelda: Link's Awakening DX Randomizer",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/the-legend-of-zelda-links-awakening-dx-randomizer",
+    "type": "Mod",
+    "platforms": "GBC"
+   }
+  ],
+  "v": 4
  },
  "Super Mario World": {
   "igdb_id": 1070,
@@ -2632,7 +3267,7 @@
     "platforms": "PC"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "Prince of Persia 2: The Shadow and the Flame": {
   "igdb_id": 3164,
@@ -2684,7 +3319,46 @@
  },
  "Castlevania: Dracula X": {
   "igdb_id": 16476,
-  "confidence": "notion"
+  "name": "Castlevania: Dracula X",
+  "year": 1995,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/castlevania-dracula-x",
+  "type": "Remake",
+  "candidates": [
+   {
+    "igdb_id": 16476,
+    "name": "Castlevania: Dracula X",
+    "year": 1995,
+    "url": "https://www.igdb.com/games/castlevania-dracula-x",
+    "type": "Remake",
+    "platforms": "?, SNES, 3DS, WiiU, SFAM"
+   },
+   {
+    "igdb_id": 222418,
+    "name": "Castlevania: Dracula X",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/castlevania-dracula-x--1",
+    "type": "Port",
+    "platforms": "PS4, PC, XONE, Switch"
+   },
+   {
+    "igdb_id": 21888,
+    "name": "Castlevania: The Dracula X Chronicles",
+    "year": 2007,
+    "url": "https://www.igdb.com/games/castlevania-the-dracula-x-chronicles",
+    "type": "Remake",
+    "platforms": "PSP"
+   },
+   {
+    "igdb_id": 45508,
+    "name": "Akumajou Dracula X: Gekka no Yasoukyoku",
+    "year": 1998,
+    "url": "https://www.igdb.com/games/akumajou-dracula-x-gekka-no-yasoukyoku",
+    "type": "Expanded Game",
+    "platforms": "Saturn"
+   }
+  ],
+  "v": 4
  },
  "The Witness": {
   "igdb_id": 5601,
@@ -2823,7 +3497,7 @@
     "platforms": "PC"
    }
   ],
-  "v": 3
+  "v": 4
  },
  "WARP": {
   "igdb_id": 2347,
@@ -2839,7 +3513,38 @@
  },
  "Stealth Inc: A Clone in the Dark": {
   "igdb_id": 20016,
-  "confidence": "notion"
+  "name": "Stealth Inc: A Clone in the Dark",
+  "year": 2013,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/stealth-inc-a-clone-in-the-dark",
+  "type": "Port",
+  "candidates": [
+   {
+    "igdb_id": 20016,
+    "name": "Stealth Inc: A Clone in the Dark",
+    "year": 2013,
+    "url": "https://www.igdb.com/games/stealth-inc-a-clone-in-the-dark",
+    "type": "Port",
+    "platforms": "PS3, Vita"
+   },
+   {
+    "igdb_id": 10922,
+    "name": "Stealth Bastard Deluxe",
+    "year": 2012,
+    "url": "https://www.igdb.com/games/stealth-bastard-deluxe",
+    "type": "Expanded Game",
+    "platforms": "PS3, Linux, Android, PC, iOS, Mac, Vita"
+   },
+   {
+    "igdb_id": 52872,
+    "name": "Stealth Inc: A Clone in the Dark - Ultimate Edition",
+    "year": 2014,
+    "url": "https://www.igdb.com/games/stealth-inc-a-clone-in-the-dark-ultimate-edition",
+    "type": "Main Game",
+    "platforms": "PS4"
+   }
+  ],
+  "v": 4
  },
  "Oxenfree": {
   "igdb_id": 14587,

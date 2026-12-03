@@ -33,7 +33,7 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 - **Sackboy: una grande avventura** → — (?), ID None 
 - **Sky: Figli della Luce** → — (?), ID None 
 
-## Fiducia bassa (17)
+## Fiducia bassa (37)
 
 - **2 Dreams** → Tower Dream 2 (1998), tipo Main Game, ID 382927 https://www.igdb.com/games/tower-dream-2
     1. Tower Dream 2 (1998), tipo Main Game, piattaforme PS1, ID 382927 https://www.igdb.com/games/tower-dream-2
@@ -41,6 +41,14 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     3. How 2 Dreams (2022), tipo Main Game, piattaforme PC, ID 224118 https://www.igdb.com/games/how-2-dreams
     4. Dare to Dream 2 (?), tipo Main Game, piattaforme ?, ID 397567 https://www.igdb.com/games/dare-to-dream-2
     5. Dungeon Dreams 2 (2024), tipo Main Game, piattaforme PC, ID 217296 https://www.igdb.com/games/dungeon-dreams-2
+- **Castlevania Anniversary Collection** → Castlevania Anniversary Collection (2019), tipo Bundle, ID 116138 https://www.igdb.com/games/castlevania-anniversary-collection
+    1. Castlevania Anniversary Collection (2019), tipo Bundle, piattaforme PS4, PC, XONE, Switch, ID 116138 https://www.igdb.com/games/castlevania-anniversary-collection
+    2. Castlevania: Anniversary Collection - Ultimate Edition (2021), tipo Main Game, piattaforme PS4, Switch, ID 384321 https://www.igdb.com/games/castlevania-anniversary-collection-ultimate-edition
+- **Castlevania: Dracula X** → Castlevania: Dracula X (1995), tipo Remake, ID 16476 https://www.igdb.com/games/castlevania-dracula-x
+    1. Castlevania: Dracula X (1995), tipo Remake, piattaforme ?, SNES, 3DS, WiiU, SFAM, ID 16476 https://www.igdb.com/games/castlevania-dracula-x
+    2. Castlevania: Dracula X (2021), tipo Port, piattaforme PS4, PC, XONE, Switch, ID 222418 https://www.igdb.com/games/castlevania-dracula-x--1
+    3. Castlevania: The Dracula X Chronicles (2007), tipo Remake, piattaforme PSP, ID 21888 https://www.igdb.com/games/castlevania-the-dracula-x-chronicles
+    4. Akumajou Dracula X: Gekka no Yasoukyoku (1998), tipo Expanded Game, piattaforme Saturn, ID 45508 https://www.igdb.com/games/akumajou-dracula-x-gekka-no-yasoukyoku
 - **Escape Machine City** → Escape Machine City: Airborne (2021), tipo Main Game, ID 144824 https://www.igdb.com/games/escape-machine-city-airborne
     1. Escape Machine City: Airborne (2021), tipo Main Game, piattaforme Android, PC, ID 144824 https://www.igdb.com/games/escape-machine-city-airborne
 - **FIFA 2001** → FIFA 2001: Major League Soccer (2000), tipo Main Game, ID 698 https://www.igdb.com/games/fifa-2001-major-league-soccer
@@ -56,7 +64,22 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     2. Far Cry 3 (2012), tipo Main Game, piattaforme PS3, PC, X360, ID 529 https://www.igdb.com/games/far-cry-3
     3. Far Cry 3: Classic Edition (2018), tipo Port, piattaforme Series X|S, PS4, Switch 2, PS5, XONE, ID 86389 https://www.igdb.com/games/far-cry-3-classic-edition
     4. Far Cry 3: Blood Dragon - Classic Edition (2021), tipo Port, piattaforme Series X|S, PS4, Switch 2, PS5, XONE, ID 188063 https://www.igdb.com/games/far-cry-3-blood-dragon-classic-edition
+- **Final Fantasy VII Rebirth** → Final Fantasy VII Rebirth (2024), tipo Remake, ID 133236 https://www.igdb.com/games/final-fantasy-vii-rebirth
+    1. Final Fantasy VII Rebirth (2024), tipo Remake, piattaforme Series X|S, Switch 2, PC, PS5, ID 133236 https://www.igdb.com/games/final-fantasy-vii-rebirth
+    2. Final Fantasy VII Rebirth: Deluxe Edition (2024), tipo Main Game, piattaforme PS5, ID 266734 https://www.igdb.com/games/final-fantasy-vii-rebirth-deluxe-edition
+    3. Final Fantasy VII Rebirth: Collector's Edition (2024), tipo Main Game, piattaforme PS5, ID 266735 https://www.igdb.com/games/final-fantasy-vii-rebirth-collectors-edition
+    4. Final Fantasy VII Rebirth: Digital Deluxe Edition (2024), tipo Main Game, piattaforme Series X|S, Switch 2, PC, PS5, ID 266733 https://www.igdb.com/games/final-fantasy-vii-rebirth-digital-deluxe-edition
+    5. Final Fantasy VII Remake & Rebirth: Twin Pack (2024), tipo Bundle, piattaforme PC, PS5, ID 266737 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack
 - **Final Fantasy VII Rebirth Twin Pack** → Final Fantasy VII Remake & Rebirth: Twin Pack (2024), tipo Bundle, ID 266737 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack
+    1. Final Fantasy VII Remake & Rebirth: Twin Pack (2024), tipo Bundle, piattaforme PC, PS5, ID 266737 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack
+    2. Final Fantasy VII Remake & Rebirth: Digital Deluxe Twin Pack (2024), tipo Bundle, piattaforme PC, PS5, ID 266738 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-digital-deluxe-twin-pack
+- **Final Fantasy VII Remake** → Final Fantasy VII Remake (2020), tipo Remake, ID 11169 https://www.igdb.com/games/final-fantasy-vii-remake
+    1. Final Fantasy VII Remake (2020), tipo Remake, piattaforme Series X|S, PS4, Switch 2, PC, PS5, ID 11169 https://www.igdb.com/games/final-fantasy-vii-remake
+    2. Final Fantasy VII Remake: Episode Intermission (2021), tipo DLC, piattaforme Series X|S, Switch 2, PC, PS5, ID 144037 https://www.igdb.com/games/final-fantasy-vii-remake-episode-intermission
+    3. Final Fantasy VII Remake: Mako Crystal (?), tipo Pack / Addon, piattaforme ?, ID 405240 https://www.igdb.com/games/final-fantasy-vii-remake-mako-crystal
+    4. Final Fantasy VII Remake: Shinra Bangle (?), tipo Pack / Addon, piattaforme ?, ID 405201 https://www.igdb.com/games/final-fantasy-vii-remake-shinra-bangle
+    5. Final Fantasy VII Remake: Corneo's Armlet (?), tipo Pack / Addon, piattaforme ?, ID 405200 https://www.igdb.com/games/final-fantasy-vii-remake-corneos-armlet
+- **Final Fantasy VII Remake & Rebirth Twin Pack** → Final Fantasy VII Remake & Rebirth: Twin Pack (2024), tipo Bundle, ID 266737 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack
     1. Final Fantasy VII Remake & Rebirth: Twin Pack (2024), tipo Bundle, piattaforme PC, PS5, ID 266737 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack
     2. Final Fantasy VII Remake & Rebirth: Digital Deluxe Twin Pack (2024), tipo Bundle, piattaforme PC, PS5, ID 266738 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-digital-deluxe-twin-pack
 - **For The King** → King's Quest VIII: The Mask of Eternity (1998), tipo Main Game, ID 7528 https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity
@@ -71,8 +94,21 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     3. A Sky Full of Stars Interstellar Focus (2018), tipo Main Game, piattaforme PC, ID 150590 https://www.igdb.com/games/a-sky-full-of-stars-interstellar-focus
     4. Star Ocean: The Last Hope - 4K & Full HD Remaster (2017), tipo Remaster, piattaforme PS4, PC, ID 74384 https://www.igdb.com/games/star-ocean-the-last-hope-4k-and-full-hd-remaster
     5. It's Full of Stars (?), tipo Main Game, piattaforme PC, ID 204098 https://www.igdb.com/games/its-full-of-stars
+- **GRIS + Neva Bundle** → Gris + Neva Bundle (2024), tipo Bundle, ID 320697 https://www.igdb.com/games/gris-plus-neva-bundle
+    1. Gris + Neva Bundle (2024), tipo Bundle, piattaforme Series X|S, PS4, PC, PS5, XONE, Switch, ID 320697 https://www.igdb.com/games/gris-plus-neva-bundle
 - **GTA Mission Pack #1: London 1969** → Grand Theft Auto: Director's Cut (1999), tipo Bundle, ID 327467 https://www.igdb.com/games/grand-theft-auto-directors-cut
     1. Grand Theft Auto: Director's Cut (1999), tipo Bundle, piattaforme PC, DOS, PS1, ID 327467 https://www.igdb.com/games/grand-theft-auto-directors-cut
+- **Gran Turismo 5** → Gran Turismo 5 (2010), tipo Expanded Game, ID 1602 https://www.igdb.com/games/gran-turismo-5
+    1. Gran Turismo 5 (2010), tipo Expanded Game, piattaforme PS3, ID 1602 https://www.igdb.com/games/gran-turismo-5
+    2. Gran Turismo (2009), tipo Main Game, piattaforme PSP, ID 20426 https://www.igdb.com/games/gran-turismo--1
+    3. Gran Turismo 5 Prologue (2007), tipo Main Game, piattaforme PS3, ID 1599 https://www.igdb.com/games/gran-turismo-5-prologue
+    4. Gran Turismo 5: Signature Edition (2010), tipo Main Game, piattaforme PS3, ID 138381 https://www.igdb.com/games/gran-turismo-5-signature-edition
+    5. Gran Turismo 5: Collector's Edition (2010), tipo Main Game, piattaforme PS3, ID 138380 https://www.igdb.com/games/gran-turismo-5-collectors-edition
+- **Grand Theft Auto: The Trilogy** → Grand Theft Auto: The Trilogy (2005), tipo Bundle, ID 5850 https://www.igdb.com/games/grand-theft-auto-the-trilogy
+    1. Grand Theft Auto: The Trilogy (2005), tipo Bundle, piattaforme XBOX, PS4, PC, Mac, PS2, ID 5850 https://www.igdb.com/games/grand-theft-auto-the-trilogy
+    2. Grand Theft Auto: The Trilogy - The Definitive Edition (2021), tipo Bundle, piattaforme Series X|S, PS4, Android, PC, iOS, PS5, XONE, Switch, ID 53070 https://www.igdb.com/games/grand-theft-auto-the-trilogy-the-definitive-edition--1
+- **Guacamelee! Super Turbo Championship Edition** → Guacamelee! Super Turbo Championship Edition (2014), tipo Expanded Game, ID 8862 https://www.igdb.com/games/guacamelee-super-turbo-championship-edition
+    1. Guacamelee! Super Turbo Championship Edition (2014), tipo Expanded Game, piattaforme PS4, PC, WiiU, X360, XONE, Switch, ID 8862 https://www.igdb.com/games/guacamelee-super-turbo-championship-edition
 - **Home** → Home Designer: Home Sweet Home (2021), tipo Main Game, ID 170838 https://www.igdb.com/games/home-designer-home-sweet-home
     1. Home Designer: Home Sweet Home (2021), tipo Main Game, piattaforme PC, Switch, ID 170838 https://www.igdb.com/games/home-designer-home-sweet-home
     2. Home Again Home Again (2020), tipo Main Game, piattaforme browser, ID 141627 https://www.igdb.com/games/home-again-home-again
@@ -85,19 +121,56 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     3. OshiRabu: Waifus Over Husbandos - Love or Die (2021), tipo Main Game, piattaforme PC, Switch, ID 150239 https://www.igdb.com/games/oshirabu-waifus-over-husbandos-love-or-die
     4. Love of Renai Koutei of Love! (2013), tipo Main Game, piattaforme PC, Vita, ID 172713 https://www.igdb.com/games/love-of-renai-koutei-of-love
     5. Love X Love (?), tipo Main Game, piattaforme Linux, PC, Mac, ID 422083 https://www.igdb.com/games/love-x-love
+- **Marvel’s Spider-Man: Miles Morales** → Marvel's Spider-Man: Miles Morales (2020), tipo Standalone Expansion, ID 134581 https://www.igdb.com/games/marvels-spider-man-miles-morales
+    1. Marvel's Spider-Man: Miles Morales (2020), tipo Standalone Expansion, piattaforme PS4, PC, PS5, ID 134581 https://www.igdb.com/games/marvels-spider-man-miles-morales
+    2. Marvel's Spider-Man: Miles Morales - Launch Edition (2020), tipo Main Game, piattaforme PS4, PS5, ID 139968 https://www.igdb.com/games/marvels-spider-man-miles-morales-launch-edition
+    3. Marvel's Spider-Man: Miles Morales - Ultimate Edition (2020), tipo Bundle, piattaforme PS5, ID 138947 https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition
+    4. Marvel's Spider-Man: Miles Morales - Ultimate Launch Edition (2020), tipo Bundle, piattaforme PS5, ID 262164 https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-launch-edition
+- **Marvel’s Spider-Man: Miles Morales Ultimate Edition** → Marvel's Spider-Man: Miles Morales - Ultimate Edition (2020), tipo Bundle, ID 138947 https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition
+    1. Marvel's Spider-Man: Miles Morales - Ultimate Edition (2020), tipo Bundle, piattaforme PS5, ID 138947 https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition
+    2. Marvel's Spider-Man: Miles Morales - Ultimate Launch Edition (2020), tipo Bundle, piattaforme PS5, ID 262164 https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-launch-edition
 - **Midnight Scenes Episode 2** → Midnight Scenes Episode 2: The Goodbye Note (2018), tipo Main Game, ID 123647 https://www.igdb.com/games/midnight-scenes-episode-2-the-goodbye-note
     1. Midnight Scenes Episode 2: The Goodbye Note (2018), tipo Main Game, piattaforme PC, Mac, ID 123647 https://www.igdb.com/games/midnight-scenes-episode-2-the-goodbye-note
+- **Monument Valley 2** → Monument Valley II (2017), tipo Main Game, ID 36749 https://www.igdb.com/games/monument-valley-ii
+    1. Monument Valley II (2017), tipo Main Game, piattaforme Series X|S, PS4, Android, PC, iOS, PS5, Mac, XONE, Switch, ID 36749 https://www.igdb.com/games/monument-valley-ii
+    2. Monument Valley 2+ (2022), tipo Expanded Game, piattaforme iOS, ID 210764 https://www.igdb.com/games/monument-valley-2-plus--1
+    3. Monument Valley II: The Lost Forest (2021), tipo DLC, piattaforme Android, PC, iOS, Mac, ID 255779 https://www.igdb.com/games/monument-valley-ii-the-lost-forest
+    4. Monument Valley II: Panoramic Edition (2022), tipo Expanded Game, piattaforme Series X|S, PS4, PC, PS5, XONE, Switch, ID 203388 https://www.igdb.com/games/monument-valley-ii-panoramic-edition
+    5. Monument Valley 1&2 Bundle (2025), tipo Bundle, piattaforme Series X|S, PS4, PS5, XONE, Switch, ID 341446 https://www.igdb.com/games/monument-valley-1-and-2-bundle
 - **Out of Line** → One Line Coloring (2020), tipo Main Game, ID 136636 https://www.igdb.com/games/one-line-coloring
     1. One Line Coloring (2020), tipo Main Game, piattaforme PC, iOS, Switch, ID 136636 https://www.igdb.com/games/one-line-coloring
     2. A Clockwork Ley-Line: Flowers Falling in the Morning Mist (2015), tipo Main Game, piattaforme PC, ID 54772 https://www.igdb.com/games/a-clockwork-ley-line-flowers-falling-in-the-morning-mist
     3. Line Drop: Spirit Catcher (2013), tipo Main Game, piattaforme Android, iOS, ID 63134 https://www.igdb.com/games/line-drop-spirit-catcher
     4. One Piece: Maboroshi no Grand Line Boukenki! (2002), tipo Main Game, piattaforme GBC, ID 75744 https://www.igdb.com/games/one-piece-maboroshi-no-grand-line-boukenki--1
     5. Thomas & Friends: Building the New Line (2002), tipo Main Game, piattaforme PC, Mac, ID 23780 https://www.igdb.com/games/thomas-and-friends-building-the-new-line
+- **Rise of the Tomb Raider: 20 Years Celebration** → Rise of the Tomb Raider: 20 Year Celebration - Collector's Edition (2016), tipo Main Game, ID 42916 https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration-collectors-edition
+    1. Rise of the Tomb Raider: 20 Year Celebration - Collector's Edition (2016), tipo Main Game, piattaforme PS4, ID 42916 https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration-collectors-edition
+    2. Rise of the Tomb Raider: 20 Year Celebration (2016), tipo Bundle, piattaforme Stadia, PS4, Linux, Switch 2, PSVR, PC, Mac, XONE, ID 23331 https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration
+- **Samorost 1** → Samorost (2003), tipo Main Game, ID 15731 https://www.igdb.com/games/samorost
+    1. Samorost (2003), tipo Main Game, piattaforme browser, PC, Mac, ID 15731 https://www.igdb.com/games/samorost
+    2. Samorost 1 (2021), tipo Remaster, piattaforme Android, PC, iOS, Mac, ID 148352 https://www.igdb.com/games/samorost-1
+- **Stealth Inc: A Clone in the Dark** → Stealth Inc: A Clone in the Dark (2013), tipo Port, ID 20016 https://www.igdb.com/games/stealth-inc-a-clone-in-the-dark
+    1. Stealth Inc: A Clone in the Dark (2013), tipo Port, piattaforme PS3, Vita, ID 20016 https://www.igdb.com/games/stealth-inc-a-clone-in-the-dark
+    2. Stealth Bastard Deluxe (2012), tipo Expanded Game, piattaforme PS3, Linux, Android, PC, iOS, Mac, Vita, ID 10922 https://www.igdb.com/games/stealth-bastard-deluxe
+    3. Stealth Inc: A Clone in the Dark - Ultimate Edition (2014), tipo Main Game, piattaforme PS4, ID 52872 https://www.igdb.com/games/stealth-inc-a-clone-in-the-dark-ultimate-edition
+- **Subnautica: Below Zero** → Subnautica: Below Zero (2021), tipo Standalone Expansion, ID 107315 https://www.igdb.com/games/subnautica-below-zero
+    1. Subnautica: Below Zero (2021), tipo Standalone Expansion, piattaforme Series X|S, PS4, Switch 2, PC, PS5, Mac, XONE, Switch, ID 107315 https://www.igdb.com/games/subnautica-below-zero
+    2. Subnautica + Subnautica Below Zero Double Pack (2021), tipo Bundle, piattaforme PS4, PC, PS5, XONE, Switch, ID 143025 https://www.igdb.com/games/subnautica-plus-subnautica-below-zero-double-pack
+- **The Last of Us Complete** → The Last of Us Complete (2025), tipo Bundle, ID 340213 https://www.igdb.com/games/the-last-of-us-complete
+    1. The Last of Us Complete (2025), tipo Bundle, piattaforme PS5, ID 340213 https://www.igdb.com/games/the-last-of-us-complete
+    2. The Last of Us Complete: Collector's Edition (2025), tipo Main Game, piattaforme PS5, ID 340226 https://www.igdb.com/games/the-last-of-us-complete-collectors-edition
+- **The Last of Us Parte I** → The Last of Us Part I (2022), tipo Remake, ID 204350 https://www.igdb.com/games/the-last-of-us-part-i
+    1. The Last of Us Part I (2022), tipo Remake, piattaforme PC, PS5, ID 204350 https://www.igdb.com/games/the-last-of-us-part-i
+    2. The Last of Us Part I: Digital Deluxe Edition (2022), tipo Main Game, piattaforme PC, PS5, ID 243296 https://www.igdb.com/games/the-last-of-us-part-i-digital-deluxe-edition
+    3. The Last of Us Part I: Firefly Edition (2022), tipo Remake, piattaforme PS5, ID 215089 https://www.igdb.com/games/the-last-of-us-part-i-firefly-edition
+- **The Legend of Zelda: Link’s Awakening DX** → The Legend of Zelda: Link's Awakening DX (1998), tipo Expanded Game, ID 1027 https://www.igdb.com/games/the-legend-of-zelda-link-s-awakening-dx
+    1. The Legend of Zelda: Link's Awakening DX (1998), tipo Expanded Game, piattaforme GBC, 3DS, ID 1027 https://www.igdb.com/games/the-legend-of-zelda-link-s-awakening-dx
+    2. The Legend of Zelda: Link's Awakening DX Randomizer (2021), tipo Mod, piattaforme GBC, ID 242028 https://www.igdb.com/games/the-legend-of-zelda-links-awakening-dx-randomizer
 - **The Trail** → The Oregon Trail: American Settler (2011), tipo Main Game, ID 63611 https://www.igdb.com/games/the-oregon-trail-american-settler
     1. The Oregon Trail: American Settler (2011), tipo Main Game, piattaforme iOS, ID 63611 https://www.igdb.com/games/the-oregon-trail-american-settler
     2. Trail Out (2022), tipo Main Game, piattaforme Series X|S, PC, PS5, Switch, ID 188913 https://www.igdb.com/games/trail-out
-    3. Ronin Trail (?), tipo Main Game, piattaforme PC, ID 206588 https://www.igdb.com/games/ronin-trail
-    4. Vapor Trail (1989), tipo Main Game, piattaforme Arcade, Genesis/MegaDrive, ID 39996 https://www.igdb.com/games/vapor-trail
+    3. Vapor Trail (1989), tipo Main Game, piattaforme Arcade, Genesis/MegaDrive, ID 39996 https://www.igdb.com/games/vapor-trail
+    4. Ronin Trail (?), tipo Main Game, piattaforme PC, ID 206588 https://www.igdb.com/games/ronin-trail
     5. Truth Trail: Exorcism of Deception (2024), tipo Main Game, piattaforme PC, ID 338605 https://www.igdb.com/games/truth-trail-exorcism-of-deception
 - **Through Abandoned** → Abandoned (2018), tipo Main Game, ID 343778 https://www.igdb.com/games/abandoned--5
     1. Abandoned (2018), tipo Main Game, piattaforme PC, ID 343778 https://www.igdb.com/games/abandoned--5
@@ -115,14 +188,32 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     1. Tomb Raider III: Adventures of Lara Croft (1998), tipo Main Game, piattaforme PS3, PC, Mac, PS1, PSP, ID 1157 https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft
     2. Tomb Raider III (2024), tipo Remaster, piattaforme Series X|S, PS4, PC, PS5, XONE, Switch, ID 266699 https://www.igdb.com/games/tomb-raider-iii
     3. Tomb Raider III: Adventures of Lara Croft - Collector's Edition (2012), tipo Main Game, piattaforme PC, ID 43689 https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft-collectors-edition
+- **Tomb Raider: Legacy of Atlantis** → Tomb Raider: Legacy of Atlantis (2027), tipo Remake, ID 381235 https://www.igdb.com/games/tomb-raider-legacy-of-atlantis
+    1. Tomb Raider: Legacy of Atlantis (2027), tipo Remake, piattaforme Series X|S, Switch 2, PC, PS5, ID 381235 https://www.igdb.com/games/tomb-raider-legacy-of-atlantis
+    2. Tomb Raider: Legacy of Atlantis - Deluxe Edition (2027), tipo Main Game, piattaforme Series X|S, Switch 2, PC, PS5, ID 418337 https://www.igdb.com/games/tomb-raider-legacy-of-atlantis-deluxe-edition
 
 ## Fiducia media (2)
 
 - **Another World** → Another World (None), tipo Main Game, ID 430660 https://www.igdb.com/games/another-world--8
 - **Peak** → Peak (2025), tipo Main Game, ID 349524 https://www.igdb.com/games/peak--1
 
-## Fiducia alta (titoli senza ID in Notion) (3)
+## Fiducia alta (titoli senza ID in Notion) (6)
 
+- **Cart Life** → Cart Life (2010), tipo Main Game, ID 50179 https://www.igdb.com/games/cart-life
+    1. Cart Life (2010), tipo Main Game, piattaforme PC, ID 50179 https://www.igdb.com/games/cart-life
+    2. Cart Life (?), tipo Expanded Game, piattaforme PC, ID 252496 https://www.igdb.com/games/cart-life--1
+- **Dead Cells** → Dead Cells (2018), tipo Main Game, ID 26855 https://www.igdb.com/games/dead-cells
+    1. Dead Cells (2018), tipo Main Game, piattaforme PS4, Linux, Android, PC, iOS, PS5, Mac, XONE, Switch, ID 26855 https://www.igdb.com/games/dead-cells
+    2. Dead Cells+ (2022), tipo Bundle, piattaforme iOS, ID 351296 https://www.igdb.com/games/dead-cells-plus
+    3. Dead Cells: Fatal Falls (2021), tipo DLC, piattaforme Series X|S, PS4, Linux, Android, PC, iOS, PS5, Mac, XONE, Switch, ID 142877 https://www.igdb.com/games/dead-cells-fatal-falls
+    4. Dead Cells: The Bad Seed (2020), tipo DLC, piattaforme Series X|S, PS4, Linux, Android, PC, iOS, PS5, Mac, XONE, Switch, ID 127256 https://www.igdb.com/games/dead-cells-the-bad-seed
+    5. BlazBlue: Entropy Effect x Dead Cells (2025), tipo Update, piattaforme Android, PC, iOS, Mac, ID 339611 https://www.igdb.com/games/blazblue-entropy-effect-x-dead-cells
+- **Final Fantasy VII** → Final Fantasy VII (1997), tipo Main Game, ID 393025 https://www.igdb.com/games/final-fantasy-vii--12
+    1. Final Fantasy VII (1997), tipo Main Game, piattaforme PS1, ID 393025 https://www.igdb.com/games/final-fantasy-vii--12
+    2. Final Fantasy VII (2005), tipo Main Game, piattaforme famicom, ID 2406 https://www.igdb.com/games/final-fantasy-vii--1
+    3. Final Fantasy VII (?), tipo Main Game, piattaforme N64, 64DD, ID 350141 https://www.igdb.com/games/final-fantasy-vii--9
+    4. Final Fantasy VII (?), tipo Main Game, piattaforme SFAM, ID 381337 https://www.igdb.com/games/final-fantasy-vii--10
+    5. Final Fantasy VII (1997), tipo Expanded Game, piattaforme PS3, PS1, PSP, ID 427 https://www.igdb.com/games/final-fantasy-vii
 - **Mario Kart Tour** → Mario Kart Tour (2019), tipo Main Game, ID 85663 https://www.igdb.com/games/mario-kart-tour
     1. Mario Kart Tour (2019), tipo Main Game, piattaforme Android, iOS, ID 85663 https://www.igdb.com/games/mario-kart-tour
     2. Mario Kart Tour: Holiday Tour (2019), tipo Season, piattaforme Android, iOS, ID 338478 https://www.igdb.com/games/mario-kart-tour-holiday-tour
@@ -142,68 +233,7 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     4. Super Mario Kart NES (?), tipo Main Game, piattaforme PC, ID 250038 https://www.igdb.com/games/super-mario-kart-nes
     5. New Super Mario Kart 2 (2007), tipo Main Game, piattaforme PC, ID 250058 https://www.igdb.com/games/new-super-mario-kart-2
 
-# ID già in Notion da rivedere
-
-## Gruppo A: port o versioni con gioco principale collegato (sostituire con l'ID principale) (4)
-
-- **Championship Soccer ’94**: ID 165410 «Championship Soccer '94» (1993), tipo Port, piattaforme browser, SNES, Genesis/MegaDrive, Sega CD https://www.igdb.com/games/championship-soccer-94
-    → principale: ID 138304 «Sensible Soccer: European Champions - 92/93 Edition» (1992), tipo Expanded Game, piattaforme Acorn Archimedes, Amiga CD32, Atari-ST, DOS, Amiga https://www.igdb.com/games/sensible-soccer-european-champions-92-slash-93-edition
-- **Marvel’s Spider-Man: Miles Morales Ultimate Edition**: ID 138947 «Marvel's Spider-Man: Miles Morales - Ultimate Edition» (2020), tipo Bundle, piattaforme PS5 https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition
-    → principale: ID 134581 «Marvel's Spider-Man: Miles Morales» (2020), tipo Standalone Expansion, piattaforme PS4, PC, PS5 https://www.igdb.com/games/marvels-spider-man-miles-morales
-- **Rise of the Tomb Raider: 20 Years Celebration**: ID 23331 «Rise of the Tomb Raider: 20 Year Celebration» (2016), tipo Bundle, piattaforme Stadia, PS4, Linux, Switch 2, PSVR, PC, Mac, XONE https://www.igdb.com/games/rise-of-the-tomb-raider-20-year-celebration
-    → principale: ID 7323 «Rise of the Tomb Raider» (2015), tipo Main Game, piattaforme Stadia, PS4, Linux, PSVR, PC, Mac, X360, XONE https://www.igdb.com/games/rise-of-the-tomb-raider
-- **Stealth Inc: A Clone in the Dark**: ID 20016 «Stealth Inc: A Clone in the Dark» (2013), tipo Port, piattaforme PS3, Vita https://www.igdb.com/games/stealth-inc-a-clone-in-the-dark
-    → principale: ID 10922 «Stealth Bastard Deluxe» (2012), tipo Expanded Game, piattaforme PS3, Linux, Android, PC, iOS, Mac, Vita https://www.igdb.com/games/stealth-bastard-deluxe
-
-## Gruppo B: port, DLC, update o simili senza gioco principale collegato (2)
-
-- **Neva: Prologue**: ID 389430 «Neva: Prologue» (2026), tipo DLC, piattaforme Series X|S, PS4, Linux, PC, PS5, XONE, Switch https://www.igdb.com/games/neva-prologue
-- **STALCRAFT: X**: ID 325586 «Stalcraft: X - Operations» (2025), tipo Update, piattaforme PC https://www.igdb.com/games/stalcraft-x-operations
-
-## Gruppo C: remaster e remake (6)
-
-- **Castlevania: Dracula X**: ID 16476 «Castlevania: Dracula X» (1995), tipo Remake, piattaforme ?, SNES, 3DS, WiiU, SFAM https://www.igdb.com/games/castlevania-dracula-x
-- **Final Fantasy VII Rebirth**: ID 133236 «Final Fantasy VII Rebirth» (2024), tipo Remake, piattaforme Series X|S, Switch 2, PC, PS5 https://www.igdb.com/games/final-fantasy-vii-rebirth
-- **Final Fantasy VII Remake**: ID 11169 «Final Fantasy VII Remake» (2020), tipo Remake, piattaforme Series X|S, PS4, Switch 2, PC, PS5 https://www.igdb.com/games/final-fantasy-vii-remake
-- **Samorost 1**: ID 148352 «Samorost 1» (2021), tipo Remaster, piattaforme Android, PC, iOS, Mac https://www.igdb.com/games/samorost-1
-    gioco principale 1: ID 15731 «Samorost» (2003), piattaforme browser, PC, Mac https://www.igdb.com/games/samorost
-- **The Last of Us Parte I**: ID 204350 «The Last of Us Part I» (2022), tipo Remake, piattaforme PC, PS5 https://www.igdb.com/games/the-last-of-us-part-i
-- **Tomb Raider: Legacy of Atlantis**: ID 381235 «Tomb Raider: Legacy of Atlantis» (2027), tipo Remake, piattaforme Series X|S, Switch 2, PC, PS5 https://www.igdb.com/games/tomb-raider-legacy-of-atlantis
-
-## Gruppo D: bundle e raccolte (6)
-
-- **Castlevania Anniversary Collection**: ID 116138 «Castlevania Anniversary Collection» (2019), tipo Bundle, piattaforme PS4, PC, XONE, Switch https://www.igdb.com/games/castlevania-anniversary-collection
-- **Dead Cells**: ID 351296 «Dead Cells+» (2022), tipo Bundle, piattaforme iOS https://www.igdb.com/games/dead-cells-plus
-    gioco principale 1: ID 26855 «Dead Cells» (2018), piattaforme PS4, Linux, Android, PC, iOS, PS5, Mac, XONE, Switch https://www.igdb.com/games/dead-cells
-- **Final Fantasy VII Remake & Rebirth Twin Pack**: ID 266737 «Final Fantasy VII Remake & Rebirth: Twin Pack» (2024), tipo Bundle, piattaforme PC, PS5 https://www.igdb.com/games/final-fantasy-vii-remake-and-rebirth-twin-pack
-- **GRIS + Neva Bundle**: ID 320697 «Gris + Neva Bundle» (2024), tipo Bundle, piattaforme Series X|S, PS4, PC, PS5, XONE, Switch https://www.igdb.com/games/gris-plus-neva-bundle
-- **Grand Theft Auto: The Trilogy**: ID 5850 «Grand Theft Auto: The Trilogy» (2005), tipo Bundle, piattaforme XBOX, PS4, PC, Mac, PS2 https://www.igdb.com/games/grand-theft-auto-the-trilogy
-- **The Last of Us Complete**: ID 340213 «The Last of Us Complete» (2025), tipo Bundle, piattaforme PS5 https://www.igdb.com/games/the-last-of-us-complete
-
-## Gruppo E: edizioni ampliate ed espansioni autonome (12)
-
-- **Alien Hominid**: ID 2690 «Alien Hominid» (2004), tipo Expanded Game, piattaforme XBOX, NGC, PS2 https://www.igdb.com/games/alien-hominid
-    gioco principale 1: ID 314892 «Alien Hominid» (2002), piattaforme browser https://www.igdb.com/games/alien-hominid--3
-    gioco principale 2: ID 131817 «Alien Hominid Invasion» (2023), piattaforme Series X|S, PS4, PC, PS5, XONE, Switch https://www.igdb.com/games/alien-hominid-invasion
-    gioco principale 3: ID 61164 «Alien Hominid: PDA Games» (?), piattaforme ? https://www.igdb.com/games/alien-hominid-pda-games
-- **Cart Life**: ID 252496 «Cart Life» (?), tipo Expanded Game, piattaforme PC https://www.igdb.com/games/cart-life--1
-    gioco principale 1: ID 50179 «Cart Life» (2010), piattaforme PC https://www.igdb.com/games/cart-life
-- **Dead Island: Riptide**: ID 1833 «Dead Island: Riptide» (2013), tipo Standalone Expansion, piattaforme PS3, PC, X360 https://www.igdb.com/games/dead-island-riptide
-- **Delores: A Thimbleweed Park Mini-Adventure**: ID 134408 «Delores: A Thimbleweed Park Mini-Adventure» (2020), tipo Standalone Expansion, piattaforme Linux, PC, Mac https://www.igdb.com/games/delores-a-thimbleweed-park-mini-adventure
-- **Far Cry 3 Blood Dragon**: ID 2001 «Far Cry 3: Blood Dragon» (2013), tipo Standalone Expansion, piattaforme Stadia, PS3, PC, X360 https://www.igdb.com/games/far-cry-3-blood-dragon
-- **Final Fantasy VII**: ID 427 «Final Fantasy VII» (1997), tipo Expanded Game, piattaforme PS3, PS1, PSP https://www.igdb.com/games/final-fantasy-vii
-    gioco principale 1: ID 393025 «Final Fantasy VII» (1997), piattaforme PS1 https://www.igdb.com/games/final-fantasy-vii--12
-    gioco principale 2: ID 2406 «Final Fantasy VII» (2005), piattaforme famicom https://www.igdb.com/games/final-fantasy-vii--1
-    gioco principale 3: ID 381337 «Final Fantasy VII» (?), piattaforme SFAM https://www.igdb.com/games/final-fantasy-vii--10
-- **Gran Turismo 5**: ID 1602 «Gran Turismo 5» (2010), tipo Expanded Game, piattaforme PS3 https://www.igdb.com/games/gran-turismo-5
-    gioco principale 1: ID 1599 «Gran Turismo 5 Prologue» (2007), piattaforme PS3 https://www.igdb.com/games/gran-turismo-5-prologue
-    gioco principale 2: ID 20426 «Gran Turismo» (2009), piattaforme PSP https://www.igdb.com/games/gran-turismo--1
-- **Guacamelee! Super Turbo Championship Edition**: ID 8862 «Guacamelee! Super Turbo Championship Edition» (2014), tipo Expanded Game, piattaforme PS4, PC, WiiU, X360, XONE, Switch https://www.igdb.com/games/guacamelee-super-turbo-championship-edition
-- **Marvel’s Spider-Man: Miles Morales**: ID 134581 «Marvel's Spider-Man: Miles Morales» (2020), tipo Standalone Expansion, piattaforme PS4, PC, PS5 https://www.igdb.com/games/marvels-spider-man-miles-morales
-- **Monument Valley 2**: ID 210764 «Monument Valley 2+» (2022), tipo Expanded Game, piattaforme iOS https://www.igdb.com/games/monument-valley-2-plus--1
-    gioco principale 1: ID 36749 «Monument Valley II» (2017), piattaforme Series X|S, PS4, Android, PC, iOS, PS5, Mac, XONE, Switch https://www.igdb.com/games/monument-valley-ii
-- **Subnautica: Below Zero**: ID 107315 «Subnautica: Below Zero» (2021), tipo Standalone Expansion, piattaforme Series X|S, PS4, Switch 2, PC, PS5, Mac, XONE, Switch https://www.igdb.com/games/subnautica-below-zero
-- **The Legend of Zelda: Link’s Awakening DX**: ID 1027 «The Legend of Zelda: Link's Awakening DX» (1998), tipo Expanded Game, piattaforme GBC, 3DS https://www.igdb.com/games/the-legend-of-zelda-link-s-awakening-dx
+# ID in Notion da controllare (solo refusi: nome diverso o ID inesistente)
 
 ## Gruppo F: il nome su IGDB non assomiglia al titolo in Notion (possibile ID sbagliato o refuso) (6)
 
@@ -221,4 +251,4 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 ## Gruppo G: ID non trovato su IGDB (refuso?) (0)
 
 
-Riepilogo: alta 3, media 2, bassa 17, nessuna 28, da Notion 458.
+Riepilogo: alta 6, media 2, bassa 37, nessuna 28, da Notion 435.
