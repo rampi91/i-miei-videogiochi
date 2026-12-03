@@ -10,7 +10,7 @@ NOTION_TOKEN = os.environ["NOTION_TOKEN"]
 TWITCH_ID = os.environ["TWITCH_CLIENT_ID"]
 TWITCH_SECRET = os.environ["TWITCH_CLIENT_SECRET"]
 DATA_SOURCE_ID = "42d98d58-47cc-4ade-b251-cb43fdecc79f"
-SEARCH_VERSION = 3   # da aumentare quando cambiano le regole di ricerca: gli abbinamenti non confermati vengono rifatti
+SEARCH_VERSION = 4   # da aumentare quando cambiano le regole di ricerca: gli abbinamenti non confermati vengono rifatti
 GAME_LEVEL = ["Genere", "Caratteristiche", "Prospettiva", "Ambientazione", "Saga", "Anno", "ID IGDB"]
 
 # ---------- Notion (solo lettura) ----------
@@ -207,21 +207,14 @@ def main():
                                  f"piattaforme {c.get('platforms') or '?'}, ID {c['igdb_id']} {c.get('url') or ''}")
         lines.append("")
     n = lambda c: sum(1 for m in cache.values() if m.get("confidence") == c)
-    # ID già in Notion da rivedere, divisi in gruppi
+    # ID in Notion da controllare (solo refusi: nome diverso o ID inesistente), divisi in gruppi
     nid = {t: m["igdb_id"] for t, m in cache.items() if m.get("confidence") == "notion"}
     info, canon = resolve_canonical(token, set(nid.values()))
     groups = {k: [] for k in ("A", "B", "C", "D", "E", "F", "G")}
     for t, i in sorted(nid.items()):
         g = info.get(i)
         if not g: groups["G"].append((t, i, None)); continue
-        ty = g["type"]
-        if canon[i] != i and canon[i] in info: groups["A"].append((t, i, g))
-        elif ty in ("Port", "Update", "Season", "Pack / Addon", "DLC", "Expansion", "Mod", "Episode"):
-            groups["B"].append((t, i, g))
-        elif ty in ("Remaster", "Remake"): groups["C"].append((t, i, g))
-        elif ty in ("Bundle",): groups["D"].append((t, i, g))
-        elif ty in ("Expanded Game", "Standalone Expansion"): groups["E"].append((t, i, g))
-        elif not (norm(g["name"]) in norm(t) or norm(t) in norm(g["name"])
+        if not (norm(g["name"]) in norm(t) or norm(t) in norm(g["name"])
                   or difflib.SequenceMatcher(None, norm(g["name"]), norm(t)).ratio() >= 0.8):
             groups["F"].append((t, i, g))
     titles = {
@@ -232,8 +225,9 @@ def main():
         "E": "Gruppo E: edizioni ampliate ed espansioni autonome",
         "F": "Gruppo F: il nome su IGDB non assomiglia al titolo in Notion (possibile ID sbagliato o refuso)",
         "G": "Gruppo G: ID non trovato su IGDB (refuso?)"}
-    lines += ["# ID già in Notion da rivedere", ""]
+    lines += ["# ID in Notion da controllare (solo refusi: nome diverso o ID inesistente)", ""]
     for k, label in titles.items():
+        if k in "ABCDE": continue
         lines += [f"## {label} ({len(groups[k])})", ""]
         for t, i, g in groups[k]:
             if not g:
