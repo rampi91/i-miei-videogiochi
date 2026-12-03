@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:14:16+00:00",
+ "updated": "2026-12-03T06:31:15+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -2734,11 +2734,11 @@
      "Gearbox Software"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20tx.jpg",
-    "rating": 78.7686164093095,
-    "rating_count": 1036,
+    "rating": 78.76886673052545,
+    "rating_count": 1037,
     "critic_rating": 80.0,
     "critic_count": 8,
-    "total_rating": 79.38430820465476
+    "total_rating": 79.38443336526272
    },
    "rows": [
     {
@@ -3175,11 +3175,11 @@
      "RedRuins Softworks"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2wvo.jpg",
-    "rating": 70.66948842644855,
+    "rating": 70.67180963434043,
     "rating_count": 56,
     "critic_rating": 82.0,
     "critic_count": 3,
-    "total_rating": 76.33474421322427
+    "total_rating": 76.33590481717022
    },
    "rows": [
     {
@@ -3776,11 +3776,11 @@
      "Konami Digital Entertainment"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8kz.jpg",
-    "rating": 79.54652917365212,
-    "rating_count": 19,
+    "rating": 79.52861739323369,
+    "rating_count": 20,
     "critic_rating": 81.0,
     "critic_count": 3,
-    "total_rating": 80.27326458682606
+    "total_rating": 80.26430869661684
    },
    "rows": [
     {
@@ -5626,11 +5626,11 @@
      "CD Projekt RED"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaih8.jpg",
-    "rating": 83.27093895751952,
-    "rating_count": 1681,
+    "rating": 83.41819289048807,
+    "rating_count": 1682,
     "critic_rating": 75.23809523809524,
     "critic_count": 21,
-    "total_rating": 79.25451709780738
+    "total_rating": 79.32814406429165
    },
    "rows": [
     {
@@ -6122,11 +6122,11 @@
      "Dambuster Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5469.jpg",
-    "rating": 68.92116808602994,
-    "rating_count": 158,
+    "rating": 68.92139637159238,
+    "rating_count": 159,
     "critic_rating": 74.33333333333333,
     "critic_count": 6,
-    "total_rating": 71.62725070968163
+    "total_rating": 71.62736485246285
    },
    "rows": [
     {
@@ -6662,11 +6662,11 @@
      "Bungie"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc89g.jpg",
-    "rating": 74.4439443434874,
-    "rating_count": 640,
+    "rating": 74.44454730381595,
+    "rating_count": 641,
     "critic_rating": 82.44,
     "critic_count": 25,
-    "total_rating": 78.4419721717437
+    "total_rating": 78.44227365190798
    },
    "rows": [
     {
@@ -7441,22 +7441,22 @@
     "Dots"
    ],
    "Anno": 2013,
-   "ID IGDB": null,
-   "igdb_id": 206234,
-   "igdb_match": "bassa",
+   "ID IGDB": 27045,
+   "igdb_id": 27045,
+   "igdb_match": "notion",
    "igdb": {
-    "name": "Dot Kareshi: We're 8bit Lovers! II - Tenku no Kissu",
-    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu",
+    "name": "Dots",
+    "url": "https://www.igdb.com/games/dots",
     "year": 2013,
     "developers": [
-     "Rejet"
+     "Playdots"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtgi.jpg",
-    "rating": null,
-    "rating_count": null,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bok.jpg",
+    "rating": 79.37397790727374,
+    "rating_count": 6,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": null
+    "total_rating": 79.37397790727374
    },
    "rows": [
     {
@@ -8840,11 +8840,11 @@
      "Ubisoft Montreal"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vpd.jpg",
-    "rating": 83.42721120916877,
-    "rating_count": 2254,
+    "rating": 83.42703739438636,
+    "rating_count": 2255,
     "critic_rating": 89.53333333333333,
     "critic_count": 15,
-    "total_rating": 86.48027227125105
+    "total_rating": 86.48018536385985
    },
    "rows": [
     {
@@ -9581,9 +9581,9 @@
     "FIFA"
    ],
    "Anno": 2007,
-   "ID IGDB": null,
+   "ID IGDB": 3135,
    "igdb_id": 3135,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "FIFA Soccer 08",
     "url": "https://www.igdb.com/games/fifa-soccer-08",
@@ -9707,9 +9707,9 @@
     "FIFA"
    ],
    "Anno": 2009,
-   "ID IGDB": null,
+   "ID IGDB": 3133,
    "igdb_id": 3133,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "FIFA Soccer 10",
     "url": "https://www.igdb.com/games/fifa-soccer-10",
@@ -11276,7 +11276,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coda0c.jpg",
     "rating": 71.13082872520297,
-    "rating_count": 1023,
+    "rating_count": 1024,
     "critic_rating": 82.6,
     "critic_count": 5,
     "total_rating": 76.86541436260148
@@ -11446,9 +11446,9 @@
    "Ambientazione": "Arene / carri armati costruiti dal giocatore / robot",
    "Saga": null,
    "Anno": 2014,
-   "ID IGDB": null,
+   "ID IGDB": 15311,
    "igdb_id": 15311,
-   "igdb_match": "media",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Gear Up",
     "url": "https://www.igdb.com/games/gear-up",
@@ -12467,11 +12467,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 89.04368851441819,
-    "rating_count": 336,
+    "rating": 89.09421706544059,
+    "rating_count": 340,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 92.85517759054244
+    "total_rating": 92.88044186605363
    },
    "rows": [
     {
@@ -15441,9 +15441,9 @@
    "Ambientazione": "Deserto / mondo onirico",
    "Saga": null,
    "Anno": 2012,
-   "ID IGDB": null,
+   "ID IGDB": 1352,
    "igdb_id": 1352,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Journey",
     "url": "https://www.igdb.com/games/journey",
@@ -15821,11 +15821,11 @@
      "[namethemachine]"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co489x.jpg",
-    "rating": 81.76627314517914,
-    "rating_count": 28,
+    "rating": 82.26215544904375,
+    "rating_count": 29,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 81.76627314517914
+    "total_rating": 82.26215544904375
    },
    "rows": [
     {
@@ -21302,15 +21302,15 @@
    "Ambientazione": "Fantasy / arena / pixel art",
    "Saga": null,
    "Anno": 2013,
-   "ID IGDB": null,
-   "igdb_id": 69833,
-   "igdb_match": "bassa",
+   "ID IGDB": 17482,
+   "igdb_id": 17482,
+   "igdb_match": "notion",
    "igdb": {
-    "name": "One on One: Dr. J vs. Larry Bird",
-    "url": "https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird",
-    "year": 1983,
+    "name": "Only One",
+    "url": "https://www.igdb.com/games/only-one",
+    "year": 2014,
     "developers": [],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6umm.jpg",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co96vb.jpg",
     "rating": null,
     "rating_count": null,
     "critic_rating": null,
@@ -23875,11 +23875,11 @@
      "Ubisoft Montpellier"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4jot.jpg",
-    "rating": 82.41678767836967,
+    "rating": 80.8591841949561,
     "rating_count": 39,
     "critic_rating": 0.0,
     "critic_count": 0,
-    "total_rating": 41.20839383918484
+    "total_rating": 40.42959209747805
    },
    "rows": [
     {
@@ -24061,11 +24061,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.32185503948297,
-    "rating_count": 3967,
+    "rating": 93.3219739155961,
+    "rating_count": 3968,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.69033928444736
+    "total_rating": 93.69039872250394
    },
    "rows": [
     {
@@ -26022,7 +26022,7 @@
       "Installato su PS5"
      ],
      "Lista desideri": false,
-     "Completamento": "In sospeso",
+     "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [],
      "Prezzo scontato": null,
@@ -28058,9 +28058,9 @@
    "Ambientazione": "Fantascienza / spazio / pixel art retro",
    "Saga": null,
    "Anno": 2021,
-   "ID IGDB": null,
+   "ID IGDB": 114666,
    "igdb_id": 114666,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "The Captain",
     "url": "https://www.igdb.com/games/the-captain",
@@ -28430,22 +28430,22 @@
    "Ambientazione": "Ricordi / infanzia / isole surreali",
    "Saga": null,
    "Anno": 2018,
-   "ID IGDB": null,
-   "igdb_id": 215156,
-   "igdb_match": "bassa",
+   "ID IGDB": 27324,
+   "igdb_id": 27324,
+   "igdb_match": "notion",
    "igdb": {
-    "name": "Garden Tails",
-    "url": "https://www.igdb.com/games/garden-tails",
-    "year": 2019,
+    "name": "The Gardens Between",
+    "url": "https://www.igdb.com/games/the-gardens-between",
+    "year": 2018,
     "developers": [
-     "Little West 12th Pseudios"
+     "The Voxel Agents"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co55mf.jpg",
-    "rating": null,
-    "rating_count": null,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": null
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/geovgtecshgrr1ksmzyy.jpg",
+    "rating": 75.65160971449926,
+    "rating_count": 94,
+    "critic_rating": 81.0,
+    "critic_count": 9,
+    "total_rating": 78.32580485724964
    },
    "rows": [
     {
@@ -28566,11 +28566,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
-    "rating": 92.85660752881192,
-    "rating_count": 3653,
+    "rating": 92.85627576406151,
+    "rating_count": 3654,
     "critic_rating": 91.53846153846153,
     "critic_count": 13,
-    "total_rating": 92.19753453363673
+    "total_rating": 92.19736865126151
    },
    "rows": [
     {

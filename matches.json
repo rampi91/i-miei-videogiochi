@@ -599,55 +599,8 @@
   "confidence": "notion"
  },
  "Dots": {
-  "igdb_id": 206234,
-  "name": "Dot Kareshi: We're 8bit Lovers! II - Tenku no Kissu",
-  "year": 2013,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 206234,
-    "name": "Dot Kareshi: We're 8bit Lovers! II - Tenku no Kissu",
-    "year": 2013,
-    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-ii-tenku-no-kissu",
-    "type": "Main Game",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 206232,
-    "name": "Dot Kareshi: We're 8bit Lovers! III - Yami no Hanayome",
-    "year": 2013,
-    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-iii-yami-no-hanayome",
-    "type": "Main Game",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 206242,
-    "name": "Dot Kareshi: We're 8bit Lovers! I - Densetsu no Otome",
-    "year": 2013,
-    "url": "https://www.igdb.com/games/dot-kareshi-were-8bit-lovers-i-densetsu-no-otome",
-    "type": "Main Game",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 97186,
-    "name": "Dot to Dot: Connect the Dots",
-    "year": null,
-    "url": "https://www.igdb.com/games/dot-to-dot-connect-the-dots",
-    "type": "Main Game",
-    "platforms": ""
-   },
-   {
-    "igdb_id": 295766,
-    "name": "Dot & Dot Dungeons",
-    "year": 2024,
-    "url": "https://www.igdb.com/games/dot-and-dot-dungeons",
-    "type": "Main Game",
-    "platforms": "PC"
-   }
-  ],
-  "v": 3
+  "igdb_id": 27045,
+  "confidence": "notion"
  },
  "Jelly Splash": {
   "igdb_id": null,
@@ -896,55 +849,8 @@
   "confidence": "notion"
  },
  "Only One": {
-  "igdb_id": 69833,
-  "name": "One on One: Dr. J vs. Larry Bird",
-  "year": 1983,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 69833,
-    "name": "One on One: Dr. J vs. Larry Bird",
-    "year": 1983,
-    "url": "https://www.igdb.com/games/one-on-one-dr-j-vs-larry-bird",
-    "type": "Main Game",
-    "platforms": "colecovision, Atari7800, Atari8bit, ?, C64, ZXS, ?, ?, Mac, Amiga, Apple]["
-   },
-   {
-    "igdb_id": 75739,
-    "name": "One Piece: Yume no Luffy Kaizoku-dan Tanjou!",
-    "year": 2001,
-    "url": "https://www.igdb.com/games/one-piece-yume-no-luffy-kaizoku-dan-tanjou",
-    "type": "Main Game",
-    "platforms": "GBC"
-   },
-   {
-    "igdb_id": 323646,
-    "name": "One Boss One Fight",
-    "year": 2024,
-    "url": "https://www.igdb.com/games/one-boss-one-fight",
-    "type": "Main Game",
-    "platforms": "PC, Mac"
-   },
-   {
-    "igdb_id": 18837,
-    "name": "Jordan vs. Bird: One on One",
-    "year": 1988,
-    "url": "https://www.igdb.com/games/jordan-vs-bird-one-on-one",
-    "type": "Main Game",
-    "platforms": "C64, DOS"
-   },
-   {
-    "igdb_id": 254782,
-    "name": "Lim Beyond One-on-One Basketball",
-    "year": 2023,
-    "url": "https://www.igdb.com/games/lim-beyond-one-on-one-basketball",
-    "type": "Main Game",
-    "platforms": "PC"
-   }
-  ],
-  "v": 3
+  "igdb_id": 17482,
+  "confidence": "notion"
  },
  "JELLIES!": {
   "igdb_id": 221430,
@@ -2264,54 +2170,7 @@
  },
  "FIFA 10": {
   "igdb_id": 3133,
-  "name": "FIFA Soccer 10",
-  "year": 2009,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/fifa-soccer-10",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 3133,
-    "name": "FIFA Soccer 10",
-    "year": 2009,
-    "url": "https://www.igdb.com/games/fifa-soccer-10",
-    "type": "Main Game",
-    "platforms": "PS3, X360"
-   },
-   {
-    "igdb_id": 20680,
-    "name": "FIFA Manager 10",
-    "year": 2009,
-    "url": "https://www.igdb.com/games/fifa-manager-10",
-    "type": "Main Game",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 240334,
-    "name": "FIFA Soccer 10",
-    "year": 2009,
-    "url": "https://www.igdb.com/games/fifa-soccer-10--4",
-    "type": "Port",
-    "platforms": "Android, iOS"
-   },
-   {
-    "igdb_id": 240335,
-    "name": "FIFA Soccer 10",
-    "year": 2009,
-    "url": "https://www.igdb.com/games/fifa-soccer-10--5",
-    "type": "Port",
-    "platforms": "PSP"
-   },
-   {
-    "igdb_id": 240332,
-    "name": "FIFA Soccer 10",
-    "year": 2009,
-    "url": "https://www.igdb.com/games/fifa-soccer-10--2",
-    "type": "Port",
-    "platforms": "Wii"
-   }
-  ],
-  "v": 3
+  "confidence": "notion"
  },
  "FIFA 09": {
   "igdb_id": 3134,
@@ -2319,54 +2178,7 @@
  },
  "FIFA 08": {
   "igdb_id": 3135,
-  "name": "FIFA Soccer 08",
-  "year": 2007,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/fifa-soccer-08",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 3135,
-    "name": "FIFA Soccer 08",
-    "year": 2007,
-    "url": "https://www.igdb.com/games/fifa-soccer-08",
-    "type": "Main Game",
-    "platforms": "PS3, X360"
-   },
-   {
-    "igdb_id": 20678,
-    "name": "FIFA Manager 08",
-    "year": 2007,
-    "url": "https://www.igdb.com/games/fifa-manager-08",
-    "type": "Main Game",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 240320,
-    "name": "FIFA Soccer 08",
-    "year": 2007,
-    "url": "https://www.igdb.com/games/fifa-soccer-08--7",
-    "type": "Port",
-    "platforms": "Genesis/MegaDrive, Mobile"
-   },
-   {
-    "igdb_id": 240319,
-    "name": "FIFA Soccer 08",
-    "year": 2007,
-    "url": "https://www.igdb.com/games/fifa-soccer-08--6",
-    "type": "Port",
-    "platforms": "PSP"
-   },
-   {
-    "igdb_id": 240316,
-    "name": "FIFA Soccer 08",
-    "year": 2007,
-    "url": "https://www.igdb.com/games/fifa-soccer-08--4",
-    "type": "Port",
-    "platforms": "Mobile"
-   }
-  ],
-  "v": 3
+  "confidence": "notion"
  },
  "Far Cry 2": {
   "igdb_id": 361,
@@ -2693,55 +2505,8 @@
   "confidence": "notion"
  },
  "The Gardens Between": {
-  "igdb_id": 215156,
-  "name": "Garden Tails",
-  "year": 2019,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/garden-tails",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 215156,
-    "name": "Garden Tails",
-    "year": 2019,
-    "url": "https://www.igdb.com/games/garden-tails",
-    "type": "Main Game",
-    "platforms": "Android, iOS, Mac"
-   },
-   {
-    "igdb_id": 391495,
-    "name": "The Garden of Garden Gnome",
-    "year": null,
-    "url": "https://www.igdb.com/games/the-garden-of-garden-gnome",
-    "type": "Main Game",
-    "platforms": "PC, Mac"
-   },
-   {
-    "igdb_id": 255922,
-    "name": "Gnomes Garden: Life Seeds - Collector's Edition",
-    "year": 2023,
-    "url": "https://www.igdb.com/games/gnomes-garden-life-seeds-collectors-edition--1",
-    "type": "Main Game",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 328515,
-    "name": "Indoor Gardening Create Your Own Home Garden",
-    "year": 2024,
-    "url": "https://www.igdb.com/games/indoor-gardening-create-your-own-home-garden",
-    "type": "Main Game",
-    "platforms": "Switch"
-   },
-   {
-    "igdb_id": 346084,
-    "name": "Garden & Bird",
-    "year": 2025,
-    "url": "https://www.igdb.com/games/garden-and-bird",
-    "type": "Main Game",
-    "platforms": "PC"
-   }
-  ],
-  "v": 3
+  "igdb_id": 27324,
+  "confidence": "notion"
  },
  "Peregrin": {
   "igdb_id": 29934,
@@ -2796,54 +2561,7 @@
  },
  "Gear Up": {
   "igdb_id": 15311,
-  "name": "Gear Up",
-  "year": 2015,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/gear-up",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 15311,
-    "name": "Gear Up",
-    "year": 2015,
-    "url": "https://www.igdb.com/games/gear-up",
-    "type": "Main Game",
-    "platforms": "Linux, PC, Mac"
-   },
-   {
-    "igdb_id": 62360,
-    "name": "Guilty Gear Vastedge XT",
-    "year": 2013,
-    "url": "https://www.igdb.com/games/guilty-gear-vastedge-xt",
-    "type": "Main Game",
-    "platforms": "Arcade"
-   },
-   {
-    "igdb_id": 378,
-    "name": "Metal Gear Rising: Revengeance",
-    "year": 2013,
-    "url": "https://www.igdb.com/games/metal-gear-rising-revengeance",
-    "type": "Main Game",
-    "platforms": "PS3, PC, Mac, X360"
-   },
-   {
-    "igdb_id": 5600,
-    "name": "Metal Gear: Ghost Babel",
-    "year": 2000,
-    "url": "https://www.igdb.com/games/metal-gear-ghost-babel--1",
-    "type": "Main Game",
-    "platforms": "GBC"
-   },
-   {
-    "igdb_id": 331973,
-    "name": "Metal Gear Solid: Fight of the Metal Gears",
-    "year": null,
-    "url": "https://www.igdb.com/games/metal-gear-solid-fight-of-the-metal-gears",
-    "type": "Main Game",
-    "platforms": "PC"
-   }
-  ],
-  "v": 3
+  "confidence": "notion"
  },
  "Drawful 2": {
   "igdb_id": 19083,
@@ -2978,54 +2696,7 @@
  },
  "The Captain": {
   "igdb_id": 114666,
-  "name": "The Captain",
-  "year": 2021,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/the-captain",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 114666,
-    "name": "The Captain",
-    "year": 2021,
-    "url": "https://www.igdb.com/games/the-captain",
-    "type": "Main Game",
-    "platforms": "Linux, PC, Mac, Switch"
-   },
-   {
-    "igdb_id": 121386,
-    "name": "The Captain is Dead",
-    "year": 2021,
-    "url": "https://www.igdb.com/games/the-captain-is-dead",
-    "type": "Main Game",
-    "platforms": "PC, iOS"
-   },
-   {
-    "igdb_id": 23807,
-    "name": "Captain America: The Winter Soldier",
-    "year": 2014,
-    "url": "https://www.igdb.com/games/captain-america-the-winter-soldier",
-    "type": "Main Game",
-    "platforms": "Android, iOS"
-   },
-   {
-    "igdb_id": 72710,
-    "name": "Fox's Peter Pan & The Pirates: The Revenge of Captain Hook",
-    "year": 1991,
-    "url": "https://www.igdb.com/games/foxs-peter-pan-and-the-pirates-the-revenge-of-captain-hook",
-    "type": "Main Game",
-    "platforms": "NES"
-   },
-   {
-    "igdb_id": 38340,
-    "name": "Captain Tsubasa III: Koutei no Chousen",
-    "year": 1992,
-    "url": "https://www.igdb.com/games/captain-tsubasa-iii-koutei-no-chousen",
-    "type": "Main Game",
-    "platforms": "SFAM"
-   }
-  ],
-  "v": 3
+  "confidence": "notion"
  },
  "Stories Untold": {
   "igdb_id": 27094,
@@ -3180,54 +2851,7 @@
  },
  "Journey": {
   "igdb_id": 1352,
-  "name": "Journey",
-  "year": 2012,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/journey",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 1352,
-    "name": "Journey",
-    "year": 2012,
-    "url": "https://www.igdb.com/games/journey",
-    "type": "Main Game",
-    "platforms": "PS3, PS4, PC, iOS"
-   },
-   {
-    "igdb_id": 286114,
-    "name": "AFK Journey",
-    "year": 2024,
-    "url": "https://www.igdb.com/games/afk-journey",
-    "type": "Main Game",
-    "platforms": "Android, PC, iOS"
-   },
-   {
-    "igdb_id": 28125,
-    "name": "Layton's Mystery Journey: Katrielle and the Millionaire's Conspiracy",
-    "year": 2017,
-    "url": "https://www.igdb.com/games/laytons-mystery-journey-katrielle-and-the-millionaires-conspiracy",
-    "type": "Main Game",
-    "platforms": "3DS, Android, iOS"
-   },
-   {
-    "igdb_id": 265927,
-    "name": "Fuu3's Fuun Journey",
-    "year": null,
-    "url": "https://www.igdb.com/games/fuu3-s-fuun-journey",
-    "type": "Main Game",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 895,
-    "name": "The Longest Journey",
-    "year": 1999,
-    "url": "https://www.igdb.com/games/the-longest-journey",
-    "type": "Main Game",
-    "platforms": "PC, iOS"
-   }
-  ],
-  "v": 3
+  "confidence": "notion"
  },
  "Limbo": {
   "igdb_id": 1331,
