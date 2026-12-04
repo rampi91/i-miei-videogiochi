@@ -1250,8 +1250,8 @@
   "confidence": "notion"
  },
  "Red Dead Redemption: Terrore dall’Oltretomba": {
-  "igdb_id": null,
-  "confidence": "nessuna"
+  "igdb_id": 3735,
+  "confidence": "notion"
  },
  "Void Bastards": {
   "igdb_id": 111846,
@@ -1591,8 +1591,8 @@
   "v": 4
  },
  "BELOW": {
-  "igdb_id": null,
-  "confidence": "nessuna"
+  "igdb_id": 3231,
+  "confidence": "notion"
  },
  "Road 96": {
   "igdb_id": 141543,
@@ -1623,8 +1623,8 @@
   "confidence": "notion"
  },
  "Sackboy: una grande avventura": {
-  "igdb_id": null,
-  "confidence": "nessuna"
+  "igdb_id": 134585,
+  "confidence": "notion"
  },
  "MIO: Memories in Orbit": {
   "igdb_id": 306141,
@@ -2004,8 +2004,8 @@
   "confidence": "notion"
  },
  "Beyond: Due Anime": {
-  "igdb_id": null,
-  "confidence": "nessuna"
+  "igdb_id": 1342,
+  "confidence": "notion"
  },
  "Marvel’s Spider-Man: Miles Morales Ultimate Edition": {
   "igdb_id": 138947,
@@ -2271,8 +2271,8 @@
   "confidence": "notion"
  },
  "Sky: Figli della Luce": {
-  "igdb_id": null,
-  "confidence": "nessuna"
+  "igdb_id": 65503,
+  "confidence": "notion"
  },
  "Unturned": {
   "igdb_id": 7878,
@@ -2962,8 +2962,8 @@
   "confidence": "nessuna"
  },
  "Disney Dinosauri": {
-  "igdb_id": null,
-  "confidence": "nessuna"
+  "igdb_id": 46446,
+  "confidence": "notion"
  },
  "Crash Bandicoot 3: Warped": {
   "igdb_id": 1187,
@@ -3133,8 +3133,8 @@
   "confidence": "notion"
  },
  "Only If": {
-  "igdb_id": null,
-  "confidence": "nessuna"
+  "igdb_id": 17354,
+  "confidence": "notion"
  },
  "Old Man’s Journey": {
   "igdb_id": 21604,
@@ -3593,5 +3593,352 @@
  "Red Dead Redemption": {
   "igdb_id": 434,
   "confidence": "notion"
+ },
+ "Heavy Rain": {
+  "igdb_id": 493,
+  "name": "Heavy Rain",
+  "year": 2010,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/heavy-rain",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 493,
+    "name": "Heavy Rain",
+    "year": 2010,
+    "url": "https://www.igdb.com/games/heavy-rain",
+    "type": "Main Game",
+    "platforms": "PS3, PS4, PC"
+   },
+   {
+    "igdb_id": 14668,
+    "name": "Heavy Rain: The Taxidermist",
+    "year": 2010,
+    "url": "https://www.igdb.com/games/heavy-rain-the-taxidermist",
+    "type": "DLC",
+    "platforms": "PS3"
+   },
+   {
+    "igdb_id": 103386,
+    "name": "Heavy Rain: Special Edition",
+    "year": 2010,
+    "url": "https://www.igdb.com/games/heavy-rain-special-edition",
+    "type": "Main Game",
+    "platforms": "PS3"
+   },
+   {
+    "igdb_id": 44547,
+    "name": "Heavy Rain & Beyond: Two Souls - Collection",
+    "year": 2016,
+    "url": "https://www.igdb.com/games/heavy-rain-and-beyond-two-souls-collection",
+    "type": "Bundle",
+    "platforms": "PS4"
+   },
+   {
+    "igdb_id": 144777,
+    "name": "Heavy Rain: Move Edition",
+    "year": 2010,
+    "url": "https://www.igdb.com/games/heavy-rain-move-edition",
+    "type": "Bundle",
+    "platforms": "PS3"
+   }
+  ],
+  "v": 4
+ },
+ "Castlevania: The Adventure": {
+  "igdb_id": 1118,
+  "name": "Castlevania: The Adventure",
+  "year": 1989,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/castlevania-the-adventure",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 1118,
+    "name": "Castlevania: The Adventure",
+    "year": 1989,
+    "url": "https://www.igdb.com/games/castlevania-the-adventure",
+    "type": "Main Game",
+    "platforms": "3DS, Game Boy"
+   },
+   {
+    "igdb_id": 280475,
+    "name": "Castlevania: The Adventure",
+    "year": 1997,
+    "url": "https://www.igdb.com/games/castlevania-the-adventure--2",
+    "type": "Remaster",
+    "platforms": "GBC, Game Boy"
+   },
+   {
+    "igdb_id": 330060,
+    "name": "Castlevania: The Adventure - Masque of Retribution",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/castlevania-the-adventure-masque-of-retribution",
+    "type": "Main Game",
+    "platforms": "PC"
+   },
+   {
+    "igdb_id": 280448,
+    "name": "Castlevania: The Adventure DX",
+    "year": 2023,
+    "url": "https://www.igdb.com/games/castlevania-the-adventure-dx",
+    "type": "Mod",
+    "platforms": "GBC"
+   },
+   {
+    "igdb_id": 1146,
+    "name": "Castlevania: The Adventure ReBirth",
+    "year": 2009,
+    "url": "https://www.igdb.com/games/castlevania-the-adventure-rebirth",
+    "type": "Remake",
+    "platforms": "Wii"
+   }
+  ],
+  "v": 4
+ },
+ "Super Castlevania IV": {
+  "igdb_id": 1124,
+  "name": "Super Castlevania IV",
+  "year": 1991,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/super-castlevania-iv",
+  "type": "Remake",
+  "candidates": [
+   {
+    "igdb_id": 1124,
+    "name": "Super Castlevania IV",
+    "year": 1991,
+    "url": "https://www.igdb.com/games/super-castlevania-iv",
+    "type": "Remake",
+    "platforms": "SNES, Wii, WiiU, New 3DS, SFAM"
+   },
+   {
+    "igdb_id": 377733,
+    "name": "Super Castlevania IV: Rumble",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/super-castlevania-iv-rumble",
+    "type": "Mod",
+    "platforms": "SNES"
+   },
+   {
+    "igdb_id": 309603,
+    "name": "Super Castlevania IV: Other Castle",
+    "year": 2017,
+    "url": "https://www.igdb.com/games/super-castlevania-iv-other-castle",
+    "type": "Mod",
+    "platforms": "SNES"
+   }
+  ],
+  "v": 4
+ },
+ "Castlevania II: Simon's Quest": {
+  "igdb_id": 1116,
+  "name": "Castlevania II: Simon's Quest",
+  "year": 1987,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/castlevania-ii-simon-s-quest",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 1116,
+    "name": "Castlevania II: Simon's Quest",
+    "year": 1987,
+    "url": "https://www.igdb.com/games/castlevania-ii-simon-s-quest",
+    "type": "Main Game",
+    "platforms": "fds, 3DS, Wii, WiiU, NES"
+   },
+   {
+    "igdb_id": 198663,
+    "name": "Castlevania II: Simon's Quest",
+    "year": 1989,
+    "url": "https://www.igdb.com/games/castlevania-ii-simons-quest--2",
+    "type": "Port",
+    "platforms": "Handheld"
+   },
+   {
+    "igdb_id": 198661,
+    "name": "Castlevania II: Simon's Quest",
+    "year": 1988,
+    "url": "https://www.igdb.com/games/castlevania-ii-simons-quest--1",
+    "type": "Port",
+    "platforms": "Handheld"
+   },
+   {
+    "igdb_id": 217540,
+    "name": "Castlevania II: Simon's Quest - Rebitten",
+    "year": 2020,
+    "url": "https://www.igdb.com/games/castlevania-ii-simons-quest-rebitten",
+    "type": "Main Game",
+    "platforms": "PC"
+   },
+   {
+    "igdb_id": 317859,
+    "name": "Castlevania II: Simon's Quest Revamped",
+    "year": 2011,
+    "url": "https://www.igdb.com/games/castlevania-ii-simons-quest-revamped",
+    "type": "Main Game",
+    "platforms": "PC"
+   }
+  ],
+  "v": 4
+ },
+ "Castlevania II: Belmont's Revenge": {
+  "igdb_id": 1123,
+  "name": "Castlevania II: Belmont's Revenge",
+  "year": 1991,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/castlevania-ii-belmont-s-revenge",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 1123,
+    "name": "Castlevania II: Belmont's Revenge",
+    "year": 1991,
+    "url": "https://www.igdb.com/games/castlevania-ii-belmont-s-revenge",
+    "type": "Main Game",
+    "platforms": "Game Boy"
+   },
+   {
+    "igdb_id": 280487,
+    "name": "Castlevania II: Belmont's Revenge",
+    "year": 1998,
+    "url": "https://www.igdb.com/games/castlevania-ii-belmonts-revenge--1",
+    "type": "Remaster",
+    "platforms": "GBC, Game Boy"
+   }
+  ],
+  "v": 4
+ },
+ "Castlevania": {
+  "igdb_id": 323636,
+  "name": "Castlevania",
+  "year": null,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/castlevania--7",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 323636,
+    "name": "Castlevania",
+    "year": null,
+    "url": "https://www.igdb.com/games/castlevania--7",
+    "type": "Main Game",
+    "platforms": "PS3, X360"
+   },
+   {
+    "igdb_id": 1130,
+    "name": "Castlevania",
+    "year": 1999,
+    "url": "https://www.igdb.com/games/castlevania--2",
+    "type": "Main Game",
+    "platforms": "N64"
+   },
+   {
+    "igdb_id": 1114,
+    "name": "Castlevania",
+    "year": 1986,
+    "url": "https://www.igdb.com/games/castlevania",
+    "type": "Main Game",
+    "platforms": "fds, Arcade, 3DS, Wii, Android, PC, iOS, WiiU, NES"
+   },
+   {
+    "igdb_id": 1134,
+    "name": "Castlevania: Aria of Sorrow",
+    "year": 2003,
+    "url": "https://www.igdb.com/games/castlevania-aria-of-sorrow",
+    "type": "Main Game",
+    "platforms": "WiiU, GBA"
+   },
+   {
+    "igdb_id": 1116,
+    "name": "Castlevania II: Simon's Quest",
+    "year": 1987,
+    "url": "https://www.igdb.com/games/castlevania-ii-simon-s-quest",
+    "type": "Main Game",
+    "platforms": "fds, 3DS, Wii, WiiU, NES"
+   }
+  ],
+  "v": 4
+ },
+ "Castlevania: Bloodlines": {
+  "igdb_id": 1127,
+  "name": "Castlevania: Bloodlines",
+  "year": 1994,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/castlevania-bloodlines",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 1127,
+    "name": "Castlevania: Bloodlines",
+    "year": 1994,
+    "url": "https://www.igdb.com/games/castlevania-bloodlines",
+    "type": "Main Game",
+    "platforms": "Genesis/MegaDrive"
+   }
+  ],
+  "v": 4
+ },
+ "Kid Dracula": {
+  "igdb_id": 1120,
+  "name": "Kid Dracula",
+  "year": 1990,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/kid-dracula--1",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 1120,
+    "name": "Kid Dracula",
+    "year": 1990,
+    "url": "https://www.igdb.com/games/kid-dracula--1",
+    "type": "Main Game",
+    "platforms": "famicom, Mobile"
+   },
+   {
+    "igdb_id": 1125,
+    "name": "Kid Dracula",
+    "year": 1993,
+    "url": "https://www.igdb.com/games/kid-dracula",
+    "type": "Remake",
+    "platforms": "Game Boy"
+   }
+  ],
+  "v": 4
+ },
+ "Castlevania III: Dracula's Curse": {
+  "igdb_id": 1119,
+  "name": "Castlevania III: Dracula's Curse",
+  "year": 1990,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/castlevania-iii-dracula-s-curse",
+  "type": "Port",
+  "candidates": [
+   {
+    "igdb_id": 1119,
+    "name": "Castlevania III: Dracula's Curse",
+    "year": 1990,
+    "url": "https://www.igdb.com/games/castlevania-iii-dracula-s-curse",
+    "type": "Port",
+    "platforms": "3DS, Wii, WiiU, NES"
+   },
+   {
+    "igdb_id": 300595,
+    "name": "Castlevania Chronicles III: Dracula's Curse",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/castlevania-chronicles-iii-draculas-curse--1",
+    "type": "Main Game",
+    "platforms": "PC"
+   },
+   {
+    "igdb_id": 342089,
+    "name": "Castlevania III: Dracula's Curse 2020",
+    "year": 2021,
+    "url": "https://www.igdb.com/games/castlevania-iii-draculas-curse-2020",
+    "type": "Mod",
+    "platforms": "Android, PC"
+   }
+  ],
+  "v": 4
  }
 }

@@ -2,12 +2,9 @@
 
 Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID è giusto, scrivilo nella colonna **ID IGDB** di Notion (stesso numero su tutte le righe del gioco).
 
-## Nessun abbinamento (28)
+## Nessun abbinamento (21)
 
-- **BELOW** → — (?), ID None 
 - **Batman: The Telltale Series - The Enemy Within** → — (?), ID None 
-- **Beyond: Due Anime** → — (?), ID None 
-- **Disney Dinosauri** → — (?), ID None 
 - **Disney Paperino Operazione Papero** → — (?), ID None 
 - **Disney/Pixar Monsters & Co. L’Isola dello Spavento** → — (?), ID None 
 - **Draw With Buddies** → — (?), ID None 
@@ -25,15 +22,11 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 - **Mondiali FIFA 2002** → — (?), ID None 
 - **Mr. Square** → — (?), ID None 
 - **Nomi Cose Città** → — (?), ID None 
-- **Only If** → — (?), ID None 
 - **PAKO Lite** → — (?), ID None 
 - **PUSH & POP** → — (?), ID None 
 - **Project Winter 2.0: Cabin Fever** → — (?), ID None 
-- **Red Dead Redemption: Terrore dall’Oltretomba** → — (?), ID None 
-- **Sackboy: una grande avventura** → — (?), ID None 
-- **Sky: Figli della Luce** → — (?), ID None 
 
-## Fiducia bassa (37)
+## Fiducia bassa (39)
 
 - **2 Dreams** → Tower Dream 2 (1998), tipo Main Game, ID 382927 https://www.igdb.com/games/tower-dream-2
     1. Tower Dream 2 (1998), tipo Main Game, piattaforme PS1, ID 382927 https://www.igdb.com/games/tower-dream-2
@@ -44,6 +37,10 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 - **Castlevania Anniversary Collection** → Castlevania Anniversary Collection (2019), tipo Bundle, ID 116138 https://www.igdb.com/games/castlevania-anniversary-collection
     1. Castlevania Anniversary Collection (2019), tipo Bundle, piattaforme PS4, PC, XONE, Switch, ID 116138 https://www.igdb.com/games/castlevania-anniversary-collection
     2. Castlevania: Anniversary Collection - Ultimate Edition (2021), tipo Main Game, piattaforme PS4, Switch, ID 384321 https://www.igdb.com/games/castlevania-anniversary-collection-ultimate-edition
+- **Castlevania III: Dracula's Curse** → Castlevania III: Dracula's Curse (1990), tipo Port, ID 1119 https://www.igdb.com/games/castlevania-iii-dracula-s-curse
+    1. Castlevania III: Dracula's Curse (1990), tipo Port, piattaforme 3DS, Wii, WiiU, NES, ID 1119 https://www.igdb.com/games/castlevania-iii-dracula-s-curse
+    2. Castlevania Chronicles III: Dracula's Curse (2024), tipo Main Game, piattaforme PC, ID 300595 https://www.igdb.com/games/castlevania-chronicles-iii-draculas-curse--1
+    3. Castlevania III: Dracula's Curse 2020 (2021), tipo Mod, piattaforme Android, PC, ID 342089 https://www.igdb.com/games/castlevania-iii-draculas-curse-2020
 - **Castlevania: Dracula X** → Castlevania: Dracula X (1995), tipo Remake, ID 16476 https://www.igdb.com/games/castlevania-dracula-x
     1. Castlevania: Dracula X (1995), tipo Remake, piattaforme ?, SNES, 3DS, WiiU, SFAM, ID 16476 https://www.igdb.com/games/castlevania-dracula-x
     2. Castlevania: Dracula X (2021), tipo Port, piattaforme PS4, PC, XONE, Switch, ID 222418 https://www.igdb.com/games/castlevania-dracula-x--1
@@ -156,6 +153,10 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 - **Subnautica: Below Zero** → Subnautica: Below Zero (2021), tipo Standalone Expansion, ID 107315 https://www.igdb.com/games/subnautica-below-zero
     1. Subnautica: Below Zero (2021), tipo Standalone Expansion, piattaforme Series X|S, PS4, Switch 2, PC, PS5, Mac, XONE, Switch, ID 107315 https://www.igdb.com/games/subnautica-below-zero
     2. Subnautica + Subnautica Below Zero Double Pack (2021), tipo Bundle, piattaforme PS4, PC, PS5, XONE, Switch, ID 143025 https://www.igdb.com/games/subnautica-plus-subnautica-below-zero-double-pack
+- **Super Castlevania IV** → Super Castlevania IV (1991), tipo Remake, ID 1124 https://www.igdb.com/games/super-castlevania-iv
+    1. Super Castlevania IV (1991), tipo Remake, piattaforme SNES, Wii, WiiU, New 3DS, SFAM, ID 1124 https://www.igdb.com/games/super-castlevania-iv
+    2. Super Castlevania IV: Rumble (2025), tipo Mod, piattaforme SNES, ID 377733 https://www.igdb.com/games/super-castlevania-iv-rumble
+    3. Super Castlevania IV: Other Castle (2017), tipo Mod, piattaforme SNES, ID 309603 https://www.igdb.com/games/super-castlevania-iv-other-castle
 - **The Last of Us Complete** → The Last of Us Complete (2025), tipo Bundle, ID 340213 https://www.igdb.com/games/the-last-of-us-complete
     1. The Last of Us Complete (2025), tipo Bundle, piattaforme PS5, ID 340213 https://www.igdb.com/games/the-last-of-us-complete
     2. The Last of Us Complete: Collector's Edition (2025), tipo Main Game, piattaforme PS5, ID 340226 https://www.igdb.com/games/the-last-of-us-complete-collectors-edition
@@ -197,11 +198,34 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 - **Another World** → Another World (None), tipo Main Game, ID 430660 https://www.igdb.com/games/another-world--8
 - **Peak** → Peak (2025), tipo Main Game, ID 349524 https://www.igdb.com/games/peak--1
 
-## Fiducia alta (titoli senza ID in Notion) (6)
+## Fiducia alta (titoli senza ID in Notion) (13)
 
 - **Cart Life** → Cart Life (2010), tipo Main Game, ID 50179 https://www.igdb.com/games/cart-life
     1. Cart Life (2010), tipo Main Game, piattaforme PC, ID 50179 https://www.igdb.com/games/cart-life
     2. Cart Life (?), tipo Expanded Game, piattaforme PC, ID 252496 https://www.igdb.com/games/cart-life--1
+- **Castlevania** → Castlevania (None), tipo Main Game, ID 323636 https://www.igdb.com/games/castlevania--7
+    1. Castlevania (?), tipo Main Game, piattaforme PS3, X360, ID 323636 https://www.igdb.com/games/castlevania--7
+    2. Castlevania (1999), tipo Main Game, piattaforme N64, ID 1130 https://www.igdb.com/games/castlevania--2
+    3. Castlevania (1986), tipo Main Game, piattaforme fds, Arcade, 3DS, Wii, Android, PC, iOS, WiiU, NES, ID 1114 https://www.igdb.com/games/castlevania
+    4. Castlevania: Aria of Sorrow (2003), tipo Main Game, piattaforme WiiU, GBA, ID 1134 https://www.igdb.com/games/castlevania-aria-of-sorrow
+    5. Castlevania II: Simon's Quest (1987), tipo Main Game, piattaforme fds, 3DS, Wii, WiiU, NES, ID 1116 https://www.igdb.com/games/castlevania-ii-simon-s-quest
+- **Castlevania II: Belmont's Revenge** → Castlevania II: Belmont's Revenge (1991), tipo Main Game, ID 1123 https://www.igdb.com/games/castlevania-ii-belmont-s-revenge
+    1. Castlevania II: Belmont's Revenge (1991), tipo Main Game, piattaforme Game Boy, ID 1123 https://www.igdb.com/games/castlevania-ii-belmont-s-revenge
+    2. Castlevania II: Belmont's Revenge (1998), tipo Remaster, piattaforme GBC, Game Boy, ID 280487 https://www.igdb.com/games/castlevania-ii-belmonts-revenge--1
+- **Castlevania II: Simon's Quest** → Castlevania II: Simon's Quest (1987), tipo Main Game, ID 1116 https://www.igdb.com/games/castlevania-ii-simon-s-quest
+    1. Castlevania II: Simon's Quest (1987), tipo Main Game, piattaforme fds, 3DS, Wii, WiiU, NES, ID 1116 https://www.igdb.com/games/castlevania-ii-simon-s-quest
+    2. Castlevania II: Simon's Quest (1989), tipo Port, piattaforme Handheld, ID 198663 https://www.igdb.com/games/castlevania-ii-simons-quest--2
+    3. Castlevania II: Simon's Quest (1988), tipo Port, piattaforme Handheld, ID 198661 https://www.igdb.com/games/castlevania-ii-simons-quest--1
+    4. Castlevania II: Simon's Quest - Rebitten (2020), tipo Main Game, piattaforme PC, ID 217540 https://www.igdb.com/games/castlevania-ii-simons-quest-rebitten
+    5. Castlevania II: Simon's Quest Revamped (2011), tipo Main Game, piattaforme PC, ID 317859 https://www.igdb.com/games/castlevania-ii-simons-quest-revamped
+- **Castlevania: Bloodlines** → Castlevania: Bloodlines (1994), tipo Main Game, ID 1127 https://www.igdb.com/games/castlevania-bloodlines
+    1. Castlevania: Bloodlines (1994), tipo Main Game, piattaforme Genesis/MegaDrive, ID 1127 https://www.igdb.com/games/castlevania-bloodlines
+- **Castlevania: The Adventure** → Castlevania: The Adventure (1989), tipo Main Game, ID 1118 https://www.igdb.com/games/castlevania-the-adventure
+    1. Castlevania: The Adventure (1989), tipo Main Game, piattaforme 3DS, Game Boy, ID 1118 https://www.igdb.com/games/castlevania-the-adventure
+    2. Castlevania: The Adventure (1997), tipo Remaster, piattaforme GBC, Game Boy, ID 280475 https://www.igdb.com/games/castlevania-the-adventure--2
+    3. Castlevania: The Adventure - Masque of Retribution (2024), tipo Main Game, piattaforme PC, ID 330060 https://www.igdb.com/games/castlevania-the-adventure-masque-of-retribution
+    4. Castlevania: The Adventure DX (2023), tipo Mod, piattaforme GBC, ID 280448 https://www.igdb.com/games/castlevania-the-adventure-dx
+    5. Castlevania: The Adventure ReBirth (2009), tipo Remake, piattaforme Wii, ID 1146 https://www.igdb.com/games/castlevania-the-adventure-rebirth
 - **Dead Cells** → Dead Cells (2018), tipo Main Game, ID 26855 https://www.igdb.com/games/dead-cells
     1. Dead Cells (2018), tipo Main Game, piattaforme PS4, Linux, Android, PC, iOS, PS5, Mac, XONE, Switch, ID 26855 https://www.igdb.com/games/dead-cells
     2. Dead Cells+ (2022), tipo Bundle, piattaforme iOS, ID 351296 https://www.igdb.com/games/dead-cells-plus
@@ -214,6 +238,15 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     3. Final Fantasy VII (?), tipo Main Game, piattaforme N64, 64DD, ID 350141 https://www.igdb.com/games/final-fantasy-vii--9
     4. Final Fantasy VII (?), tipo Main Game, piattaforme SFAM, ID 381337 https://www.igdb.com/games/final-fantasy-vii--10
     5. Final Fantasy VII (1997), tipo Expanded Game, piattaforme PS3, PS1, PSP, ID 427 https://www.igdb.com/games/final-fantasy-vii
+- **Heavy Rain** → Heavy Rain (2010), tipo Main Game, ID 493 https://www.igdb.com/games/heavy-rain
+    1. Heavy Rain (2010), tipo Main Game, piattaforme PS3, PS4, PC, ID 493 https://www.igdb.com/games/heavy-rain
+    2. Heavy Rain: The Taxidermist (2010), tipo DLC, piattaforme PS3, ID 14668 https://www.igdb.com/games/heavy-rain-the-taxidermist
+    3. Heavy Rain: Special Edition (2010), tipo Main Game, piattaforme PS3, ID 103386 https://www.igdb.com/games/heavy-rain-special-edition
+    4. Heavy Rain & Beyond: Two Souls - Collection (2016), tipo Bundle, piattaforme PS4, ID 44547 https://www.igdb.com/games/heavy-rain-and-beyond-two-souls-collection
+    5. Heavy Rain: Move Edition (2010), tipo Bundle, piattaforme PS3, ID 144777 https://www.igdb.com/games/heavy-rain-move-edition
+- **Kid Dracula** → Kid Dracula (1990), tipo Main Game, ID 1120 https://www.igdb.com/games/kid-dracula--1
+    1. Kid Dracula (1990), tipo Main Game, piattaforme famicom, Mobile, ID 1120 https://www.igdb.com/games/kid-dracula--1
+    2. Kid Dracula (1993), tipo Remake, piattaforme Game Boy, ID 1125 https://www.igdb.com/games/kid-dracula
 - **Mario Kart Tour** → Mario Kart Tour (2019), tipo Main Game, ID 85663 https://www.igdb.com/games/mario-kart-tour
     1. Mario Kart Tour (2019), tipo Main Game, piattaforme Android, iOS, ID 85663 https://www.igdb.com/games/mario-kart-tour
     2. Mario Kart Tour: Holiday Tour (2019), tipo Season, piattaforme Android, iOS, ID 338478 https://www.igdb.com/games/mario-kart-tour-holiday-tour
@@ -235,8 +268,9 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 
 # ID in Notion da controllare (solo refusi: nome diverso o ID inesistente)
 
-## Gruppo F: il nome su IGDB non assomiglia al titolo in Notion (possibile ID sbagliato o refuso) (6)
+## Gruppo F: il nome su IGDB non assomiglia al titolo in Notion (possibile ID sbagliato o refuso) (10)
 
+- **Beyond: Due Anime**: ID 1342 «Beyond: Two Souls» (2013), tipo Main Game, piattaforme PS3, PS4, PC https://www.igdb.com/games/beyond-two-souls
 - **FIFA 08**: ID 3135 «FIFA Soccer 08» (2007), tipo Main Game, piattaforme PS3, X360 https://www.igdb.com/games/fifa-soccer-08
     gioco principale 1: ID 20678 «FIFA Manager 08» (2007), piattaforme PC https://www.igdb.com/games/fifa-manager-08
 - **FIFA 09**: ID 3134 «FIFA Soccer 09» (2008), tipo Main Game, piattaforme PS3, X360 https://www.igdb.com/games/fifa-soccer-09
@@ -247,8 +281,11 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     gioco principale 1: ID 20686 «FIFA Manager 13» (2012), piattaforme PC https://www.igdb.com/games/fifa-manager-13
 - **Harry Potter e la Pietra Filosofale**: ID 341 «Harry Potter and the Sorcerer's Stone» (2001), tipo Main Game, piattaforme PS1 https://www.igdb.com/games/harry-potter-and-the-sorcerer-s-stone
 - **LEGO Star Wars: La Saga Completa**: ID 2682 «LEGO Star Wars: The Complete Saga» (2007), tipo Main Game, piattaforme PS3, Wii, Android, PC, iOS, Mac, X360 https://www.igdb.com/games/lego-star-wars-the-complete-saga
+- **Red Dead Redemption: Terrore dall’Oltretomba**: ID 3735 «Red Dead Redemption: Undead Nightmare» (2010), tipo Standalone Expansion, piattaforme PS3, X360 https://www.igdb.com/games/red-dead-redemption-undead-nightmare
+- **Sackboy: una grande avventura**: ID 134585 «Sackboy: A Big Adventure» (2020), tipo Main Game, piattaforme PS4, PC, PS5 https://www.igdb.com/games/sackboy-a-big-adventure
+- **Sky: Figli della Luce**: ID 65503 «Sky: Children of the Light» (2019), tipo Main Game, piattaforme PS4, Android, PC, iOS, Switch https://www.igdb.com/games/sky-children-of-the-light
 
 ## Gruppo G: ID non trovato su IGDB (refuso?) (0)
 
 
-Riepilogo: alta 6, media 2, bassa 37, nessuna 28, da Notion 435.
+Riepilogo: alta 13, media 2, bassa 39, nessuna 21, da Notion 442.
