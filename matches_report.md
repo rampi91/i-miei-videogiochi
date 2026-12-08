@@ -2,11 +2,10 @@
 
 Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID è giusto, scrivilo nella colonna **ID IGDB** di Notion (stesso numero su tutte le righe del gioco).
 
-## Nessun abbinamento (21)
+## Nessun abbinamento (20)
 
 - **Batman: The Telltale Series - The Enemy Within** → — (?), ID None 
 - **Disney Paperino Operazione Papero** → — (?), ID None 
-- **Disney/Pixar Monsters & Co. L’Isola dello Spavento** → — (?), ID None 
 - **Draw With Buddies** → — (?), ID None 
 - **Dreamcage Escape: Two Towers** → — (?), ID None 
 - **EA SPORTS FC Mobile** → — (?), ID None 
@@ -26,7 +25,7 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 - **PUSH & POP** → — (?), ID None 
 - **Project Winter 2.0: Cabin Fever** → — (?), ID None 
 
-## Fiducia bassa (39)
+## Fiducia bassa (40)
 
 - **2 Dreams** → Tower Dream 2 (1998), tipo Main Game, ID 382927 https://www.igdb.com/games/tower-dream-2
     1. Tower Dream 2 (1998), tipo Main Game, piattaforme PS1, ID 382927 https://www.igdb.com/games/tower-dream-2
@@ -46,6 +45,8 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     2. Castlevania: Dracula X (2021), tipo Port, piattaforme PS4, PC, XONE, Switch, ID 222418 https://www.igdb.com/games/castlevania-dracula-x--1
     3. Castlevania: The Dracula X Chronicles (2007), tipo Remake, piattaforme PSP, ID 21888 https://www.igdb.com/games/castlevania-the-dracula-x-chronicles
     4. Akumajou Dracula X: Gekka no Yasoukyoku (1998), tipo Expanded Game, piattaforme Saturn, ID 45508 https://www.igdb.com/games/akumajou-dracula-x-gekka-no-yasoukyoku
+- **Disney/Pixar Monsters & Co. L’Isola dello Spavento** → Monsters, Inc. Scream Team (2001), tipo Main Game, ID 6514 https://www.igdb.com/games/monsters-inc-scream-team
+    1. Monsters, Inc. Scream Team (2001), tipo Main Game, piattaforme PS3, PC, PS1, PSP, PS2, ID 6514 https://www.igdb.com/games/monsters-inc-scream-team
 - **Escape Machine City** → Escape Machine City: Airborne (2021), tipo Main Game, ID 144824 https://www.igdb.com/games/escape-machine-city-airborne
     1. Escape Machine City: Airborne (2021), tipo Main Game, piattaforme Android, PC, ID 144824 https://www.igdb.com/games/escape-machine-city-airborne
 - **FIFA 2001** → FIFA 2001: Major League Soccer (2000), tipo Main Game, ID 698 https://www.igdb.com/games/fifa-2001-major-league-soccer
@@ -288,4 +289,4 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 ## Gruppo G: ID non trovato su IGDB (refuso?) (0)
 
 
-Riepilogo: alta 13, media 2, bassa 39, nessuna 21, da Notion 442.
+Riepilogo: alta 13, media 2, bassa 40, nessuna 20, da Notion 442.

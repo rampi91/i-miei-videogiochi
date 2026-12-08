@@ -2954,8 +2954,23 @@
   "v": 4
  },
  "Disney/Pixar Monsters & Co. L’Isola dello Spavento": {
-  "igdb_id": null,
-  "confidence": "nessuna"
+  "igdb_id": 6514,
+  "name": "Monsters, Inc. Scream Team",
+  "year": 2001,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/monsters-inc-scream-team",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 6514,
+    "name": "Monsters, Inc. Scream Team",
+    "year": 2001,
+    "url": "https://www.igdb.com/games/monsters-inc-scream-team",
+    "type": "Main Game",
+    "platforms": "PS3, PC, PS1, PSP, PS2"
+   }
+  ],
+  "v": 4
  },
  "Disney Paperino Operazione Papero": {
   "igdb_id": null,
