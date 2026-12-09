@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:17:12+00:00",
+ "updated": "2026-12-09T05:45:36+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -2464,11 +2464,11 @@
      "2K Australia"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mli.jpg",
-    "rating": 86.67670938797399,
-    "rating_count": 3256,
+    "rating": 86.67652898649237,
+    "rating_count": 3258,
     "critic_rating": 92.625,
     "critic_count": 8,
-    "total_rating": 89.65085469398699
+    "total_rating": 89.65076449324619
    },
    "rows": [
     {
@@ -5116,7 +5116,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc64f.jpg",
     "rating": 85.16389575616299,
-    "rating_count": 52,
+    "rating_count": 53,
     "critic_rating": 88.2,
     "critic_count": 5,
     "total_rating": 86.6819478780815
@@ -13189,11 +13189,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.54513075908687,
-    "rating_count": 6084,
+    "rating": 89.54452502024398,
+    "rating_count": 6087,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.84153089678482
+    "total_rating": 88.84122802736337
    },
    "rows": [
     {
@@ -13287,11 +13287,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 96.16560829139058,
-    "rating_count": 372,
+    "rating": 96.17094663523241,
+    "rating_count": 378,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 96.41613747902863
+    "total_rating": 96.41880665094953
    },
    "rows": [
     {
@@ -14607,11 +14607,11 @@
      "Avalanche Software"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaav6.jpg",
-    "rating": 78.54059307320614,
-    "rating_count": 712,
+    "rating": 78.54038287149977,
+    "rating_count": 713,
     "critic_rating": 84.88888888888889,
     "critic_count": 9,
-    "total_rating": 81.71474098104751
+    "total_rating": 81.71463588019432
    },
    "rows": [
     {
@@ -17038,7 +17038,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4aqi.jpg",
     "rating": 78.47831777647028,
-    "rating_count": 481,
+    "rating_count": 482,
     "critic_rating": 73.72727272727273,
     "critic_count": 11,
     "total_rating": 76.1027952518715
@@ -19231,11 +19231,11 @@
      "Insomniac Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.jpg",
-    "rating": 87.08690783305664,
-    "rating_count": 2212,
+    "rating": 87.08675177730244,
+    "rating_count": 2213,
     "critic_rating": 89.6875,
     "critic_count": 16,
-    "total_rating": 88.38720391652832
+    "total_rating": 88.38712588865121
    },
    "rows": [
     {
@@ -19549,11 +19549,11 @@
      "BioWare Edmonton"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x7o.jpg",
-    "rating": 86.15857265683182,
-    "rating_count": 2568,
+    "rating": 86.15851282875394,
+    "rating_count": 2569,
     "critic_rating": 88.5,
     "critic_count": 4,
-    "total_rating": 87.32928632841592
+    "total_rating": 87.32925641437697
    },
    "rows": [
     {
@@ -19612,11 +19612,11 @@
      "BioWare Edmonton"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20ac.jpg",
-    "rating": 91.19263035434885,
-    "rating_count": 2804,
+    "rating": 91.19225699107245,
+    "rating_count": 2805,
     "critic_rating": 95.6,
     "critic_count": 9,
-    "total_rating": 93.39631517717442
+    "total_rating": 93.39612849553623
    },
    "rows": [
     {
@@ -25386,11 +25386,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.32204976360839,
-    "rating_count": 3974,
+    "rating": 93.32201280670033,
+    "rating_count": 3976,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.69043664651008
+    "total_rating": 93.69041816805606
    },
    "rows": [
     {
@@ -26247,11 +26247,11 @@
      "Freejam Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctqp.jpg",
-    "rating": 67.39785783852817,
-    "rating_count": 38,
+    "rating": 67.41365694725877,
+    "rating_count": 39,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 67.39785783852817
+    "total_rating": 67.41365694725877
    },
    "rows": [
     {
@@ -28229,7 +28229,9 @@
     "name": "Stealth Inc: A Clone in the Dark",
     "url": "https://www.igdb.com/games/stealth-inc-a-clone-in-the-dark",
     "year": 2013,
-    "developers": [],
+    "developers": [
+     "Curve Studios"
+    ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2h0a.jpg",
     "rating": 72.25520183245662,
     "rating_count": 9,
@@ -30144,11 +30146,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
-    "rating": 92.85554537087154,
-    "rating_count": 3661,
+    "rating": 92.85547329985887,
+    "rating_count": 3663,
     "critic_rating": 91.53846153846153,
     "critic_count": 13,
-    "total_rating": 92.19700345466654
+    "total_rating": 92.1969674191602
    },
    "rows": [
     {
@@ -30368,11 +30370,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ziw.jpg",
-    "rating": 90.39191347080171,
-    "rating_count": 1851,
+    "rating": 90.39135155035702,
+    "rating_count": 1852,
     "critic_rating": 95.18181818181819,
     "critic_count": 11,
-    "total_rating": 92.78686582630995
+    "total_rating": 92.7865848660876
    },
    "rows": [
     {
@@ -33069,11 +33071,11 @@
      "Sad Owl Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaev1.jpg",
-    "rating": 78.85281297200305,
-    "rating_count": 112,
+    "rating": 78.85323622621219,
+    "rating_count": 113,
     "critic_rating": 89.0,
     "critic_count": 3,
-    "total_rating": 83.92640648600153
+    "total_rating": 83.92661811310609
    },
    "rows": [
     {
