@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:45:36+00:00",
+ "updated": "2026-12-10T05:53:37+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -2983,7 +2983,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20r3.jpg",
     "rating": 76.21397430571977,
-    "rating_count": 599,
+    "rating_count": 600,
     "critic_rating": 81.0,
     "critic_count": 14,
     "total_rating": 78.60698715285989
@@ -6226,7 +6226,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaih8.jpg",
     "rating": 83.507368660459,
-    "rating_count": 1690,
+    "rating_count": 1691,
     "critic_rating": 75.23809523809524,
     "critic_count": 21,
     "total_rating": 79.37273194927712
@@ -10979,7 +10979,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2xx4.jpg",
     "rating": 70.01773017246022,
-    "rating_count": 69,
+    "rating_count": 70,
     "critic_rating": 40.0,
     "critic_count": 1,
     "total_rating": 55.00886508623011
@@ -13287,11 +13287,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 96.17094663523241,
-    "rating_count": 378,
+    "rating": 94.36949844605306,
+    "rating_count": 382,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 96.41880665094953
+    "total_rating": 95.51808255635987
    },
    "rows": [
     {
@@ -13442,11 +13442,11 @@
      "Nomada Studio"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qv5.jpg",
-    "rating": 80.93662400525709,
-    "rating_count": 573,
+    "rating": 80.93699081643477,
+    "rating_count": 574,
     "critic_rating": 81.25,
     "critic_count": 12,
-    "total_rating": 81.09331200262855
+    "total_rating": 81.0934954082174
    },
    "rows": [
     {
@@ -13728,11 +13728,11 @@
      "Drinkbox Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob232.jpg",
-    "rating": 80.85863347717117,
-    "rating_count": 94,
+    "rating": 80.85689086154021,
+    "rating_count": 95,
     "critic_rating": 84.0,
     "critic_count": 13,
-    "total_rating": 82.42931673858558
+    "total_rating": 82.4284454307701
    },
    "rows": [
     {
@@ -18405,11 +18405,11 @@
      "Tarsier Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa17l.jpg",
-    "rating": 81.828650234904,
-    "rating_count": 339,
+    "rating": 81.82900495952475,
+    "rating_count": 340,
     "critic_rating": 82.23076923076923,
     "critic_count": 13,
-    "total_rating": 82.02970973283661
+    "total_rating": 82.02988709514699
    },
    "rows": [
     {
@@ -20486,11 +20486,11 @@
      "Beethoven & Dinosaur"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2wi.jpg",
-    "rating": 75.0565359295515,
+    "rating": 75.00716501401014,
     "rating_count": 68,
     "critic_rating": 74.0,
     "critic_count": 1,
-    "total_rating": 74.52826796477575
+    "total_rating": 74.50358250700506
    },
    "rows": [
     {
@@ -25321,11 +25321,11 @@
      "Rockstar San Diego"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lcv.jpg",
-    "rating": 89.0613563929414,
-    "rating_count": 2599,
+    "rating": 89.06140911800699,
+    "rating_count": 2600,
     "critic_rating": 91.8,
     "critic_count": 8,
-    "total_rating": 90.4306781964707
+    "total_rating": 90.43070455900349
    },
    "rows": [
     {
@@ -25386,11 +25386,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.32201280670033,
-    "rating_count": 3976,
+    "rating": 93.32186468109846,
+    "rating_count": 3977,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.69041816805606
+    "total_rating": 93.69034410525512
    },
    "rows": [
     {
@@ -26182,7 +26182,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co77x7.jpg",
     "rating": 73.86546621439831,
-    "rating_count": 147,
+    "rating_count": 148,
     "critic_rating": 83.0,
     "critic_count": 8,
     "total_rating": 78.43273310719916
@@ -28993,11 +28993,11 @@
      "Nintendo Entertainment Analysis & Development"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8lo8.jpg",
-    "rating": 91.68771318105655,
-    "rating_count": 2072,
+    "rating": 91.68766863999778,
+    "rating_count": 2073,
     "critic_rating": 100.0,
     "critic_count": 1,
-    "total_rating": 95.84385659052828
+    "total_rating": 95.84383431999889
    },
    "rows": [
     {
@@ -30746,11 +30746,11 @@
      "MoonHood"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8hm.jpg",
-    "rating": 84.04386255829786,
-    "rating_count": 27,
+    "rating": 84.04866719007096,
+    "rating_count": 28,
     "critic_rating": 90.0,
     "critic_count": 1,
-    "total_rating": 87.02193127914893
+    "total_rating": 87.02433359503547
    },
    "rows": [
     {
@@ -32749,11 +32749,11 @@
      "Indoor Astronaut"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2jx0.jpg",
-    "rating": 70.89564557061176,
+    "rating": 70.89587038313584,
     "rating_count": 41,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 70.89564557061176
+    "total_rating": 70.89587038313584
    },
    "rows": [
     {
@@ -33518,7 +33518,7 @@
     "developers": [
      "Media.Vision"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1war.jpg",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwx6.jpg",
     "rating": 80.05861129093128,
     "rating_count": 34,
     "critic_rating": 80.0,
