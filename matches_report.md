@@ -2,9 +2,11 @@
 
 Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID è giusto, scrivilo nella colonna **ID IGDB** di Notion (stesso numero su tutte le righe del gioco).
 
-## Nessun abbinamento (20)
+## Nessun abbinamento (22)
 
 - **Batman: The Telltale Series - The Enemy Within** → — (?), ID None 
+- **Collezione Heavy Rain & Beyond: Due Anime** → — (?), ID None 
+- **Dead Island Series Bundle** → — (?), ID None 
 - **Disney Paperino Operazione Papero** → — (?), ID None 
 - **Draw With Buddies** → — (?), ID None 
 - **Dreamcage Escape: Two Towers** → — (?), ID None 
@@ -25,7 +27,7 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 - **PUSH & POP** → — (?), ID None 
 - **Project Winter 2.0: Cabin Fever** → — (?), ID None 
 
-## Fiducia bassa (40)
+## Fiducia bassa (41)
 
 - **2 Dreams** → Tower Dream 2 (1998), tipo Main Game, ID 382927 https://www.igdb.com/games/tower-dream-2
     1. Tower Dream 2 (1998), tipo Main Game, piattaforme PS1, ID 382927 https://www.igdb.com/games/tower-dream-2
@@ -45,6 +47,9 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     2. Castlevania: Dracula X (2021), tipo Port, piattaforme PS4, PC, XONE, Switch, ID 222418 https://www.igdb.com/games/castlevania-dracula-x--1
     3. Castlevania: The Dracula X Chronicles (2007), tipo Remake, piattaforme PSP, ID 21888 https://www.igdb.com/games/castlevania-the-dracula-x-chronicles
     4. Akumajou Dracula X: Gekka no Yasoukyoku (1998), tipo Expanded Game, piattaforme Saturn, ID 45508 https://www.igdb.com/games/akumajou-dracula-x-gekka-no-yasoukyoku
+- **Cuphead & The Delicious Last Course** → Cuphead & The Delicious Last Course (2022), tipo Bundle, ID 210917 https://www.igdb.com/games/cuphead-and-the-delicious-last-course
+    1. Cuphead & The Delicious Last Course (2022), tipo Bundle, piattaforme PS4, PC, XONE, Switch, ID 210917 https://www.igdb.com/games/cuphead-and-the-delicious-last-course
+    2. Cuphead: The Delicious Last Course (2022), tipo DLC, piattaforme PS4, PC, Mac, XONE, Switch, ID 103287 https://www.igdb.com/games/cuphead-the-delicious-last-course
 - **Disney/Pixar Monsters & Co. L’Isola dello Spavento** → Monsters, Inc. Scream Team (2001), tipo Main Game, ID 6514 https://www.igdb.com/games/monsters-inc-scream-team
     1. Monsters, Inc. Scream Team (2001), tipo Main Game, piattaforme PS3, PC, PS1, PSP, PS2, ID 6514 https://www.igdb.com/games/monsters-inc-scream-team
 - **Escape Machine City** → Escape Machine City: Airborne (2021), tipo Main Game, ID 144824 https://www.igdb.com/games/escape-machine-city-airborne
@@ -199,7 +204,7 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 - **Another World** → Another World (None), tipo Main Game, ID 430660 https://www.igdb.com/games/another-world--8
 - **Peak** → Peak (2025), tipo Main Game, ID 349524 https://www.igdb.com/games/peak--1
 
-## Fiducia alta (titoli senza ID in Notion) (13)
+## Fiducia alta (titoli senza ID in Notion) (14)
 
 - **Cart Life** → Cart Life (2010), tipo Main Game, ID 50179 https://www.igdb.com/games/cart-life
     1. Cart Life (2010), tipo Main Game, piattaforme PC, ID 50179 https://www.igdb.com/games/cart-life
@@ -227,6 +232,12 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     3. Castlevania: The Adventure - Masque of Retribution (2024), tipo Main Game, piattaforme PC, ID 330060 https://www.igdb.com/games/castlevania-the-adventure-masque-of-retribution
     4. Castlevania: The Adventure DX (2023), tipo Mod, piattaforme GBC, ID 280448 https://www.igdb.com/games/castlevania-the-adventure-dx
     5. Castlevania: The Adventure ReBirth (2009), tipo Remake, piattaforme Wii, ID 1146 https://www.igdb.com/games/castlevania-the-adventure-rebirth
+- **Cuphead** → Cuphead (2017), tipo Main Game, ID 9061 https://www.igdb.com/games/cuphead
+    1. Cuphead (2017), tipo Main Game, piattaforme PS4, PC, Mac, XONE, Switch, ID 9061 https://www.igdb.com/games/cuphead
+    2. Cuphead (2019), tipo Port, piattaforme Linux, ID 237497 https://www.igdb.com/games/cuphead--1
+    3. Untitled Cuphead Sequel (?), tipo Main Game, piattaforme ?, ID 404675 https://www.igdb.com/games/untitled-cuphead-sequel
+    4. Mighty Cuphead Adventure (?), tipo Main Game, piattaforme Series X|S, Switch 2, PS5, SMS, ID 404676 https://www.igdb.com/games/mighty-cuphead-adventure
+    5. Cuphead Brothers in Arms (?), tipo Main Game, piattaforme ?, ID 177642 https://www.igdb.com/games/cuphead-brothers-in-arms
 - **Dead Cells** → Dead Cells (2018), tipo Main Game, ID 26855 https://www.igdb.com/games/dead-cells
     1. Dead Cells (2018), tipo Main Game, piattaforme PS4, Linux, Android, PC, iOS, PS5, Mac, XONE, Switch, ID 26855 https://www.igdb.com/games/dead-cells
     2. Dead Cells+ (2022), tipo Bundle, piattaforme iOS, ID 351296 https://www.igdb.com/games/dead-cells-plus
@@ -289,4 +300,4 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 ## Gruppo G: ID non trovato su IGDB (refuso?) (0)
 
 
-Riepilogo: alta 13, media 2, bassa 40, nessuna 20, da Notion 442.
+Riepilogo: alta 14, media 2, bassa 41, nessuna 22, da Notion 443.

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:53:37+00:00",
+ "updated": "2026-12-11T05:51:54+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -48,7 +48,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -102,14 +102,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 8,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -141,7 +141,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -202,7 +202,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -233,7 +233,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -297,7 +297,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -359,7 +359,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -422,7 +422,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Bloccato",
      "Ricerca": null,
      "Edizione": [
@@ -476,7 +476,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 85,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 20,
      "Piattaforma": [
       "PS4",
@@ -484,7 +484,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -548,7 +548,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -612,7 +612,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [],
@@ -675,7 +675,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [],
@@ -732,7 +732,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -797,7 +797,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -861,7 +861,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -925,7 +925,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -990,7 +990,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -1054,7 +1054,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -1116,7 +1116,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -1184,7 +1184,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -1246,7 +1246,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -1312,7 +1312,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -1371,14 +1371,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 60,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -1400,14 +1400,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 40,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -1431,7 +1431,7 @@
     "Terza persona"
    ],
    "Ambientazione": "PlayStation / robot / spazio",
-   "Saga": null,
+   "Saga": "ASTRO BOT",
    "Anno": null,
    "ID IGDB": 303811,
    "igdb_id": 303811,
@@ -1457,7 +1457,36 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2026-12-22",
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 25,
+     "Selezione": null,
+     "Prezzo di listino": 80,
+     "Piattaforma": [
+      "PS5"
+     ],
+     "Note": null,
+     "Dispositivo": [],
+     "Lista dei desideri": "Da valutare",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Digital Deluxe"
+     ],
+     "Prezzo scontato": 60,
+     "Più versioni": true,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    },
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
+     "Fine dello sconto": "2026-12-15",
      "Copertina": null,
      "Critica": null,
      "Sconto": 28.571428571429,
@@ -1468,14 +1497,14 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
       "Standard"
      ],
      "Prezzo scontato": 50,
-     "Più versioni": false,
+     "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
      "Tipo": []
@@ -1531,7 +1560,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -1596,7 +1625,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
@@ -1660,7 +1689,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -1724,7 +1753,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Bloccato",
      "Ricerca": null,
      "Edizione": [
@@ -1778,7 +1807,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS3"
@@ -1787,7 +1816,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [],
@@ -1841,14 +1870,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 15,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -1880,7 +1909,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -1944,7 +1973,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -2007,7 +2036,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -2036,7 +2065,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -2086,7 +2115,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -2115,7 +2144,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -2179,7 +2208,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -2234,14 +2263,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 72,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 25,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -2304,7 +2333,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -2328,7 +2357,7 @@
     "Terza persona"
    ],
    "Ambientazione": "Thriller / soprannaturale / CIA",
-   "Saga": null,
+   "Saga": "Beyond",
    "Anno": null,
    "ID IGDB": 1342,
    "igdb_id": 1342,
@@ -2342,7 +2371,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8r4w.jpg",
     "rating": 72.77187177852458,
-    "rating_count": 783,
+    "rating_count": 784,
     "critic_rating": 66.33333333333333,
     "critic_count": 15,
     "total_rating": 69.55260255592896
@@ -2354,7 +2383,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-15",
+     "Fine dello sconto": "2026-12-22",
      "Copertina": null,
      "Critica": null,
      "Sconto": 60,
@@ -2365,14 +2394,14 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
       "Standard"
      ],
      "Prezzo scontato": 12,
-     "Più versioni": false,
+     "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
      "Tipo": []
@@ -2425,7 +2454,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -2464,11 +2493,11 @@
      "2K Australia"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mli.jpg",
-    "rating": 86.67652898649237,
-    "rating_count": 3258,
+    "rating": 86.67569943221771,
+    "rating_count": 3259,
     "critic_rating": 92.625,
     "critic_count": 8,
-    "total_rating": 89.65076449324619
+    "total_rating": 89.65034971610885
    },
    "rows": [
     {
@@ -2490,7 +2519,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -2558,7 +2587,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -2624,7 +2653,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -2685,7 +2714,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -2748,7 +2777,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -2811,7 +2840,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -2876,7 +2905,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -2942,7 +2971,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -3009,7 +3038,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -3076,7 +3105,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -3128,14 +3157,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
@@ -3197,7 +3226,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -3264,7 +3293,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -3328,7 +3357,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -3390,7 +3419,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -3458,7 +3487,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -3522,7 +3551,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -3585,7 +3614,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -3645,7 +3674,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -3709,7 +3738,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -3775,7 +3804,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -3834,7 +3863,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -3895,7 +3924,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -3959,7 +3988,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -4023,7 +4052,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [],
@@ -4085,7 +4114,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -4149,7 +4178,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -4213,7 +4242,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -4278,7 +4307,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -4342,7 +4371,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -4406,7 +4435,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -4470,7 +4499,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -4507,11 +4536,11 @@
      "Extremely OK Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9dh.jpg",
-    "rating": 86.71015893926267,
-    "rating_count": 1494,
+    "rating": 86.7097769236473,
+    "rating_count": 1495,
     "critic_rating": 91.3,
     "critic_count": 10,
-    "total_rating": 89.00507946963134
+    "total_rating": 89.00488846182364
    },
    "rows": [
     {
@@ -4524,14 +4553,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 75,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 20,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -4563,7 +4592,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -4626,7 +4655,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -4693,7 +4722,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -4757,7 +4786,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -4822,7 +4851,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -4886,7 +4915,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -4941,7 +4970,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 60,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 25,
      "Piattaforma": [
       "PS4",
@@ -4949,7 +4978,7 @@
      ],
      "Note": "Consigliato da Carre",
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -4957,6 +4986,50 @@
      ],
      "Prezzo scontato": 10,
      "Più versioni": false,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    }
+   ]
+  },
+  {
+   "title": "Collezione Heavy Rain & Beyond: Due Anime",
+   "Genere": null,
+   "Caratteristiche": null,
+   "Prospettiva": null,
+   "Ambientazione": null,
+   "Saga": "Heavy Rain,Beyond",
+   "Anno": null,
+   "ID IGDB": null,
+   "igdb_id": null,
+   "igdb_match": "nessuna",
+   "igdb": null,
+   "rows": [
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
+     "Fine dello sconto": null,
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 0,
+     "Selezione": null,
+     "Prezzo di listino": 40,
+     "Piattaforma": [
+      "PS4"
+     ],
+     "Note": null,
+     "Dispositivo": [],
+     "Lista dei desideri": "Da valutare",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Bundle"
+     ],
+     "Prezzo scontato": 40,
+     "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
      "Tipo": []
@@ -5012,7 +5085,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -5078,7 +5151,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -5128,18 +5201,18 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2026-12-15",
      "Copertina": null,
      "Critica": null,
      "Sconto": 20,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 70,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -5161,14 +5234,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 20,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 60,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -5231,7 +5304,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -5294,7 +5367,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -5357,7 +5430,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -5412,7 +5485,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS1",
@@ -5422,7 +5495,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -5481,7 +5554,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -5545,7 +5618,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -5609,7 +5682,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -5673,7 +5746,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -5737,7 +5810,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -5776,7 +5849,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4t5z.jpg",
     "rating": 63.99776580629527,
-    "rating_count": 57,
+    "rating_count": 58,
     "critic_rating": null,
     "critic_count": null,
     "total_rating": 63.99776580629527
@@ -5801,7 +5874,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -5865,7 +5938,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -5929,7 +6002,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -5993,7 +6066,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -6057,7 +6130,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -6121,7 +6194,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -6176,16 +6249,16 @@
      "Fine dello sconto": "2026-11-05",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 70.833333333333,
+     "Sconto": 72,
      "Selezione": null,
-     "Prezzo di listino": 24,
+     "Prezzo di listino": 25,
      "Piattaforma": [
       "PS4",
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -6193,6 +6266,120 @@
      ],
      "Prezzo scontato": 7,
      "Più versioni": false,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    }
+   ]
+  },
+  {
+   "title": "Cuphead",
+   "Genere": null,
+   "Caratteristiche": null,
+   "Prospettiva": null,
+   "Ambientazione": null,
+   "Saga": "Cuphead",
+   "Anno": null,
+   "ID IGDB": null,
+   "igdb_id": 9061,
+   "igdb_match": "alta",
+   "igdb": {
+    "name": "Cuphead",
+    "url": "https://www.igdb.com/games/cuphead",
+    "year": 2017,
+    "developers": [
+     "Studio MDHR"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co62ao.jpg",
+    "rating": 84.78163632371087,
+    "rating_count": 940,
+    "critic_rating": 86.88235294117646,
+    "critic_count": 17,
+    "total_rating": 85.83199463244367
+   },
+   "rows": [
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
+     "Fine dello sconto": null,
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 0,
+     "Selezione": null,
+     "Prezzo di listino": 20,
+     "Piattaforma": [
+      "PS4"
+     ],
+     "Note": null,
+     "Dispositivo": [],
+     "Lista dei desideri": "Da valutare",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Standard"
+     ],
+     "Prezzo scontato": 20,
+     "Più versioni": true,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    }
+   ]
+  },
+  {
+   "title": "Cuphead & The Delicious Last Course",
+   "Genere": null,
+   "Caratteristiche": null,
+   "Prospettiva": null,
+   "Ambientazione": null,
+   "Saga": "Cuphead",
+   "Anno": null,
+   "ID IGDB": null,
+   "igdb_id": 210917,
+   "igdb_match": "bassa",
+   "igdb": {
+    "name": "Cuphead & The Delicious Last Course",
+    "url": "https://www.igdb.com/games/cuphead-and-the-delicious-last-course",
+    "year": 2022,
+    "developers": [
+     "Studio MDHR"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9kwv.jpg",
+    "rating": 86.23672739600659,
+    "rating_count": 11,
+    "critic_rating": null,
+    "critic_count": null,
+    "total_rating": 86.23672739600659
+   },
+   "rows": [
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
+     "Fine dello sconto": "2026-12-22",
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 29.62962962963,
+     "Selezione": null,
+     "Prezzo di listino": 27,
+     "Piattaforma": [
+      "PS4"
+     ],
+     "Note": null,
+     "Dispositivo": [],
+     "Lista dei desideri": "Da valutare",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Bundle"
+     ],
+     "Prezzo scontato": 19,
+     "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
      "Tipo": []
@@ -6252,7 +6439,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -6317,7 +6504,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -6382,7 +6569,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -6446,7 +6633,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -6510,7 +6697,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -6573,7 +6760,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -6637,7 +6824,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -6699,7 +6886,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -6748,6 +6935,37 @@
    "rows": [
     {
      "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
+     "Fine dello sconto": null,
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 0,
+     "Selezione": null,
+     "Prezzo di listino": 50,
+     "Piattaforma": [
+      "PS5"
+     ],
+     "Note": null,
+     "Dispositivo": [],
+     "Lista dei desideri": "Da valutare",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Standard"
+     ],
+     "Prezzo scontato": 50,
+     "Più versioni": true,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": [
+      "Demo"
+     ]
+    },
+    {
+     "Libreria": [
       "Epic Games"
      ],
      "Durata": null,
@@ -6766,7 +6984,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -6832,7 +7050,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -6840,6 +7058,51 @@
      ],
      "Prezzo scontato": null,
      "Più versioni": false,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    }
+   ]
+  },
+  {
+   "title": "Dead Island Series Bundle",
+   "Genere": null,
+   "Caratteristiche": null,
+   "Prospettiva": null,
+   "Ambientazione": null,
+   "Saga": "Dead Island",
+   "Anno": null,
+   "ID IGDB": null,
+   "igdb_id": null,
+   "igdb_match": "nessuna",
+   "igdb": null,
+   "rows": [
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
+     "Fine dello sconto": "2026-12-22",
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 90,
+     "Selezione": null,
+     "Prezzo di listino": 90,
+     "Piattaforma": [
+      "PS4",
+      "PS5"
+     ],
+     "Note": "Dead Island Definitive Edition (PS4), Dead Island: Riptide Definitive Edition (PS4), Dead Island 2 Ultimate Edition (PS5)",
+     "Dispositivo": [],
+     "Lista dei desideri": "Da valutare",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Bundle"
+     ],
+     "Prezzo scontato": 9,
+     "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
      "Tipo": []
@@ -6896,7 +7159,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -6953,14 +7216,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 90,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 60,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -6978,18 +7241,18 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-15",
+     "Fine dello sconto": "2026-12-22",
      "Copertina": null,
      "Critica": null,
      "Sconto": 60,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 50,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -7011,14 +7274,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 60,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 50,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -7071,18 +7334,18 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-15",
+     "Fine dello sconto": "2026-12-22",
      "Copertina": null,
      "Critica": null,
      "Sconto": 33.333333333333,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 90,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -7100,18 +7363,18 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2026-12-15",
      "Copertina": null,
      "Critica": null,
      "Sconto": 37.5,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 80,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -7177,7 +7440,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -7235,14 +7498,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
@@ -7313,7 +7576,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -7377,7 +7640,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -7439,7 +7702,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -7470,7 +7733,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -7534,7 +7797,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -7584,7 +7847,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -7649,7 +7912,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -7715,7 +7978,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -7778,7 +8041,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -7842,7 +8105,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -7905,7 +8168,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -7968,7 +8231,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -8029,7 +8292,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -8093,7 +8356,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -8155,7 +8418,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -8220,7 +8483,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -8271,7 +8534,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -8335,7 +8598,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -8386,7 +8649,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -8441,7 +8704,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 58.974358974359,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 39,
      "Piattaforma": [
       "PS4",
@@ -8449,7 +8712,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -8467,11 +8730,11 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-15",
+     "Fine dello sconto": "2026-12-22",
      "Copertina": null,
      "Critica": null,
      "Sconto": 59.259259259259,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 27,
      "Piattaforma": [
       "PS4",
@@ -8479,7 +8742,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -8501,7 +8764,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 60,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 25,
      "Piattaforma": [
       "PS4",
@@ -8511,7 +8774,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Bloccato",
      "Ricerca": null,
      "Edizione": [
@@ -8575,7 +8838,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -8626,7 +8889,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -8681,14 +8944,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 75,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 20,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -8748,7 +9011,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -8799,7 +9062,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -8861,7 +9124,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -8925,7 +9188,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -8988,7 +9251,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -9050,7 +9313,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -9114,7 +9377,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -9146,7 +9409,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Bloccato",
      "Ricerca": null,
      "Edizione": [
@@ -9209,7 +9472,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -9261,7 +9524,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -9328,7 +9591,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -9394,7 +9657,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -9458,7 +9721,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -9497,11 +9760,11 @@
      "Ubisoft Montreal"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vpo.jpg",
-    "rating": 72.23490573682574,
-    "rating_count": 572,
+    "rating": 72.2348353639203,
+    "rating_count": 573,
     "critic_rating": 57.66666666666666,
     "critic_count": 6,
-    "total_rating": 64.9507862017462
+    "total_rating": 64.95075101529348
    },
    "rows": [
     {
@@ -9523,7 +9786,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -9588,7 +9851,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -9653,7 +9916,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -9721,7 +9984,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -9787,7 +10050,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -9851,7 +10114,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -9915,7 +10178,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -9979,7 +10242,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -10043,7 +10306,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -10107,7 +10370,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -10168,7 +10431,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -10232,7 +10495,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -10288,7 +10551,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS3",
@@ -10300,7 +10563,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -10364,7 +10627,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -10428,7 +10691,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -10492,7 +10755,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -10556,7 +10819,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -10611,7 +10874,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS1"
@@ -10620,7 +10883,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -10684,7 +10947,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -10749,7 +11012,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -10813,7 +11076,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -10878,7 +11141,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -10941,7 +11204,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -11004,7 +11267,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11067,7 +11330,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11117,25 +11380,25 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-15",
+     "Fine dello sconto": "2026-12-22",
      "Copertina": null,
      "Critica": null,
      "Sconto": 56.25,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 16,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
       "Standard"
      ],
      "Prezzo scontato": 7,
-     "Più versioni": false,
+     "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
      "Tipo": []
@@ -11180,7 +11443,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-15",
+     "Fine dello sconto": "2026-12-22",
      "Copertina": null,
      "Critica": null,
      "Sconto": 85,
@@ -11191,7 +11454,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11222,7 +11485,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11285,7 +11548,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11347,7 +11610,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11378,7 +11641,7 @@
      ],
      "Note": "Pacchetto",
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11407,7 +11670,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11436,7 +11699,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11467,7 +11730,7 @@
      ],
      "Note": "Pacchetto",
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11532,7 +11795,7 @@
      ],
      "Note": "Pacchetto",
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11587,14 +11850,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 20,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11626,7 +11889,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11692,7 +11955,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -11755,7 +12018,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -11816,7 +12079,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -11882,7 +12145,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -11947,7 +12210,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -12011,7 +12274,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -12080,7 +12343,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -12140,7 +12403,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -12202,7 +12465,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -12270,7 +12533,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Bloccato",
      "Ricerca": null,
      "Edizione": [
@@ -12325,14 +12588,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -12395,7 +12658,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -12460,7 +12723,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -12510,7 +12773,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -12574,7 +12837,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -12629,7 +12892,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 64.285714285714,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 14,
      "Piattaforma": [
       "PS4",
@@ -12637,7 +12900,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -12698,7 +12961,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -12762,7 +13025,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -12826,7 +13089,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -12890,7 +13153,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -12954,7 +13217,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -12993,11 +13256,11 @@
      "DMA Design"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb0.jpg",
-    "rating": 74.94128220632773,
-    "rating_count": 511,
+    "rating": 74.94178930368227,
+    "rating_count": 512,
     "critic_rating": 80.0,
     "critic_count": 1,
-    "total_rating": 77.47064110316387
+    "total_rating": 77.47089465184114
    },
    "rows": [
     {
@@ -13019,7 +13282,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -13058,11 +13321,11 @@
      "DMA Design"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb2.jpg",
-    "rating": 78.48433110059051,
-    "rating_count": 553,
+    "rating": 78.47456006018793,
+    "rating_count": 554,
     "critic_rating": 70.0,
     "critic_count": 1,
-    "total_rating": 74.24216555029525
+    "total_rating": 74.23728003009396
    },
    "rows": [
     {
@@ -13075,7 +13338,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS1"
@@ -13084,7 +13347,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -13140,7 +13403,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 66.666666666667,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 60,
      "Piattaforma": [
       "PS4",
@@ -13148,7 +13411,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -13189,11 +13452,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.54452502024398,
-    "rating_count": 6087,
+    "rating": 89.54452988384753,
+    "rating_count": 6088,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.84122802736337
+    "total_rating": 88.84123045916515
    },
    "rows": [
     {
@@ -13202,11 +13465,11 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-09-24",
+     "Fine dello sconto": "2026-12-15",
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
-     "Selezione": "Desiderati",
+     "Selezione": null,
      "Prezzo di listino": 40,
      "Piattaforma": [
       "PS4",
@@ -13214,7 +13477,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Desiderato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -13245,7 +13508,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -13287,11 +13550,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 94.36949844605306,
-    "rating_count": 382,
+    "rating": 96.0404328691749,
+    "rating_count": 387,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 95.51808255635987
+    "total_rating": 96.35354976792078
    },
    "rows": [
     {
@@ -13304,14 +13567,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Desiderati",
+     "Selezione": null,
      "Prezzo di listino": 100,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Desiderato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -13333,14 +13596,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Desiderati",
+     "Selezione": null,
      "Prezzo di listino": 80,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Desiderato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -13404,7 +13667,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -13459,7 +13722,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 73.333333333333,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 15,
      "Piattaforma": [
       "PS4",
@@ -13467,7 +13730,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -13489,14 +13752,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 70.588235294118,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 17,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -13551,7 +13814,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 66.666666666667,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 30,
      "Piattaforma": [
       "PS4",
@@ -13559,7 +13822,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -13624,7 +13887,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -13690,7 +13953,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -13754,7 +14017,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -13818,7 +14081,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -13873,7 +14136,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 64,
-     "Selezione": "Desiderati",
+     "Selezione": null,
      "Prezzo di listino": 25,
      "Piattaforma": [
       "PS4",
@@ -13881,7 +14144,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Desiderato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -13919,11 +14182,11 @@
      "Supergiant Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaknx.jpg",
-    "rating": 88.59561455420803,
-    "rating_count": 182,
+    "rating": 88.59707375711444,
+    "rating_count": 183,
     "critic_rating": 93.0,
     "critic_count": 4,
-    "total_rating": 90.79780727710401
+    "total_rating": 90.79853687855723
    },
    "rows": [
     {
@@ -13936,14 +14199,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 30,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -14007,7 +14270,7 @@
      "Piattaforma": [],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -14070,7 +14333,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -14134,7 +14397,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -14189,7 +14452,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 60,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 25,
      "Piattaforma": [
       "PS4",
@@ -14197,7 +14460,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -14217,7 +14480,7 @@
    "Caratteristiche": null,
    "Prospettiva": null,
    "Ambientazione": null,
-   "Saga": null,
+   "Saga": "Heavy Rain",
    "Anno": null,
    "ID IGDB": null,
    "igdb_id": 493,
@@ -14230,11 +14493,11 @@
      "Quantic Dream"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaajv.jpg",
-    "rating": 81.45585203997919,
-    "rating_count": 1143,
+    "rating": 81.45596321172047,
+    "rating_count": 1144,
     "critic_rating": 80.25,
     "critic_count": 10,
-    "total_rating": 80.8529260199896
+    "total_rating": 80.85298160586024
    },
    "rows": [
     {
@@ -14254,14 +14517,14 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
       "Standard"
      ],
      "Prezzo scontato": null,
-     "Più versioni": false,
+     "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
      "Tipo": [
@@ -14317,7 +14580,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -14381,7 +14644,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -14441,7 +14704,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -14505,7 +14768,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -14567,7 +14830,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -14633,7 +14896,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -14695,7 +14958,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -14756,7 +15019,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -14819,7 +15082,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -14880,7 +15143,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -14942,7 +15205,7 @@
      ],
      "Note": "Versione per PlayStation VR",
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [],
@@ -14995,11 +15258,40 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
+     "Fine dello sconto": null,
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 0,
+     "Selezione": null,
+     "Prezzo di listino": 50,
+     "Piattaforma": [
+      "PS4"
+     ],
+     "Note": null,
+     "Dispositivo": [],
+     "Lista dei desideri": "Interessante",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Standard"
+     ],
+     "Prezzo scontato": 50,
+     "Più versioni": true,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    },
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
      "Fine dello sconto": "2026-11-05",
      "Copertina": null,
      "Critica": null,
      "Sconto": 55,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 60,
      "Piattaforma": [
       "PS4",
@@ -15007,7 +15299,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -15025,11 +15317,11 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2026-12-15",
      "Copertina": null,
      "Critica": null,
      "Sconto": 28.571428571429,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 70,
      "Piattaforma": [
       "PS4",
@@ -15037,7 +15329,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -15078,7 +15370,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2una.jpg",
     "rating": 87.27427781392608,
-    "rating_count": 2496,
+    "rating_count": 2497,
     "critic_rating": 88.84615384615384,
     "critic_count": 26,
     "total_rating": 88.06021583003997
@@ -15094,14 +15386,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
-     "Selezione": "Desiderati",
+     "Selezione": null,
      "Prezzo di listino": 40,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Desiderato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -15119,18 +15411,18 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2026-12-15",
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
-     "Selezione": "Desiderati",
+     "Selezione": null,
      "Prezzo di listino": 50,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Desiderato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -15196,7 +15488,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -15251,14 +15543,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 19,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -15289,7 +15581,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -15340,7 +15632,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -15405,7 +15697,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In corso",
      "Ricerca": null,
      "Edizione": [
@@ -15470,7 +15762,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -15526,7 +15818,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS3"
@@ -15535,7 +15827,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -15599,7 +15891,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -15663,7 +15955,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -15703,7 +15995,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fca.jpg",
     "rating": 85.67622932738124,
-    "rating_count": 1657,
+    "rating_count": 1658,
     "critic_rating": 92.48717948717949,
     "critic_count": 39,
     "total_rating": 89.08170440728037
@@ -15732,7 +16024,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -15794,7 +16086,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -15847,14 +16139,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -15918,7 +16210,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -15982,7 +16274,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -16041,7 +16333,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -16105,7 +16397,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -16145,11 +16437,11 @@
      "Hazelight Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
-    "rating": 88.39969774412383,
-    "rating_count": 1199,
+    "rating": 88.39953281891749,
+    "rating_count": 1200,
     "critic_rating": 90.26666666666667,
     "critic_count": 15,
-    "total_rating": 89.33318220539525
+    "total_rating": 89.33309974279209
    },
    "rows": [
     {
@@ -16162,7 +16454,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS4",
@@ -16172,7 +16464,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -16233,7 +16525,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -16282,7 +16574,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -16332,7 +16624,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -16397,7 +16689,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -16451,7 +16743,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS3",
@@ -16462,7 +16754,7 @@
       "Installato su PlayStation 3",
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -16526,7 +16818,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -16591,7 +16883,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -16655,7 +16947,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -16716,7 +17008,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -16775,7 +17067,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -16837,7 +17129,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -16869,7 +17161,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -16933,7 +17225,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -16998,7 +17290,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -17063,7 +17355,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -17130,7 +17422,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -17196,7 +17488,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -17259,7 +17551,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -17321,7 +17613,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -17373,7 +17665,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "iOS"
@@ -17382,7 +17674,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -17446,7 +17738,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -17509,7 +17801,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -17576,7 +17868,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -17641,7 +17933,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -17696,14 +17988,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 0,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -17741,7 +18033,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r8e.jpg",
     "rating": 82.98219587298112,
-    "rating_count": 1914,
+    "rating_count": 1915,
     "critic_rating": 78.83783783783784,
     "critic_count": 7,
     "total_rating": 80.91001685540948
@@ -17758,7 +18050,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS4",
@@ -17768,7 +18060,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [],
@@ -17822,7 +18114,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS4"
@@ -17831,7 +18123,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [],
@@ -17884,7 +18176,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 38.461538461538,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 13,
      "Piattaforma": [
       "PS4",
@@ -17892,7 +18184,7 @@
      ],
      "Note": "Consigliato",
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -17955,7 +18247,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -18019,7 +18311,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18076,7 +18368,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS3",
@@ -18086,7 +18378,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -18134,7 +18426,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18187,12 +18479,12 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": null,
      "Piattaforma": [],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18243,7 +18535,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-15",
+     "Fine dello sconto": "2026-12-22",
      "Copertina": null,
      "Critica": null,
      "Sconto": 75,
@@ -18255,7 +18547,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18285,7 +18577,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18315,7 +18607,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18367,7 +18659,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18430,7 +18722,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18460,7 +18752,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18527,7 +18819,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18557,7 +18849,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18625,7 +18917,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -18678,14 +18970,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Desiderati",
+     "Selezione": null,
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Desiderato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18744,7 +19036,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -18799,7 +19091,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
-     "Selezione": "Desiderati",
+     "Selezione": null,
      "Prezzo di listino": 24,
      "Piattaforma": [
       "PS4",
@@ -18807,7 +19099,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Desiderato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -18869,7 +19161,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -18932,7 +19224,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -18999,7 +19291,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -19064,7 +19356,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -19128,7 +19420,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -19191,7 +19483,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -19255,7 +19547,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -19284,7 +19576,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -19339,7 +19631,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-15",
+     "Fine dello sconto": "2026-12-22",
      "Copertina": null,
      "Critica": null,
      "Sconto": 44.444444444444,
@@ -19350,7 +19642,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -19379,7 +19671,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -19444,7 +19736,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -19509,7 +19801,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -19550,7 +19842,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x7o.jpg",
     "rating": 86.15851282875394,
-    "rating_count": 2569,
+    "rating_count": 2570,
     "critic_rating": 88.5,
     "critic_count": 4,
     "total_rating": 87.32925641437697
@@ -19575,7 +19867,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
@@ -19638,7 +19930,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
@@ -19701,7 +19993,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
@@ -19763,7 +20055,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -19819,7 +20111,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS3"
@@ -19828,7 +20120,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -19892,7 +20184,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -19958,7 +20250,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -20020,7 +20312,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -20086,7 +20378,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -20148,7 +20440,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -20214,7 +20506,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -20276,7 +20568,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -20324,7 +20616,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -20388,7 +20680,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -20449,7 +20741,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -20503,14 +20795,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 21.052631578947,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 19,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -20561,7 +20853,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -20624,7 +20916,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -20688,7 +20980,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -20756,7 +21048,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -20821,7 +21113,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -20884,7 +21176,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -20938,7 +21230,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-15",
+     "Fine dello sconto": "2026-12-22",
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
@@ -20949,7 +21241,7 @@
      ],
      "Note": "Con Ilaria",
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -21003,7 +21295,37 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-15",
+     "Fine dello sconto": null,
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 0,
+     "Selezione": null,
+     "Prezzo di listino": 33,
+     "Piattaforma": [
+      "PS4",
+      "PS5"
+     ],
+     "Note": "Con Ilaria",
+     "Dispositivo": [],
+     "Lista dei desideri": "Da valutare",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Deluxe"
+     ],
+     "Prezzo scontato": 33,
+     "Più versioni": true,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    },
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
+     "Fine dello sconto": "2026-12-22",
      "Copertina": null,
      "Critica": null,
      "Sconto": 73.333333333333,
@@ -21015,14 +21337,80 @@
      ],
      "Note": "Con Ilaria",
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
       "Standard"
      ],
      "Prezzo scontato": 8,
-     "Più versioni": false,
+     "Più versioni": true,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    }
+   ]
+  },
+  {
+   "title": "Moving Out + Moving Out 2 Bundle",
+   "Genere": [
+    "Azione",
+    "Party"
+   ],
+   "Caratteristiche": [
+    "Cooperativo"
+   ],
+   "Prospettiva": [
+    "Vista dall'alto"
+   ],
+   "Ambientazione": "Traslochi / umorismo",
+   "Saga": "Moving Out",
+   "Anno": null,
+   "ID IGDB": 214397,
+   "igdb_id": 214397,
+   "igdb_match": "notion",
+   "igdb": {
+    "name": "Moving Out 2",
+    "url": "https://www.igdb.com/games/moving-out-2",
+    "year": 2023,
+    "developers": [
+     "DEVM Games",
+     "SMG Studio"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8zgy.jpg",
+    "rating": 72.70000551265836,
+    "rating_count": 12,
+    "critic_rating": 80.0,
+    "critic_count": 2,
+    "total_rating": 76.35000275632919
+   },
+   "rows": [
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
+     "Fine dello sconto": null,
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 0,
+     "Selezione": null,
+     "Prezzo di listino": 45,
+     "Piattaforma": [
+      "PS4",
+      "PS5"
+     ],
+     "Note": "Con Ilaria",
+     "Dispositivo": [],
+     "Lista dei desideri": "Da valutare",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Bundle"
+     ],
+     "Prezzo scontato": 45,
+     "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
      "Tipo": []
@@ -21063,7 +21451,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -21124,7 +21512,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -21189,7 +21577,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -21252,7 +21640,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [],
@@ -21309,7 +21697,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "SNES"
@@ -21318,7 +21706,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -21381,7 +21769,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -21419,11 +21807,11 @@
      "Nomada Studio"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8x5c.jpg",
-    "rating": 83.19212337401105,
-    "rating_count": 65,
+    "rating": 83.19356487693616,
+    "rating_count": 66,
     "critic_rating": 92.5,
     "critic_count": 2,
-    "total_rating": 87.84606168700552
+    "total_rating": 87.84678243846808
    },
    "rows": [
     {
@@ -21436,7 +21824,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 40.909090909091,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 22,
      "Piattaforma": [
       "PS4",
@@ -21444,7 +21832,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -21466,7 +21854,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 20,
      "Piattaforma": [
       "PS4",
@@ -21474,7 +21862,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -21529,7 +21917,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 33.333333333333,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 3,
      "Piattaforma": [
       "PS4",
@@ -21537,7 +21925,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -21605,7 +21993,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -21664,7 +22052,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -21720,14 +22108,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -21795,7 +22183,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -21856,7 +22244,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -21887,7 +22275,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -21949,7 +22337,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -22000,7 +22388,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -22054,14 +22442,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 25,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -22122,7 +22510,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -22186,7 +22574,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -22250,7 +22638,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -22315,7 +22703,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -22383,7 +22771,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -22446,7 +22834,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -22511,7 +22899,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -22570,7 +22958,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -22631,7 +23019,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -22693,7 +23081,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -22749,7 +23137,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 40,
-     "Selezione": "Desiderati",
+     "Selezione": null,
      "Prezzo di listino": 25,
      "Piattaforma": [
       "PS4",
@@ -22757,7 +23145,7 @@
      ],
      "Note": "Consigliato da Carre",
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Desiderato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -22812,7 +23200,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS4",
@@ -22822,7 +23210,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -22877,7 +23265,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "macOS 64 bit",
@@ -22887,7 +23275,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -22941,7 +23329,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Desiderati",
+     "Selezione": null,
      "Prezzo di listino": 24,
      "Piattaforma": [
       "PS4",
@@ -22949,7 +23337,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Desiderato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -23013,7 +23401,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -23078,7 +23466,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -23140,7 +23528,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -23174,7 +23562,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -23234,7 +23622,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -23299,7 +23687,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Bloccato",
      "Ricerca": null,
      "Edizione": [
@@ -23363,7 +23751,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -23427,7 +23815,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -23478,7 +23866,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -23544,7 +23932,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -23573,7 +23961,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -23637,7 +24025,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -23701,7 +24089,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -23766,7 +24154,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -23828,7 +24216,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -23889,7 +24277,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -23953,7 +24341,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -24014,7 +24402,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -24079,7 +24467,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -24134,7 +24522,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 35,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 20,
      "Piattaforma": [
       "PS4",
@@ -24142,7 +24530,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -24206,7 +24594,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -24270,7 +24658,7 @@
      ],
      "Note": "Con Ilaria",
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -24332,7 +24720,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -24363,7 +24751,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -24423,7 +24811,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -24489,7 +24877,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -24511,14 +24899,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 40,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -24540,14 +24928,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 30,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -24610,7 +24998,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -24675,7 +25063,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -24738,7 +25126,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -24800,7 +25188,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -24853,7 +25241,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -24901,7 +25289,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -24967,7 +25355,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -25028,7 +25416,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -25093,7 +25481,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -25156,7 +25544,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -25221,7 +25609,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -25281,7 +25669,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -25338,7 +25726,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS3"
@@ -25347,7 +25735,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -25386,11 +25774,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.32186468109846,
-    "rating_count": 3977,
+    "rating": 93.32198354479523,
+    "rating_count": 3979,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.69034410525512
+    "total_rating": 93.69040353710349
    },
    "rows": [
     {
@@ -25412,7 +25800,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In corso",
      "Ricerca": null,
      "Edizione": [
@@ -25469,14 +25857,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 10,
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -25540,7 +25928,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -25604,7 +25992,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
@@ -25666,7 +26054,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -25717,18 +26105,18 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-10-22",
+     "Fine dello sconto": "2026-12-15",
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 80,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -25791,7 +26179,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -25853,7 +26241,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -25884,7 +26272,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -25946,7 +26334,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -26010,7 +26398,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -26077,7 +26465,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -26118,7 +26506,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaavb.jpg",
     "rating": 83.7079661699789,
-    "rating_count": 275,
+    "rating_count": 276,
     "critic_rating": 87.33333333333333,
     "critic_count": 6,
     "total_rating": 85.52064975165612
@@ -26134,7 +26522,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS4",
@@ -26144,7 +26532,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In corso",
      "Ricerca": null,
      "Edizione": [
@@ -26198,7 +26586,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 75,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 20,
      "Piattaforma": [
       "PS4",
@@ -26206,7 +26594,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -26274,7 +26662,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -26335,7 +26723,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -26396,7 +26784,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -26459,7 +26847,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -26490,7 +26878,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -26553,7 +26941,7 @@
      ],
      "Note": "Con Ilaria",
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -26617,7 +27005,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -26681,7 +27069,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -26745,7 +27133,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -26811,7 +27199,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -26876,7 +27264,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -26938,7 +27326,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -27000,7 +27388,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -27067,7 +27455,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -27131,7 +27519,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -27194,7 +27582,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -27257,7 +27645,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -27320,7 +27708,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -27383,7 +27771,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Bloccato",
      "Ricerca": null,
      "Edizione": [
@@ -27452,7 +27840,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -27515,7 +27903,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -27577,7 +27965,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -27640,7 +28028,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -27704,7 +28092,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [],
@@ -27771,7 +28159,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -27836,7 +28224,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -27877,11 +28265,11 @@
      "EXBO"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclej.jpg",
-    "rating": 82.00612897750696,
-    "rating_count": 120,
+    "rating": 81.90863531572606,
+    "rating_count": 121,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 82.00612897750696
+    "total_rating": 81.90863531572606
    },
    "rows": [
     {
@@ -27903,7 +28291,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -27970,7 +28358,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -28028,14 +28416,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 70,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -28057,14 +28445,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 50,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -28126,7 +28514,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -28194,7 +28582,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In corso",
      "Ricerca": null,
      "Edizione": [
@@ -28260,7 +28648,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -28324,7 +28712,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -28384,7 +28772,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -28447,7 +28835,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -28510,7 +28898,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -28567,7 +28955,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 73.333333333333,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 30,
      "Piattaforma": [
       "PS4",
@@ -28575,7 +28963,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -28632,7 +29020,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 73.333333333333,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 30,
      "Piattaforma": [
       "PS4",
@@ -28640,7 +29028,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -28701,7 +29089,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -28765,7 +29153,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -28827,7 +29215,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -28892,7 +29280,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -28956,7 +29344,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -29010,7 +29398,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "SNES"
@@ -29019,7 +29407,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -29083,7 +29471,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -29147,7 +29535,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -29208,7 +29596,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -29273,7 +29661,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -29328,7 +29716,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "iOS"
@@ -29337,7 +29725,7 @@
      "Dispositivo": [
       "Installato su iPhone 5S"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -29398,7 +29786,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -29462,7 +29850,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -29523,7 +29911,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -29590,7 +29978,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -29656,7 +30044,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -29724,7 +30112,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -29789,7 +30177,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -29853,7 +30241,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -29918,7 +30306,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -29980,7 +30368,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -30044,7 +30432,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -30107,7 +30495,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -30163,7 +30551,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS3"
@@ -30172,7 +30560,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -30224,18 +30612,18 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-15",
+     "Fine dello sconto": "2026-12-22",
      "Copertina": null,
      "Critica": null,
      "Sconto": 36.363636363636,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 110,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -30274,11 +30662,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1gq.jpg",
-    "rating": 92.83525317440186,
-    "rating_count": 827,
+    "rating": 92.8386640885946,
+    "rating_count": 828,
     "critic_rating": 77.33333333333333,
     "critic_count": 12,
-    "total_rating": 85.0842932538676
+    "total_rating": 85.08599871096396
    },
    "rows": [
     {
@@ -30298,7 +30686,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -30329,7 +30717,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -30371,7 +30759,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ziw.jpg",
     "rating": 90.39135155035702,
-    "rating_count": 1852,
+    "rating_count": 1853,
     "critic_rating": 95.18181818181819,
     "critic_count": 11,
     "total_rating": 92.7865848660876
@@ -30383,18 +30771,78 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
+     "Fine dello sconto": "2026-12-15",
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 40,
+     "Selezione": null,
+     "Prezzo di listino": 50,
+     "Piattaforma": [
+      "PS4"
+     ],
+     "Note": null,
+     "Dispositivo": [],
+     "Lista dei desideri": "Desiderato",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Digital Deluxe"
+     ],
+     "Prezzo scontato": 30,
+     "Più versioni": true,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    },
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
+     "Fine dello sconto": "2026-12-22",
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 50,
+     "Selezione": null,
+     "Prezzo di listino": 40,
+     "Piattaforma": [
+      "PS4"
+     ],
+     "Note": null,
+     "Dispositivo": [],
+     "Lista dei desideri": "Desiderato",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Standard"
+     ],
+     "Prezzo scontato": 20,
+     "Più versioni": true,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": [
+      "Rimasterizzato"
+     ]
+    },
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
      "Fine dello sconto": "2026-12-01",
      "Copertina": null,
      "Critica": null,
      "Sconto": 40,
-     "Selezione": "Desiderati",
+     "Selezione": null,
      "Prezzo di listino": 50,
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Desiderato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -30461,7 +30909,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -30525,7 +30973,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -30587,7 +31035,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -30650,7 +31098,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -30710,7 +31158,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -30770,7 +31218,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -30838,7 +31286,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -30901,7 +31349,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -30966,7 +31414,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -31031,7 +31479,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -31094,7 +31542,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -31156,7 +31604,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -31193,11 +31641,11 @@
      "The Astronauts"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7q.jpg",
-    "rating": 75.0318686337338,
-    "rating_count": 391,
+    "rating": 75.08107644626574,
+    "rating_count": 392,
     "critic_rating": 82.375,
     "critic_count": 16,
-    "total_rating": 78.70343431686689
+    "total_rating": 78.72803822313287
    },
    "rows": [
     {
@@ -31219,7 +31667,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -31287,7 +31735,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -31349,7 +31797,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -31416,7 +31864,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -31473,7 +31921,7 @@
      "Piattaforma": [],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -31535,7 +31983,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -31598,7 +32046,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -31662,7 +32110,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -31727,7 +32175,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -31793,7 +32241,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -31854,7 +32302,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -31920,7 +32368,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In corso",
      "Ricerca": null,
      "Edizione": [
@@ -31985,7 +32433,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [],
@@ -32050,7 +32498,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [],
@@ -32114,7 +32562,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [],
@@ -32177,7 +32625,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -32206,7 +32654,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -32269,7 +32717,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -32332,7 +32780,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -32398,7 +32846,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -32459,7 +32907,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -32523,7 +32971,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -32578,7 +33026,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 68,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 25,
      "Piattaforma": [
       "PS4",
@@ -32586,7 +33034,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -32647,7 +33095,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -32710,7 +33158,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -32775,7 +33223,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -32837,7 +33285,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Bloccato",
      "Ricerca": null,
      "Edizione": [],
@@ -32903,7 +33351,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In corso",
      "Ricerca": null,
      "Edizione": [
@@ -32958,14 +33406,14 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 60,
-     "Selezione": "Scartati",
+     "Selezione": null,
      "Prezzo di listino": 20,
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Scartato",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -33034,7 +33482,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -33088,7 +33536,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 68,
-     "Selezione": "Selezionati",
+     "Selezione": null,
      "Prezzo di listino": 25,
      "Piattaforma": [
       "PS4",
@@ -33096,7 +33544,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Interessante",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
@@ -33159,7 +33607,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -33223,7 +33671,7 @@
      "Dispositivo": [
       "Installato su PlayStation 5"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In corso",
      "Ricerca": null,
      "Edizione": [
@@ -33286,7 +33734,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -33352,7 +33800,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -33418,7 +33866,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -33481,7 +33929,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -33536,7 +33984,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS1"
@@ -33545,7 +33993,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -33607,7 +34055,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -33663,7 +34111,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS3"
@@ -33672,7 +34120,7 @@
      "Dispositivo": [
       "Installato su PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
@@ -33733,7 +34181,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
@@ -33796,7 +34244,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Non giocabile",
      "Ricerca": null,
      "Edizione": [
@@ -33858,7 +34306,7 @@
      ],
      "Note": null,
      "Dispositivo": [],
-     "Lista desideri": true,
+     "Lista dei desideri": "Da valutare",
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -33918,7 +34366,7 @@
      "Copertina": null,
      "Critica": null,
      "Sconto": 0,
-     "Selezione": "Preferiti",
+     "Selezione": "Preferito",
      "Prezzo di listino": null,
      "Piattaforma": [
       "PS1"
@@ -33927,7 +34375,7 @@
      "Dispositivo": [
       "PlayStation 3"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
@@ -33990,7 +34438,7 @@
      "Dispositivo": [
       "Installato su MacBook Pro"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
@@ -34052,7 +34500,7 @@
      "Dispositivo": [
       "Non installato"
      ],
-     "Lista desideri": false,
+     "Lista dei desideri": null,
      "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [

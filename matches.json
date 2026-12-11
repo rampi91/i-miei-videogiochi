@@ -3955,5 +3955,95 @@
    }
   ],
   "v": 4
+ },
+ "Cuphead": {
+  "igdb_id": 9061,
+  "name": "Cuphead",
+  "year": 2017,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/cuphead",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 9061,
+    "name": "Cuphead",
+    "year": 2017,
+    "url": "https://www.igdb.com/games/cuphead",
+    "type": "Main Game",
+    "platforms": "PS4, PC, Mac, XONE, Switch"
+   },
+   {
+    "igdb_id": 237497,
+    "name": "Cuphead",
+    "year": 2019,
+    "url": "https://www.igdb.com/games/cuphead--1",
+    "type": "Port",
+    "platforms": "Linux"
+   },
+   {
+    "igdb_id": 404675,
+    "name": "Untitled Cuphead Sequel",
+    "year": null,
+    "url": "https://www.igdb.com/games/untitled-cuphead-sequel",
+    "type": "Main Game",
+    "platforms": ""
+   },
+   {
+    "igdb_id": 404676,
+    "name": "Mighty Cuphead Adventure",
+    "year": null,
+    "url": "https://www.igdb.com/games/mighty-cuphead-adventure",
+    "type": "Main Game",
+    "platforms": "Series X|S, Switch 2, PS5, SMS"
+   },
+   {
+    "igdb_id": 177642,
+    "name": "Cuphead Brothers in Arms",
+    "year": null,
+    "url": "https://www.igdb.com/games/cuphead-brothers-in-arms",
+    "type": "Main Game",
+    "platforms": ""
+   }
+  ],
+  "v": 4
+ },
+ "Cuphead & The Delicious Last Course": {
+  "igdb_id": 210917,
+  "name": "Cuphead & The Delicious Last Course",
+  "year": 2022,
+  "confidence": "bassa",
+  "url": "https://www.igdb.com/games/cuphead-and-the-delicious-last-course",
+  "type": "Bundle",
+  "candidates": [
+   {
+    "igdb_id": 210917,
+    "name": "Cuphead & The Delicious Last Course",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/cuphead-and-the-delicious-last-course",
+    "type": "Bundle",
+    "platforms": "PS4, PC, XONE, Switch"
+   },
+   {
+    "igdb_id": 103287,
+    "name": "Cuphead: The Delicious Last Course",
+    "year": 2022,
+    "url": "https://www.igdb.com/games/cuphead-the-delicious-last-course",
+    "type": "DLC",
+    "platforms": "PS4, PC, Mac, XONE, Switch"
+   }
+  ],
+  "v": 4
+ },
+ "Collezione Heavy Rain & Beyond: Due Anime": {
+  "igdb_id": null,
+  "confidence": "nessuna"
+ },
+ "Moving Out + Moving Out 2 Bundle": {
+  "igdb_id": 214397,
+  "confidence": "notion"
+ },
+ "Dead Island Series Bundle": {
+  "igdb_id": null,
+  "confidence": "nessuna"
  }
 }
