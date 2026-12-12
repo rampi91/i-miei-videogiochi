@@ -4045,5 +4045,56 @@
  "Dead Island Series Bundle": {
   "igdb_id": null,
   "confidence": "nessuna"
+ },
+ "Skull and Bones": {
+  "igdb_id": 37062,
+  "name": "Skull and Bones",
+  "year": 2024,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/skull-and-bones",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 37062,
+    "name": "Skull and Bones",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/skull-and-bones",
+    "type": "Main Game",
+    "platforms": "Series X|S, PC, PS5"
+   },
+   {
+    "igdb_id": 85176,
+    "name": "House M.D.: Episode 3 - Skull and Bones",
+    "year": 2011,
+    "url": "https://www.igdb.com/games/house-m-dot-d-episode-3-skull-and-bones",
+    "type": "Main Game",
+    "platforms": "?"
+   },
+   {
+    "igdb_id": 303240,
+    "name": "Skull and Bones: Season 1 - Raging Tides",
+    "year": null,
+    "url": "https://www.igdb.com/games/skull-and-bones-season-1-raging-tides",
+    "type": "Season",
+    "platforms": ""
+   },
+   {
+    "igdb_id": 303241,
+    "name": "Skull and Bones: Season 2 - Chorus of Havoc",
+    "year": 2024,
+    "url": "https://www.igdb.com/games/skull-and-bones-season-2-chorus-of-havoc",
+    "type": "Season",
+    "platforms": "Series X|S, PC, PS5"
+   },
+   {
+    "igdb_id": 305238,
+    "name": "Skull and Bones: Season 3 - Into the Dragon’s Wake",
+    "year": null,
+    "url": "https://www.igdb.com/games/skull-and-bones-season-3-into-the-dragons-wake",
+    "type": "Season",
+    "platforms": "Series X|S, PC, PS5"
+   }
+  ],
+  "v": 4
  }
 }

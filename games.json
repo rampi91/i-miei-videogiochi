@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:51:54+00:00",
+ "updated": "2026-12-12T05:40:51+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -41,6 +41,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -104,6 +107,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 8,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -133,13 +139,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -197,6 +206,9 @@
      "Sconto": 65,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -226,6 +238,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -290,6 +305,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -354,6 +372,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -404,9 +425,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per Windows"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -415,6 +434,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -478,6 +500,9 @@
      "Sconto": 85,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -530,9 +555,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per Windows"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -541,6 +564,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -605,6 +631,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -668,6 +697,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -725,6 +757,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -789,6 +824,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -854,6 +892,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -918,6 +959,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -963,11 +1007,11 @@
      "Frictional Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qq5.jpg",
-    "rating": 77.83183981039046,
-    "rating_count": 549,
+    "rating": 77.83153661600713,
+    "rating_count": 550,
     "critic_rating": 89.0,
     "critic_count": 2,
-    "total_rating": 83.41591990519524
+    "total_rating": 83.41576830800356
    },
    "rows": [
     {
@@ -982,6 +1026,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -1046,6 +1093,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -1111,6 +1161,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 15,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -1176,6 +1229,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -1241,6 +1297,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -1304,13 +1363,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3",
       "PS4"
      ],
      "Note": "20th Anniversary Edition",
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Abbandonato",
@@ -1373,6 +1435,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -1402,6 +1467,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 40,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -1463,6 +1531,9 @@
      "Sconto": 25,
      "Selezione": null,
      "Prezzo di listino": 80,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -1492,6 +1563,9 @@
      "Sconto": 28.571428571429,
      "Selezione": null,
      "Prezzo di listino": 70,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -1553,12 +1627,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -1620,6 +1697,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -1682,6 +1762,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -1745,6 +1828,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -1809,12 +1895,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": "Episode 1: It’s About Time",
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": "Scartato",
      "Completamento": "Abbandonato",
@@ -1872,6 +1961,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 15,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -1901,13 +1993,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": "Jotunn Edition",
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -1966,6 +2061,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -2029,6 +2127,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -2060,6 +2161,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -2108,6 +2212,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -2139,6 +2246,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -2201,6 +2311,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -2265,6 +2378,9 @@
      "Sconto": 72,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -2326,6 +2442,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -2389,6 +2508,9 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -2449,6 +2571,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -2493,11 +2618,11 @@
      "2K Australia"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mli.jpg",
-    "rating": 86.67569943221771,
-    "rating_count": 3259,
+    "rating": 86.70917046424941,
+    "rating_count": 3261,
     "critic_rating": 92.625,
     "critic_count": 8,
-    "total_rating": 89.65034971610885
+    "total_rating": 89.6670852321247
    },
    "rows": [
     {
@@ -2512,6 +2637,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -2561,11 +2689,11 @@
      "2K Marin"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mlj.jpg",
-    "rating": 80.8780313215007,
-    "rating_count": 1123,
+    "rating": 80.87775112184625,
+    "rating_count": 1124,
     "critic_rating": 87.0,
     "critic_count": 6,
-    "total_rating": 83.93901566075036
+    "total_rating": 83.93887556092312
    },
    "rows": [
     {
@@ -2580,6 +2708,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -2627,11 +2758,11 @@
      "Irrational Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2n12.jpg",
-    "rating": 85.64443164058147,
-    "rating_count": 2711,
+    "rating": 85.64372068776287,
+    "rating_count": 2713,
     "critic_rating": 93.21428571428571,
     "critic_count": 14,
-    "total_rating": 89.42935867743358
+    "total_rating": 89.42900320102429
    },
    "rows": [
     {
@@ -2646,6 +2777,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -2707,6 +2841,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -2769,13 +2906,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -2833,6 +2973,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -2900,6 +3043,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -2964,6 +3110,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -3030,6 +3179,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -3098,6 +3250,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -3159,6 +3314,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -3221,6 +3379,9 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -3285,6 +3446,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -3350,6 +3514,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -3414,6 +3581,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 7,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -3468,7 +3638,6 @@
    "rows": [
     {
      "Libreria": [
-      "Disco per PlayStation 3",
       "Steam"
      ],
      "Durata": 9,
@@ -3479,13 +3648,17 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco",
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -3544,6 +3717,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -3596,9 +3772,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 10.5,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -3607,12 +3781,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -3667,6 +3844,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -3731,6 +3911,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -3797,6 +3980,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -3858,6 +4044,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -3906,9 +4095,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 6,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -3917,12 +4104,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -3981,6 +4171,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -4045,6 +4238,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -4107,6 +4303,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -4171,12 +4370,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -4235,6 +4437,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -4300,6 +4505,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -4364,6 +4572,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -4428,6 +4639,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -4492,6 +4706,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -4555,6 +4772,9 @@
      "Sconto": 75,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -4584,13 +4804,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -4648,12 +4871,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -4715,6 +4941,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -4779,6 +5008,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -4844,6 +5076,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -4908,6 +5143,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -4972,6 +5210,9 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -5017,6 +5258,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 40,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -5078,6 +5322,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -5142,6 +5389,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5",
@@ -5149,7 +5399,7 @@
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -5207,6 +5457,9 @@
      "Sconto": 20,
      "Selezione": null,
      "Prezzo di listino": 70,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -5236,6 +5489,9 @@
      "Sconto": 20,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -5297,6 +5553,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -5349,9 +5608,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 7.5,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -5360,12 +5617,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": "Edizione Platinum",
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -5412,9 +5672,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 8,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -5423,12 +5681,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": "Edizione Platinum",
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -5476,8 +5737,7 @@
    "rows": [
     {
      "Libreria": [
-      "PlayStation Store",
-      "Disco per PlayStation 1"
+      "PlayStation Store"
      ],
      "Durata": null,
      "Proprietà": "In possesso",
@@ -5487,13 +5747,17 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco",
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS1",
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -5549,6 +5813,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -5611,6 +5878,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -5675,6 +5945,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -5739,6 +6012,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -5803,6 +6079,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -5867,6 +6146,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -5931,6 +6213,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -5995,6 +6280,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -6059,6 +6347,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -6123,6 +6414,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -6187,6 +6481,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -6252,6 +6549,9 @@
      "Sconto": 72,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -6310,6 +6610,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -6367,6 +6670,9 @@
      "Sconto": 29.62962962963,
      "Selezione": null,
      "Prezzo di listino": 27,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -6412,11 +6718,11 @@
      "CD Projekt RED"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaih8.jpg",
-    "rating": 83.507368660459,
-    "rating_count": 1691,
+    "rating": 83.50631132390326,
+    "rating_count": 1692,
     "critic_rating": 75.23809523809524,
     "critic_count": 21,
-    "total_rating": 79.37273194927712
+    "total_rating": 79.37220328099926
    },
    "rows": [
     {
@@ -6431,13 +6737,16 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -6497,6 +6806,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -6561,6 +6873,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -6625,6 +6940,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -6690,6 +7008,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -6753,12 +7074,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -6818,6 +7142,9 @@
      "Sconto": 48,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -6881,6 +7208,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 17,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -6945,6 +7275,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -6976,6 +7309,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -7043,6 +7379,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -7089,6 +7428,9 @@
      "Sconto": 90,
      "Selezione": null,
      "Prezzo di listino": 90,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -7152,6 +7494,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -7218,6 +7563,9 @@
      "Sconto": 90,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -7247,6 +7595,9 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -7276,6 +7627,9 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -7340,6 +7694,9 @@
      "Sconto": 33.333333333333,
      "Selezione": null,
      "Prezzo di listino": 90,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -7369,6 +7726,9 @@
      "Sconto": 37.5,
      "Selezione": null,
      "Prezzo di listino": 80,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -7432,13 +7792,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": "Spin off di Thimbleweed Park",
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -7500,6 +7863,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -7567,6 +7933,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5",
@@ -7622,9 +7991,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per Windows"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -7633,6 +8000,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -7697,6 +8067,9 @@
      "Sconto": 32,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -7728,6 +8101,9 @@
      "Sconto": 31.666666666667,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -7779,9 +8155,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -7790,12 +8164,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -7829,9 +8206,7 @@
    "igdb": null,
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -7840,12 +8215,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -7894,9 +8272,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 3.5,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -7905,12 +8281,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": "Edizione Platinum",
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -7970,6 +8349,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5",
       "PS4"
@@ -8034,12 +8416,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -8098,12 +8483,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -8161,12 +8549,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -8224,12 +8615,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -8266,11 +8660,11 @@
      "JoyBits"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3m4j.jpg",
-    "rating": 67.77450751426828,
-    "rating_count": 40,
+    "rating": 67.7715859282987,
+    "rating_count": 41,
     "critic_rating": 56.5,
     "critic_count": 2,
-    "total_rating": 62.13725375713414
+    "total_rating": 62.13579296414935
    },
    "rows": [
     {
@@ -8285,6 +8679,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -8349,6 +8746,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -8411,6 +8811,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -8475,6 +8878,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -8527,6 +8933,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -8590,13 +8999,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Abbandonato",
@@ -8642,6 +9054,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -8706,6 +9121,9 @@
      "Sconto": 58.974358974359,
      "Selezione": null,
      "Prezzo di listino": 39,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -8736,6 +9154,9 @@
      "Sconto": 59.259259259259,
      "Selezione": null,
      "Prezzo di listino": 27,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -8766,13 +9187,16 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": "Interessante",
      "Completamento": "Bloccato",
@@ -8831,6 +9255,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -8882,6 +9309,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -8946,6 +9376,9 @@
      "Sconto": 75,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -9006,6 +9439,9 @@
      "Sconto": 23.333333333333,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -9055,6 +9491,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -9117,6 +9556,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -9181,6 +9623,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -9244,6 +9689,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -9308,6 +9756,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -9372,6 +9823,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 6,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -9401,6 +9855,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -9465,12 +9922,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -9517,6 +9977,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -9584,6 +10047,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -9650,6 +10116,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -9714,6 +10183,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -9768,9 +10240,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 3"
-     ],
+     "Libreria": [],
      "Durata": 23,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -9779,12 +10249,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -9844,12 +10317,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -9909,12 +10385,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -9977,12 +10456,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -10043,6 +10525,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -10107,6 +10592,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -10171,6 +10659,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -10235,6 +10726,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -10299,6 +10793,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -10363,6 +10860,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -10426,6 +10926,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -10488,6 +10991,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -10553,6 +11059,9 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3",
       "PS4",
@@ -10561,7 +11070,7 @@
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -10609,9 +11118,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 3"
-     ],
+     "Libreria": [],
      "Durata": 46,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -10620,12 +11127,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -10673,9 +11183,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 3"
-     ],
+     "Libreria": [],
      "Durata": 53,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -10684,12 +11192,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -10737,9 +11248,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 3"
-     ],
+     "Libreria": [],
      "Durata": 88,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -10748,12 +11257,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": "Disco non funzionante",
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Non giocabile",
@@ -10801,9 +11313,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 3"
-     ],
+     "Libreria": [],
      "Durata": 137,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -10812,12 +11322,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -10865,9 +11378,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 69,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -10876,12 +11387,15 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -10929,9 +11443,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -10940,12 +11452,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -10994,9 +11509,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per Windows"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -11005,6 +11518,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -11058,9 +11574,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per Windows"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -11069,6 +11583,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -11134,12 +11651,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -11197,6 +11717,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -11260,12 +11783,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -11323,12 +11849,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -11386,6 +11915,9 @@
      "Sconto": 56.25,
      "Selezione": null,
      "Prezzo di listino": 16,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -11449,6 +11981,9 @@
      "Sconto": 85,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -11480,6 +12015,9 @@
      "Sconto": 82.5,
      "Selezione": null,
      "Prezzo di listino": 80,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -11543,6 +12081,9 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 90,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -11604,6 +12145,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 40,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -11636,6 +12180,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 70,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -11665,6 +12212,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -11694,6 +12244,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -11725,6 +12278,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 70,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -11790,6 +12346,9 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 110,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -11852,6 +12411,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -11881,13 +12443,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -11948,6 +12513,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -12011,6 +12579,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -12072,6 +12643,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -12138,6 +12712,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -12202,13 +12779,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -12267,6 +12847,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -12335,6 +12918,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 0,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5",
       "Windows"
@@ -12398,6 +12984,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 10,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -12458,6 +13047,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -12525,6 +13117,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -12590,6 +13185,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -12651,6 +13249,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -12716,6 +13317,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -12766,6 +13370,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -12830,6 +13437,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -12894,6 +13504,9 @@
      "Sconto": 64.285714285714,
      "Selezione": null,
      "Prezzo di listino": 14,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -12956,6 +13569,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 10,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -13018,6 +13634,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -13081,13 +13700,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -13135,9 +13757,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -13146,12 +13766,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -13199,9 +13822,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 3"
-     ],
+     "Libreria": [],
      "Durata": 90.5,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -13210,12 +13831,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -13264,9 +13888,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -13275,12 +13897,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -13329,9 +13954,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 16.5,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -13340,12 +13963,15 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -13355,7 +13981,7 @@
      ],
      "Prezzo scontato": null,
      "Più versioni": false,
-     "Agenda": "Con priorità",
+     "Agenda": null,
      "Trailer": null,
      "Tipo": []
     }
@@ -13405,6 +14031,9 @@
      "Sconto": 66.666666666667,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -13452,11 +14081,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.54452988384753,
-    "rating_count": 6088,
+    "rating": 89.5443328441645,
+    "rating_count": 6090,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.84123045916515
+    "total_rating": 88.84113193932363
    },
    "rows": [
     {
@@ -13471,6 +14100,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 40,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -13501,6 +14133,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -13550,11 +14185,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 96.0404328691749,
-    "rating_count": 387,
+    "rating": 96.33277056893945,
+    "rating_count": 393,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 96.35354976792078
+    "total_rating": 96.49971861780307
    },
    "rows": [
     {
@@ -13569,6 +14204,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 100,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -13598,6 +14236,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 80,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -13660,6 +14301,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -13724,6 +14368,9 @@
      "Sconto": 73.333333333333,
      "Selezione": null,
      "Prezzo di listino": 15,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -13754,6 +14401,9 @@
      "Sconto": 70.588235294118,
      "Selezione": null,
      "Prezzo di listino": 17,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -13816,6 +14466,9 @@
      "Sconto": 66.666666666667,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -13869,9 +14522,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -13880,12 +14531,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -13946,12 +14600,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -14010,6 +14667,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -14074,6 +14734,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -14138,6 +14801,9 @@
      "Sconto": 64,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -14201,6 +14867,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -14267,6 +14936,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [],
      "Note": null,
      "Dispositivo": [],
@@ -14326,6 +14998,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -14379,9 +15054,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 6.5,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -14390,12 +15063,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -14454,6 +15130,9 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -14512,6 +15191,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -14573,6 +15255,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -14639,6 +15324,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -14699,6 +15387,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -14761,6 +15452,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -14822,13 +15516,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -14889,6 +15586,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -14953,6 +15653,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -15012,6 +15715,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -15075,6 +15781,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -15138,6 +15847,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -15200,6 +15912,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -15264,6 +15979,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -15293,6 +16011,9 @@
      "Sconto": 55,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -15323,6 +16044,9 @@
      "Sconto": 28.571428571429,
      "Selezione": null,
      "Prezzo di listino": 70,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -15388,6 +16112,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 40,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -15417,6 +16144,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -15480,6 +16210,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -15545,6 +16278,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 19,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -15574,6 +16310,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -15624,13 +16363,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -15689,13 +16431,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "In corso",
@@ -15755,12 +16500,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -15820,12 +16568,15 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -15884,6 +16635,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -15947,6 +16701,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -16015,6 +16772,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "Windows",
@@ -16022,7 +16782,7 @@
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -16079,6 +16839,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -16141,6 +16904,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -16202,6 +16968,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -16267,6 +17036,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -16328,6 +17100,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 4,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -16390,6 +17165,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -16456,13 +17234,16 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -16518,6 +17299,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -16567,6 +17351,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -16618,6 +17405,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -16681,6 +17471,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -16745,14 +17538,17 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3",
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3",
-      "Installato su PlayStation 5"
+      "Installato su PS3",
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -16811,6 +17607,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -16876,6 +17675,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -16940,6 +17742,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -17001,6 +17806,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -17062,6 +17870,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 5,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -17124,6 +17935,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 0,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -17153,6 +17967,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -17218,6 +18035,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -17281,6 +18101,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows",
@@ -17288,7 +18111,7 @@
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -17348,6 +18171,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -17414,13 +18240,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -17480,13 +18309,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -17544,6 +18376,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -17608,6 +18443,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -17667,6 +18505,9 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -17731,6 +18572,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -17794,6 +18638,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -17861,6 +18708,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -17926,6 +18776,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -17990,6 +18843,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 0,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -18052,6 +18908,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "iOS"
@@ -18116,6 +18975,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -18178,6 +19040,9 @@
      "Sconto": 38.461538461538,
      "Selezione": null,
      "Prezzo di listino": 13,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -18240,12 +19105,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -18306,6 +19174,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -18370,13 +19241,16 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -18419,6 +19293,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -18481,6 +19358,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [],
      "Note": null,
      "Dispositivo": [],
@@ -18541,6 +19421,9 @@
      "Sconto": 75,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -18571,6 +19454,9 @@
      "Sconto": 73.333333333333,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -18601,6 +19487,9 @@
      "Sconto": 73.333333333333,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -18653,6 +19542,9 @@
      "Sconto": 70,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -18716,6 +19608,9 @@
      "Sconto": 70,
      "Selezione": null,
      "Prezzo di listino": 40,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -18746,6 +19641,9 @@
      "Sconto": 66.666666666667,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -18813,6 +19711,9 @@
      "Sconto": 41.666666666667,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -18843,6 +19744,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 40,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -18899,9 +19803,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 3"
-     ],
+     "Libreria": [],
      "Durata": 12,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -18910,12 +19812,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": "Edizione Essentials",
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -18972,6 +19877,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -19029,6 +19937,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -19093,6 +20004,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 24,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -19154,6 +20068,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -19217,6 +20134,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -19284,6 +20204,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -19349,6 +20272,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -19413,6 +20339,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -19476,6 +20405,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -19523,11 +20455,11 @@
      "Insomniac Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.jpg",
-    "rating": 87.08675177730244,
-    "rating_count": 2213,
+    "rating": 87.08650794589303,
+    "rating_count": 2214,
     "critic_rating": 89.6875,
     "critic_count": 16,
-    "total_rating": 88.38712588865121
+    "total_rating": 88.38700397294652
    },
    "rows": [
     {
@@ -19542,6 +20474,9 @@
      "Sconto": 40,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -19571,6 +20506,9 @@
      "Sconto": 41.666666666667,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -19637,6 +20575,9 @@
      "Sconto": 44.444444444444,
      "Selezione": null,
      "Prezzo di listino": 90,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -19666,6 +20607,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 80,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -19730,6 +20674,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -19795,6 +20742,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 80,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -19841,11 +20791,11 @@
      "BioWare Edmonton"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x7o.jpg",
-    "rating": 86.15851282875394,
-    "rating_count": 2570,
+    "rating": 86.15834812058233,
+    "rating_count": 2572,
     "critic_rating": 88.5,
     "critic_count": 4,
-    "total_rating": 87.32925641437697
+    "total_rating": 87.32917406029117
    },
    "rows": [
     {
@@ -19860,12 +20810,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
      "Note": "Pacchetto Mass Effect Legendary Edition: Mass Effect, Mass Effect 2, Mass Effect 3",
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -19904,11 +20857,11 @@
      "BioWare Edmonton"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20ac.jpg",
-    "rating": 91.19225699107245,
-    "rating_count": 2805,
+    "rating": 91.19215840158967,
+    "rating_count": 2807,
     "critic_rating": 95.6,
     "critic_count": 9,
-    "total_rating": 93.39612849553623
+    "total_rating": 93.39607920079483
    },
    "rows": [
     {
@@ -19923,12 +20876,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
      "Note": "Pacchetto Mass Effect Legendary Edition: Mass Effect, Mass Effect 2, Mass Effect 3",
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -19967,11 +20923,11 @@
      "BioWare Edmonton"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x7q.jpg",
-    "rating": 85.22422014215458,
-    "rating_count": 1861,
+    "rating": 85.22346770385161,
+    "rating_count": 1863,
     "critic_rating": 90.8125,
     "critic_count": 14,
-    "total_rating": 88.0183600710773
+    "total_rating": 88.0179838519258
    },
    "rows": [
     {
@@ -19986,12 +20942,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
      "Note": "Pacchetto Mass Effect Legendary Edition: Mass Effect, Mass Effect 2, Mass Effect 3",
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -20050,6 +21009,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 0,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -20113,12 +21075,15 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -20176,13 +21141,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3",
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -20243,6 +21211,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -20307,6 +21278,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 6,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -20370,6 +21344,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -20435,6 +21412,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 6,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -20498,6 +21478,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -20563,6 +21546,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 5,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -20609,6 +21595,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -20673,12 +21662,15 @@
      "Sconto": 90,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -20736,6 +21728,9 @@
      "Sconto": 30,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -20797,6 +21792,9 @@
      "Sconto": 21.052631578947,
      "Selezione": null,
      "Prezzo di listino": 19,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -20835,9 +21833,7 @@
    "igdb": null,
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 8,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -20846,12 +21842,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Abbandonato",
@@ -20898,9 +21897,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 2,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -20909,12 +21906,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -20973,6 +21973,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -21040,6 +22043,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows",
       "iOS"
@@ -21106,6 +22112,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -21158,9 +22167,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -21169,12 +22176,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": "Edizione Platinum",
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -21236,6 +22246,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -21301,6 +22314,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 33,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -21331,6 +22347,9 @@
      "Sconto": 73.333333333333,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -21397,6 +22416,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 45,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -21444,6 +22466,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -21507,6 +22532,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 15,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -21569,13 +22597,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -21634,6 +22665,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -21699,12 +22733,15 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -21751,9 +22788,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per Windows"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -21762,6 +22797,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -21826,6 +22864,9 @@
      "Sconto": 40.909090909091,
      "Selezione": null,
      "Prezzo di listino": 22,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -21856,6 +22897,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -21919,6 +22963,9 @@
      "Sconto": 33.333333333333,
      "Selezione": null,
      "Prezzo di listino": 3,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -21986,6 +23033,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -22047,6 +23097,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -22110,6 +23163,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -22175,13 +23231,16 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -22239,6 +23298,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -22268,6 +23330,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -22332,6 +23397,9 @@
      "Sconto": 40,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -22381,6 +23449,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -22444,6 +23515,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -22505,6 +23579,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -22567,12 +23644,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -22631,12 +23711,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -22695,13 +23778,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -22764,6 +23850,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -22827,6 +23916,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -22891,6 +23983,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -22951,6 +24046,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -23014,6 +24112,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -23074,6 +24175,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -23139,6 +24243,9 @@
      "Sconto": 40,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -23202,13 +24309,16 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -23267,13 +24377,16 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -23331,6 +24444,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 24,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -23396,6 +24512,9 @@
      "Sconto": 66.666666666667,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -23458,13 +24577,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -23523,6 +24645,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 4,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -23553,6 +24678,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows",
@@ -23560,7 +24688,7 @@
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -23617,6 +24745,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 10,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -23679,6 +24810,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -23744,6 +24878,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -23808,6 +24945,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -23859,6 +24999,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -23925,6 +25068,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -23956,6 +25102,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 0,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -24017,6 +25166,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -24081,13 +25233,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -24146,6 +25301,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -24190,11 +25348,11 @@
      "Aggro Crab Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocokj.jpg",
-    "rating": 79.02494468047166,
-    "rating_count": 159,
+    "rating": 79.01898208372727,
+    "rating_count": 160,
     "critic_rating": 86.0,
     "critic_count": 1,
-    "total_rating": 82.51247234023583
+    "total_rating": 82.50949104186364
    },
    "rows": [
     {
@@ -24209,6 +25367,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -24269,6 +25430,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -24334,6 +25498,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -24395,6 +25562,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -24459,13 +25629,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -24524,6 +25697,9 @@
      "Sconto": 35,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -24587,6 +25763,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -24653,6 +25832,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 24,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -24715,6 +25897,9 @@
      "Sconto": 20,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -24746,6 +25931,9 @@
      "Sconto": 20,
      "Selezione": null,
      "Prezzo di listino": 70,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -24804,6 +25992,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -24869,13 +26060,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Abbandonato",
@@ -24901,6 +26095,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 40,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -24930,6 +26127,9 @@
      "Sconto": 80,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -24991,12 +26191,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -25056,12 +26259,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -25120,6 +26326,9 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -25183,6 +26392,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -25234,6 +26446,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -25282,6 +26497,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -25337,9 +26555,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per Windows"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -25348,6 +26564,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -25411,6 +26630,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -25474,12 +26696,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -25526,9 +26751,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 9,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -25537,12 +26760,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -25602,6 +26828,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -25664,6 +26893,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -25728,12 +26960,15 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -25774,11 +27009,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.32198354479523,
-    "rating_count": 3979,
+    "rating": 93.32194659035048,
+    "rating_count": 3981,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.69040353710349
+    "total_rating": 93.69038505988112
    },
    "rows": [
     {
@@ -25793,12 +27028,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "In corso",
@@ -25859,6 +27097,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 10,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
@@ -25921,6 +27162,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -25987,6 +27231,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -26049,6 +27296,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -26111,6 +27361,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 80,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -26172,6 +27425,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -26236,6 +27492,9 @@
      "Sconto": 48.571428571429,
      "Selezione": null,
      "Prezzo di listino": 35,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -26265,6 +27524,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -26329,6 +27591,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -26390,13 +27655,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -26458,6 +27726,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -26524,13 +27795,16 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "In corso",
@@ -26588,6 +27862,9 @@
      "Sconto": 75,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -26654,6 +27931,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -26716,6 +27996,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -26777,6 +28060,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -26842,6 +28128,9 @@
      "Sconto": 68,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -26871,6 +28160,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -26936,6 +28228,9 @@
      "Sconto": 65.714285714286,
      "Selezione": null,
      "Prezzo di listino": 70,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -26998,6 +28293,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -27062,6 +28360,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -27126,6 +28427,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -27191,13 +28495,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -27256,6 +28563,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -27319,6 +28629,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -27383,6 +28696,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 10,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -27447,13 +28763,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "Windows"
      ],
      "Note": "Pacchetto",
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -27511,6 +28830,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -27575,6 +28897,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -27627,9 +28952,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per Windows"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -27638,6 +28961,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -27701,6 +29027,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -27753,9 +29082,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per Windows"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -27764,6 +29091,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -27776,6 +29106,66 @@
      "Ricerca": null,
      "Edizione": [
       "Standard"
+     ],
+     "Prezzo scontato": null,
+     "Più versioni": false,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    }
+   ]
+  },
+  {
+   "title": "Skull and Bones",
+   "Genere": null,
+   "Caratteristiche": null,
+   "Prospettiva": null,
+   "Ambientazione": null,
+   "Saga": null,
+   "Anno": null,
+   "ID IGDB": null,
+   "igdb_id": 37062,
+   "igdb_match": "alta",
+   "igdb": {
+    "name": "Skull and Bones",
+    "url": "https://www.igdb.com/games/skull-and-bones",
+    "year": 2024,
+    "developers": [
+     "Ubisoft Singapore"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4yl7.jpg",
+    "rating": 50.11309083802775,
+    "rating_count": 39,
+    "critic_rating": 55.8,
+    "critic_count": 5,
+    "total_rating": 52.95654541901388
+   },
+   "rows": [
+    {
+     "Libreria": [
+      "Epic Games"
+     ],
+     "Durata": null,
+     "Proprietà": "In possesso",
+     "Fine dello sconto": null,
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 0,
+     "Selezione": null,
+     "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
+     "Piattaforma": [
+      "Windows"
+     ],
+     "Note": null,
+     "Dispositivo": [],
+     "Lista dei desideri": null,
+     "Completamento": "Non giocabile",
+     "Ricerca": null,
+     "Edizione": [
+      "Deluxe"
      ],
      "Prezzo scontato": null,
      "Più versioni": false,
@@ -27831,6 +29221,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "Windows",
@@ -27838,7 +29231,7 @@
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -27896,6 +29289,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -27959,6 +29355,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -28021,6 +29420,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -28087,6 +29489,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -28151,6 +29556,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5",
       "PS4"
@@ -28217,6 +29625,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -28265,11 +29676,11 @@
      "EXBO"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclej.jpg",
-    "rating": 81.90863531572606,
-    "rating_count": 121,
+    "rating": 81.94248696174105,
+    "rating_count": 122,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 81.90863531572606
+    "total_rating": 81.94248696174105
    },
    "rows": [
     {
@@ -28284,6 +29695,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -28351,6 +29765,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -28418,6 +29835,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 70,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -28447,6 +29867,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -28509,6 +29932,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 11,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -28574,23 +30000,26 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3",
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
-     "Completamento": "In corso",
+     "Completamento": "Completato",
      "Ricerca": null,
      "Edizione": [
       "Standard"
      ],
      "Prezzo scontato": null,
      "Più versioni": false,
-     "Agenda": "Con priorità",
+     "Agenda": null,
      "Trailer": null,
      "Tipo": []
     }
@@ -28640,13 +30069,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3",
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -28704,13 +30136,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -28765,6 +30200,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -28828,6 +30266,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -28891,6 +30332,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -28957,6 +30401,9 @@
      "Sconto": 73.333333333333,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -29022,6 +30469,9 @@
      "Sconto": 73.333333333333,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -29084,6 +30534,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 13,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -29127,11 +30580,11 @@
      "Konami"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20dc.jpg",
-    "rating": 78.14776375216942,
-    "rating_count": 198,
+    "rating": 78.20757699700243,
+    "rating_count": 199,
     "critic_rating": 100.0,
     "critic_count": 1,
-    "total_rating": 89.07388187608471
+    "total_rating": 89.10378849850122
    },
    "rows": [
     {
@@ -29146,6 +30599,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -29208,6 +30664,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -29273,12 +30732,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -29337,6 +30799,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -29400,12 +30865,15 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -29445,11 +30913,11 @@
      "Team Meat"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5qlr.jpg",
-    "rating": 76.3740571577361,
-    "rating_count": 26,
+    "rating": 76.33282829575718,
+    "rating_count": 27,
     "critic_rating": 70.14285714285714,
     "critic_count": 7,
-    "total_rating": 73.25845715029662
+    "total_rating": 73.23784271930717
    },
    "rows": [
     {
@@ -29464,6 +30932,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -29528,6 +30999,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -29591,6 +31065,9 @@
      "Sconto": 68,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -29654,6 +31131,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -29718,6 +31198,9 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -29781,6 +31264,9 @@
      "Sconto": 28,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -29842,6 +31328,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -29904,6 +31393,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -29970,6 +31462,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows"
@@ -30036,6 +31531,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -30104,13 +31602,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -30169,13 +31670,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -30234,6 +31738,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -30299,6 +31806,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -30363,6 +31873,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 10,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -30424,13 +31937,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -30488,12 +32004,15 @@
      "Sconto": 70,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -30534,17 +32053,15 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
-    "rating": 92.85547329985887,
-    "rating_count": 3663,
+    "rating": 92.75227875511142,
+    "rating_count": 3665,
     "critic_rating": 91.53846153846153,
     "critic_count": 13,
-    "total_rating": 92.1969674191602
+    "total_rating": 92.14537014678648
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 3"
-     ],
+     "Libreria": [],
      "Durata": 16.5,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -30553,12 +32070,15 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -30618,6 +32138,9 @@
      "Sconto": 36.363636363636,
      "Selezione": null,
      "Prezzo di listino": 110,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -30681,6 +32204,9 @@
      "Sconto": 44.444444444444,
      "Selezione": null,
      "Prezzo di listino": 90,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -30712,6 +32238,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 80,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -30758,11 +32287,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ziw.jpg",
-    "rating": 90.39135155035702,
-    "rating_count": 1853,
+    "rating": 90.39134482656335,
+    "rating_count": 1854,
     "critic_rating": 95.18181818181819,
     "critic_count": 11,
-    "total_rating": 92.7865848660876
+    "total_rating": 92.78658150419076
    },
    "rows": [
     {
@@ -30777,6 +32306,9 @@
      "Sconto": 40,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -30806,6 +32338,9 @@
      "Sconto": 50,
      "Selezione": null,
      "Prezzo di listino": 40,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -30837,6 +32372,9 @@
      "Sconto": 40,
      "Selezione": null,
      "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -30902,6 +32440,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -30966,12 +32507,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "SNES"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -31030,6 +32574,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 4,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -31093,6 +32640,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -31153,6 +32703,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -31213,6 +32766,9 @@
      "Sconto": 53.333333333333,
      "Selezione": null,
      "Prezzo di listino": 30,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -31277,6 +32833,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 32 bit",
       "Windows",
@@ -31342,6 +32901,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -31406,13 +32968,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -31472,6 +33037,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -31535,6 +33103,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -31597,6 +33168,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -31660,6 +33234,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -31727,6 +33304,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -31790,6 +33370,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -31856,6 +33439,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -31918,6 +33504,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [],
      "Note": null,
      "Dispositivo": [],
@@ -31978,6 +33567,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -32039,6 +33631,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -32102,13 +33697,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -32167,13 +33765,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -32223,9 +33824,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 3"
-     ],
+     "Libreria": [],
      "Durata": 9.5,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -32234,12 +33833,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": "Edizione Essentials",
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -32295,6 +33897,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -32360,13 +33965,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "In corso",
@@ -32426,6 +34034,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -32480,8 +34091,7 @@
    "rows": [
     {
      "Libreria": [
-      "Epic Games",
-      "Disco per Windows"
+      "Epic Games"
      ],
      "Durata": null,
      "Proprietà": "In possesso",
@@ -32491,6 +34101,10 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco",
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -32555,6 +34169,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -32620,6 +34237,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 70,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -32649,6 +34269,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": 60,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -32710,6 +34333,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -32775,6 +34401,9 @@
      "Sconto": 69.444444444444,
      "Selezione": null,
      "Prezzo di listino": 36,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS5"
      ],
@@ -32838,6 +34467,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -32900,6 +34532,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -32964,6 +34599,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -33028,6 +34666,9 @@
      "Sconto": 68,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -33088,6 +34729,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -33151,6 +34795,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -33216,6 +34863,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -33280,6 +34930,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -33344,12 +34997,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "In corso",
@@ -33408,6 +35064,9 @@
      "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 20,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
@@ -33474,6 +35133,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
@@ -33538,6 +35200,9 @@
      "Sconto": 68,
      "Selezione": null,
      "Prezzo di listino": 25,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -33600,6 +35265,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -33664,12 +35332,15 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 5"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
      "Completamento": "In corso",
@@ -33716,9 +35387,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per Windows"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -33727,6 +35396,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -33792,13 +35464,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -33858,13 +35533,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -33923,6 +35601,9 @@
      "Sconto": 47.058823529412,
      "Selezione": null,
      "Prezzo di listino": 17,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS4",
       "PS5"
@@ -33975,9 +35656,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 32.5,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -33986,12 +35665,15 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -34050,6 +35732,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit"
      ],
@@ -34113,12 +35798,15 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "PS3"
      ],
      "Note": "WipEout HD Fury (include l’espansione Fury)",
      "Dispositivo": [
-      "Installato su PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "Completato",
@@ -34174,6 +35862,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],
@@ -34226,9 +35917,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per Windows"
-     ],
+     "Libreria": [],
      "Durata": null,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -34237,6 +35926,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -34301,6 +35993,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "Windows"
      ],
@@ -34357,9 +36052,7 @@
    },
    "rows": [
     {
-     "Libreria": [
-      "Disco per PlayStation 1"
-     ],
+     "Libreria": [],
      "Durata": 15.5,
      "Proprietà": "In possesso",
      "Fine dello sconto": null,
@@ -34368,12 +36061,15 @@
      "Sconto": 0,
      "Selezione": "Preferito",
      "Prezzo di listino": null,
+     "Supporto": [
+      "Disco"
+     ],
      "Piattaforma": [
       "PS1"
      ],
      "Note": null,
      "Dispositivo": [
-      "PlayStation 3"
+      "Installato su PS3"
      ],
      "Lista dei desideri": null,
      "Completamento": "In sospeso",
@@ -34430,13 +36126,16 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "macOS 64 bit",
       "Windows"
      ],
      "Note": null,
      "Dispositivo": [
-      "Installato su MacBook Pro"
+      "Installato su Mac"
      ],
      "Lista dei desideri": null,
      "Completamento": "Da iniziare",
@@ -34493,6 +36192,9 @@
      "Sconto": 0,
      "Selezione": null,
      "Prezzo di listino": null,
+     "Supporto": [
+      "Digitale"
+     ],
      "Piattaforma": [
       "iOS"
      ],

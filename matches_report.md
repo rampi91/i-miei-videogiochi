@@ -204,7 +204,7 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 - **Another World** → Another World (None), tipo Main Game, ID 430660 https://www.igdb.com/games/another-world--8
 - **Peak** → Peak (2025), tipo Main Game, ID 349524 https://www.igdb.com/games/peak--1
 
-## Fiducia alta (titoli senza ID in Notion) (14)
+## Fiducia alta (titoli senza ID in Notion) (15)
 
 - **Cart Life** → Cart Life (2010), tipo Main Game, ID 50179 https://www.igdb.com/games/cart-life
     1. Cart Life (2010), tipo Main Game, piattaforme PC, ID 50179 https://www.igdb.com/games/cart-life
@@ -271,6 +271,12 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     3. Marvel Spider-Man (1991), tipo Main Game, piattaforme Handheld, ID 198900 https://www.igdb.com/games/marvel-spider-man
     4. Marvel's Spider-Man 2 (2023), tipo Main Game, piattaforme PC, PS5, ID 127044 https://www.igdb.com/games/marvels-spider-man-2
     5. Marvel's Spider-Man: The Great Web (?), tipo Main Game, piattaforme PS5, ID 378149 https://www.igdb.com/games/marvels-spider-man-the-great-web
+- **Skull and Bones** → Skull and Bones (2024), tipo Main Game, ID 37062 https://www.igdb.com/games/skull-and-bones
+    1. Skull and Bones (2024), tipo Main Game, piattaforme Series X|S, PC, PS5, ID 37062 https://www.igdb.com/games/skull-and-bones
+    2. House M.D.: Episode 3 - Skull and Bones (2011), tipo Main Game, piattaforme ?, ID 85176 https://www.igdb.com/games/house-m-dot-d-episode-3-skull-and-bones
+    3. Skull and Bones: Season 1 - Raging Tides (?), tipo Season, piattaforme ?, ID 303240 https://www.igdb.com/games/skull-and-bones-season-1-raging-tides
+    4. Skull and Bones: Season 2 - Chorus of Havoc (2024), tipo Season, piattaforme Series X|S, PC, PS5, ID 303241 https://www.igdb.com/games/skull-and-bones-season-2-chorus-of-havoc
+    5. Skull and Bones: Season 3 - Into the Dragon’s Wake (?), tipo Season, piattaforme Series X|S, PC, PS5, ID 305238 https://www.igdb.com/games/skull-and-bones-season-3-into-the-dragons-wake
 - **Super Mario Kart** → Super Mario Kart (1992), tipo Main Game, ID 2332 https://www.igdb.com/games/super-mario-kart
     1. Super Mario Kart (1992), tipo Main Game, piattaforme SNES, Wii, WiiU, New 3DS, SFAM, ID 2332 https://www.igdb.com/games/super-mario-kart
     2. Mario Kart: Super Circuit (2001), tipo Main Game, piattaforme 3DS, WiiU, GBA, ID 2343 https://www.igdb.com/games/mario-kart-super-circuit
@@ -300,4 +306,4 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 ## Gruppo G: ID non trovato su IGDB (refuso?) (0)
 
 
-Riepilogo: alta 14, media 2, bassa 41, nessuna 22, da Notion 443.
+Riepilogo: alta 15, media 2, bassa 41, nessuna 22, da Notion 443.
