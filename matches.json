@@ -2298,33 +2298,6 @@
   "igdb_id": 24905,
   "confidence": "notion"
  },
- "Castlevania Anniversary Collection": {
-  "igdb_id": 116138,
-  "name": "Castlevania Anniversary Collection",
-  "year": 2019,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/castlevania-anniversary-collection",
-  "type": "Bundle",
-  "candidates": [
-   {
-    "igdb_id": 116138,
-    "name": "Castlevania Anniversary Collection",
-    "year": 2019,
-    "url": "https://www.igdb.com/games/castlevania-anniversary-collection",
-    "type": "Bundle",
-    "platforms": "PS4, PC, XONE, Switch"
-   },
-   {
-    "igdb_id": 384321,
-    "name": "Castlevania: Anniversary Collection - Ultimate Edition",
-    "year": 2021,
-    "url": "https://www.igdb.com/games/castlevania-anniversary-collection-ultimate-edition",
-    "type": "Main Game",
-    "platforms": "PS4, Switch"
-   }
-  ],
-  "v": 4
- },
  "SimCity Societies": {
   "igdb_id": 1491,
   "confidence": "notion"

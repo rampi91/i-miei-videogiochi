@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:12:46+00:00",
+ "updated": "2026-12-13T12:39:30+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -1195,7 +1195,7 @@
     "Terza persona"
    ],
    "Ambientazione": "Surreale / onirico",
-   "Saga": null,
+   "Saga": "Anodyne",
    "Anno": 2019,
    "ID IGDB": 104890,
    "igdb_id": 104890,
@@ -1888,7 +1888,7 @@
       "PlayStation Store"
      ],
      "Durata": 13,
-     "Proprietà": "In possesso",
+     "Proprietà": "Non in possesso",
      "Fine dello sconto": null,
      "Copertina": null,
      "Critica": null,
@@ -1906,7 +1906,7 @@
       "Installato su PS3"
      ],
      "Lista dei desideri": "Scartato",
-     "Completamento": "Abbandonato",
+     "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
      "Prezzo scontato": null,
@@ -4196,71 +4196,6 @@
    ]
   },
   {
-   "title": "Castlevania Anniversary Collection",
-   "Genere": [
-    "Azione",
-    "Platform"
-   ],
-   "Caratteristiche": null,
-   "Prospettiva": [
-    "2D laterale"
-   ],
-   "Ambientazione": "Gotico / horror vampiri",
-   "Saga": "Castlevania",
-   "Anno": 2019,
-   "ID IGDB": null,
-   "igdb_id": 116138,
-   "igdb_match": "bassa",
-   "igdb": {
-    "name": "Castlevania Anniversary Collection",
-    "url": "https://www.igdb.com/games/castlevania-anniversary-collection",
-    "year": 2019,
-    "developers": [
-     "Konami Digital Entertainment"
-    ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8kz.jpg",
-    "rating": 79.52861739323369,
-    "rating_count": 20,
-    "critic_rating": 81.0,
-    "critic_count": 3,
-    "total_rating": 80.26430869661684
-   },
-   "rows": [
-    {
-     "Libreria": [
-      "Epic Games"
-     ],
-     "Durata": null,
-     "Proprietà": "In possesso",
-     "Fine dello sconto": null,
-     "Copertina": null,
-     "Critica": null,
-     "Sconto": 0,
-     "Selezione": null,
-     "Prezzo di listino": null,
-     "Supporto": [
-      "Digitale"
-     ],
-     "Piattaforma": [
-      "Windows"
-     ],
-     "Note": null,
-     "Dispositivo": [
-      "Non installato"
-     ],
-     "Lista dei desideri": null,
-     "Completamento": "Non giocabile",
-     "Ricerca": null,
-     "Edizione": [],
-     "Prezzo scontato": null,
-     "Più versioni": false,
-     "Agenda": null,
-     "Trailer": null,
-     "Tipo": []
-    }
-   ]
-  },
-  {
    "title": "Castlevania: Bloodlines",
    "Genere": [
     "Azione",
@@ -4674,7 +4609,7 @@
     "2D laterale"
    ],
    "Ambientazione": "Fantasy / isola fluttuante",
-   "Saga": null,
+   "Saga": "Cave Story",
    "Anno": 2004,
    "ID IGDB": 339021,
    "igdb_id": 339021,
@@ -8714,7 +8649,7 @@
     "Point & click"
    ],
    "Ambientazione": "Surreale / mistero",
-   "Saga": null,
+   "Saga": "Doors",
    "Anno": 2022,
    "ID IGDB": 174803,
    "igdb_id": 174803,
@@ -9180,7 +9115,7 @@
       "PlayStation Store"
      ],
      "Durata": 14,
-     "Proprietà": "In possesso",
+     "Proprietà": "Non in possesso",
      "Fine dello sconto": "2026-08-27",
      "Copertina": null,
      "Critica": null,
@@ -9199,7 +9134,7 @@
       "Installato su PS5"
      ],
      "Lista dei desideri": "Interessante",
-     "Completamento": "Bloccato",
+     "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [
       "Standard"
@@ -9591,7 +9526,7 @@
     "Point & click"
    ],
    "Ambientazione": "Fantascienza / città futuristica",
-   "Saga": null,
+   "Saga": "Escape Machine City",
    "Anno": 2017,
    "ID IGDB": null,
    "igdb_id": 144824,
@@ -13284,7 +13219,7 @@
     "Terza persona"
    ],
    "Ambientazione": "Anni ’80 / soprannaturale / New York",
-   "Saga": null,
+   "Saga": "Ghostbusters",
    "Anno": 2014,
    "ID IGDB": 566,
    "igdb_id": 566,
@@ -14185,11 +14120,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 96.32199162380425,
-    "rating_count": 394,
+    "rating": 96.32637347093164,
+    "rating_count": 396,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 96.49432914523547
+    "total_rating": 96.49652006879916
    },
    "rows": [
     {
@@ -14349,11 +14284,11 @@
      "Nomada Studio"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qv5.jpg",
-    "rating": 80.93699081643477,
-    "rating_count": 574,
+    "rating": 80.93732367539874,
+    "rating_count": 575,
     "critic_rating": 81.25,
     "critic_count": 12,
-    "total_rating": 81.0934954082174
+    "total_rating": 81.09366183769937
    },
    "rows": [
     {
@@ -16344,7 +16279,7 @@
     "Point & click"
    ],
    "Ambientazione": "Horror comico / soprannaturale",
-   "Saga": null,
+   "Saga": "The Darkside Detective",
    "Anno": 2017,
    "ID IGDB": null,
    "igdb_id": null,
@@ -18206,7 +18141,7 @@
     "2D laterale"
    ],
    "Ambientazione": "Medioevo / fantasy",
-   "Saga": null,
+   "Saga": "Kingdom",
    "Anno": 2016,
    "ID IGDB": 24881,
    "igdb_id": 24881,
@@ -18901,7 +18836,7 @@
       "App Store"
      ],
      "Durata": null,
-     "Proprietà": "In possesso",
+     "Proprietà": "Non in possesso",
      "Fine dello sconto": null,
      "Copertina": null,
      "Critica": null,
@@ -18920,7 +18855,7 @@
       "Non installato"
      ],
      "Lista dei desideri": "Scartato",
-     "Completamento": "Abbandonato",
+     "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
      "Prezzo scontato": null,
@@ -18968,7 +18903,7 @@
       "PlayStation Store"
      ],
      "Durata": null,
-     "Proprietà": "In possesso",
+     "Proprietà": "Non in possesso",
      "Fine dello sconto": null,
      "Copertina": null,
      "Critica": null,
@@ -18986,7 +18921,7 @@
       "Non installato"
      ],
      "Lista dei desideri": "Scartato",
-     "Completamento": "Abbandonato",
+     "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
      "Prezzo scontato": null,
@@ -20455,11 +20390,11 @@
      "Insomniac Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.jpg",
-    "rating": 87.08650794589303,
-    "rating_count": 2214,
+    "rating": 87.08640682143209,
+    "rating_count": 2215,
     "critic_rating": 89.6875,
     "critic_count": 16,
-    "total_rating": 88.38700397294652
+    "total_rating": 88.38695341071605
    },
    "rows": [
     {
@@ -22675,7 +22610,7 @@
      "Note": null,
      "Dispositivo": [],
      "Lista dei desideri": "Da valutare",
-     "Completamento": "In sospeso",
+     "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
      "Prezzo scontato": null,
@@ -27009,11 +26944,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.32194659035048,
-    "rating_count": 3981,
+    "rating": 93.32209887742705,
+    "rating_count": 3982,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.69038505988112
+    "total_rating": 93.6904612034194
    },
    "rows": [
     {
@@ -29388,7 +29323,7 @@
     "Terza persona"
    ],
    "Ambientazione": "Islanda / volpe / spiriti",
-   "Saga": null,
+   "Saga": "Spirit of the North",
    "Anno": 2019,
    "ID IGDB": 107141,
    "igdb_id": 107141,
@@ -29498,7 +29433,7 @@
      "Note": null,
      "Dispositivo": [],
      "Lista dei desideri": "Da valutare",
-     "Completamento": "Abbandonato",
+     "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
      "Prezzo scontato": null,
@@ -32869,7 +32804,7 @@
     "2D laterale"
    ],
    "Ambientazione": "Sandbox / elementi / pixel art",
-   "Saga": null,
+   "Saga": "The Sandbox",
    "Anno": 2012,
    "ID IGDB": 16872,
    "igdb_id": 16872,
@@ -33340,7 +33275,7 @@
     "Point & click"
    ],
    "Ambientazione": "Rete di porte / mistero / fratello scomparso",
-   "Saga": null,
+   "Saga": "Through Abandoned",
    "Anno": 2018,
    "ID IGDB": null,
    "igdb_id": 343778,
@@ -34567,7 +34502,7 @@
    ],
    "Prospettiva": null,
    "Ambientazione": "Quiz / cultura generale",
-   "Saga": null,
+   "Saga": "Trivia Crack",
    "Anno": 2013,
    "ID IGDB": 39204,
    "igdb_id": 39204,
@@ -34831,7 +34766,7 @@
    ],
    "Prospettiva": null,
    "Ambientazione": "Treni / ferrovia / biomi / caos cooperativo",
-   "Saga": null,
+   "Saga": "Unrailed",
    "Anno": 2020,
    "ID IGDB": 115201,
    "igdb_id": 115201,
@@ -34939,7 +34874,7 @@
      "Note": null,
      "Dispositivo": [],
      "Lista dei desideri": "Da valutare",
-     "Completamento": "Bloccato",
+     "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
      "Prezzo scontato": null,
@@ -36160,7 +36095,7 @@
    "Caratteristiche": null,
    "Prospettiva": null,
    "Ambientazione": "Pixel art retro / fantasy / coniglio / storia d'amore",
-   "Saga": null,
+   "Saga": "Yeah Bunny",
    "Anno": 2019,
    "ID IGDB": 337091,
    "igdb_id": 337091,

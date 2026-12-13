@@ -27,7 +27,7 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 - **PUSH & POP** → — (?), ID None 
 - **Project Winter 2.0: Cabin Fever** → — (?), ID None 
 
-## Fiducia bassa (41)
+## Fiducia bassa (40)
 
 - **2 Dreams** → Tower Dream 2 (1998), tipo Main Game, ID 382927 https://www.igdb.com/games/tower-dream-2
     1. Tower Dream 2 (1998), tipo Main Game, piattaforme PS1, ID 382927 https://www.igdb.com/games/tower-dream-2
@@ -35,9 +35,6 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     3. How 2 Dreams (2022), tipo Main Game, piattaforme PC, ID 224118 https://www.igdb.com/games/how-2-dreams
     4. Dare to Dream 2 (?), tipo Main Game, piattaforme ?, ID 397567 https://www.igdb.com/games/dare-to-dream-2
     5. Dungeon Dreams 2 (2024), tipo Main Game, piattaforme PC, ID 217296 https://www.igdb.com/games/dungeon-dreams-2
-- **Castlevania Anniversary Collection** → Castlevania Anniversary Collection (2019), tipo Bundle, ID 116138 https://www.igdb.com/games/castlevania-anniversary-collection
-    1. Castlevania Anniversary Collection (2019), tipo Bundle, piattaforme PS4, PC, XONE, Switch, ID 116138 https://www.igdb.com/games/castlevania-anniversary-collection
-    2. Castlevania: Anniversary Collection - Ultimate Edition (2021), tipo Main Game, piattaforme PS4, Switch, ID 384321 https://www.igdb.com/games/castlevania-anniversary-collection-ultimate-edition
 - **Castlevania III: Dracula's Curse** → Castlevania III: Dracula's Curse (1990), tipo Port, ID 1119 https://www.igdb.com/games/castlevania-iii-dracula-s-curse
     1. Castlevania III: Dracula's Curse (1990), tipo Port, piattaforme 3DS, Wii, WiiU, NES, ID 1119 https://www.igdb.com/games/castlevania-iii-dracula-s-curse
     2. Castlevania Chronicles III: Dracula's Curse (2024), tipo Main Game, piattaforme PC, ID 300595 https://www.igdb.com/games/castlevania-chronicles-iii-draculas-curse--1
@@ -306,4 +303,4 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 ## Gruppo G: ID non trovato su IGDB (refuso?) (0)
 
 
-Riepilogo: alta 15, media 2, bassa 41, nessuna 22, da Notion 443.
+Riepilogo: alta 15, media 2, bassa 40, nessuna 22, da Notion 443.
