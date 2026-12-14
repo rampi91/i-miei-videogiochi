@@ -288,5 +288,84 @@
   "year": 2014,
   "score": 63,
   "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Bad North": {
+  "status": "ok",
+  "oc_id": 6515,
+  "name": "Bad North",
+  "year": 2018,
+  "score": 71,
+  "checked": "2026-12-14T05:59:41+00:00"
+ },
+ "Banana Kong": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 21319,
+    "name": "Bombanana!",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 19395,
+    "name": "Bananitro",
+    "dist": 0.6875
+   },
+   {
+    "oc_id": 3482,
+    "name": "Ace Banana",
+    "dist": 0.6
+   }
+  ],
+  "checked": "2026-12-14T05:59:41+00:00"
+ },
+ "Batman: The Telltale Series": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 3676,
+    "name": "BATMAN - The Telltale Series - Season One",
+    "dist": 0.25714284
+   },
+   {
+    "oc_id": 15001,
+    "name": "The Expanse: A Telltale Series",
+    "dist": 0.4722222
+   },
+   {
+    "oc_id": 3675,
+    "name": "BATMAN - The Telltale Series - Episode 5: City of Light",
+    "dist": 0.48000002
+   }
+  ],
+  "checked": "2026-12-14T05:59:41+00:00"
+ },
+ "Batman: The Telltale Series - The Enemy Within": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 3676,
+    "name": "BATMAN - The Telltale Series - Season One",
+    "dist": 0.4583333
+   },
+   {
+    "oc_id": 3675,
+    "name": "BATMAN - The Telltale Series - Episode 5: City of Light",
+    "dist": 0.5645161
+   },
+   {
+    "oc_id": 3470,
+    "name": "BATMAN - The Telltale Series - Episode 3: New World Order",
+    "dist": 0.5555556
+   }
+  ],
+  "checked": "2026-12-14T05:59:41+00:00"
+ },
+ "Beholder": {
+  "status": "ok",
+  "oc_id": 3564,
+  "name": "Beholder",
+  "year": 2016,
+  "score": 76,
+  "checked": "2026-12-14T05:59:41+00:00"
  }
 }

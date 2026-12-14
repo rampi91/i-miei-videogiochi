@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (10)
+## Nessun risultato (13)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -44,8 +44,20 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Another World Mahjong Girl (?), ID OpenCritic 20684, distanza 0.4814815
     - Her World (?), ID OpenCritic 14092, distanza 0.5
     - The World After (?), ID OpenCritic 11450, distanza 0.57142854
+- **Banana Kong** (anno 2013)
+    - Bombanana! (?), ID OpenCritic 21319, distanza 0.6666666
+    - Bananitro (?), ID OpenCritic 19395, distanza 0.6875
+    - Ace Banana (?), ID OpenCritic 3482, distanza 0.6
+- **Batman: The Telltale Series** (anno 2016)
+    - BATMAN - The Telltale Series - Season One (?), ID OpenCritic 3676, distanza 0.25714284
+    - The Expanse: A Telltale Series (?), ID OpenCritic 15001, distanza 0.4722222
+    - BATMAN - The Telltale Series - Episode 5: City of Light (?), ID OpenCritic 3675, distanza 0.48000002
+- **Batman: The Telltale Series - The Enemy Within** (anno 2017)
+    - BATMAN - The Telltale Series - Season One (?), ID OpenCritic 3676, distanza 0.4583333
+    - BATMAN - The Telltale Series - Episode 5: City of Light (?), ID OpenCritic 3675, distanza 0.5645161
+    - BATMAN - The Telltale Series - Episode 3: New World Order (?), ID OpenCritic 3470, distanza 0.5555556
 
 ## Da controllare (anno diverso o più risultati) (0)
 
 
-Riepilogo: voti trovati 9, abbinati senza voto 1, ancora da cercare 374. Richieste oggi: 30 (ricerche 20). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 11, abbinati senza voto 1, ancora da cercare 369. Richieste oggi: 8 (ricerche 6). Fermato: limite giornaliero raggiunto (429).

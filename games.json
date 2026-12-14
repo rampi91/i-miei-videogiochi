@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:33:02+00:00",
+ "updated": "2026-12-14T05:59:33+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -2071,8 +2071,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 71,
+   "opencritic_id": 6515
   },
   {
    "title": "Banana Kong",
@@ -2396,8 +2396,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 76,
+   "opencritic_id": 3564
   },
   {
    "title": "BELOW",
@@ -6652,11 +6652,11 @@
      "Massive Monster"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobbwj.jpg",
-    "rating": 80.87098337407632,
-    "rating_count": 256,
+    "rating": 80.87088779997332,
+    "rating_count": 257,
     "critic_rating": 88.83333333333333,
     "critic_count": 6,
-    "total_rating": 84.85215835370482
+    "total_rating": 84.85211056665332
    },
    "rows": [
     {
@@ -6716,7 +6716,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co62ao.jpg",
     "rating": 84.78163632371087,
-    "rating_count": 940,
+    "rating_count": 941,
     "critic_rating": 86.88235294117646,
     "critic_count": 17,
     "total_rating": 85.83199463244367
@@ -9170,7 +9170,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9ag.jpg",
     "rating": 79.84501318415253,
-    "rating_count": 38,
+    "rating_count": 39,
     "critic_rating": 77.5,
     "critic_count": 2,
     "total_rating": 78.67250659207627
@@ -13197,11 +13197,11 @@
      "Epic Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvcy.jpg",
-    "rating": 70.92110993445489,
+    "rating": 70.92108157887151,
     "rating_count": 1033,
     "critic_rating": 82.6,
     "critic_count": 5,
-    "total_rating": 76.76055496722745
+    "total_rating": 76.76054078943575
    },
    "rows": [
     {
@@ -14416,11 +14416,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.54355365717936,
-    "rating_count": 6093,
+    "rating": 89.54355755605522,
+    "rating_count": 6094,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.84074234583106
+    "total_rating": 88.84074429526899
    },
    "rows": [
     {
@@ -14522,11 +14522,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 96.32941028260083,
-    "rating_count": 398,
+    "rating": 96.33522690907355,
+    "rating_count": 400,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 96.49803847463374
+    "total_rating": 96.5009467878701
    },
    "rows": [
     {
@@ -15537,11 +15537,11 @@
      "Quantic Dream"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaajv.jpg",
-    "rating": 81.45596321172047,
-    "rating_count": 1144,
+    "rating": 81.45523750749075,
+    "rating_count": 1145,
     "critic_rating": 80.25,
     "critic_count": 10,
-    "total_rating": 80.85298160586024
+    "total_rating": 80.85261875374538
    },
    "rows": [
     {
@@ -19361,11 +19361,11 @@
      "DON'T NOD"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r8e.jpg",
-    "rating": 82.98219587298112,
-    "rating_count": 1915,
+    "rating": 82.98227335743238,
+    "rating_count": 1916,
     "critic_rating": 78.83783783783784,
     "critic_count": 7,
-    "total_rating": 80.91001685540948
+    "total_rating": 80.91005559763511
    },
    "rows": [
     {
@@ -27716,11 +27716,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.32217316128549,
-    "rating_count": 3983,
+    "rating": 93.3220321939846,
+    "rating_count": 3984,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.69049834534863
+    "total_rating": 93.69042786169818
    },
    "rows": [
     {
@@ -31187,11 +31187,11 @@
      "Unknown Worlds"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa938.jpg",
-    "rating": 83.00248916332727,
-    "rating_count": 625,
+    "rating": 83.00157908089653,
+    "rating_count": 626,
     "critic_rating": 83.9090909090909,
     "critic_count": 11,
-    "total_rating": 83.4557900362091
+    "total_rating": 83.45533499499372
    },
    "rows": [
     {
