@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:39:30+00:00",
+ "updated": "2026-12-14T00:33:02+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -63,7 +63,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "A Short Hike",
@@ -162,7 +164,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": 87,
+   "opencritic_id": 8025
   },
   {
    "title": "ABZÛ",
@@ -260,7 +264,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "AER Memories of Old",
@@ -286,11 +292,11 @@
      "Daedalic Entertainment"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1v8z.jpg",
-    "rating": 64.73236123586722,
-    "rating_count": 75,
+    "rating": 64.73681694457134,
+    "rating_count": 76,
     "critic_rating": 68.0,
     "critic_count": 4,
-    "total_rating": 66.36618061793361
+    "total_rating": 66.36840847228567
    },
    "rows": [
     {
@@ -327,7 +333,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": 67,
+   "opencritic_id": 5051
   },
   {
    "title": "After Us",
@@ -392,7 +400,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Age of Empires II: The Age of Kings",
@@ -417,11 +427,11 @@
      "Ensemble Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co55xo.jpg",
-    "rating": 86.09969900191162,
-    "rating_count": 1036,
+    "rating": 86.05590911407647,
+    "rating_count": 1037,
     "critic_rating": 80.0,
     "critic_count": 3,
-    "total_rating": 83.04984950095582
+    "total_rating": 83.02795455703824
    },
    "rows": [
     {
@@ -456,7 +466,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Alba: A Wildlife Adventure",
@@ -521,7 +533,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Alien Hominid",
@@ -586,7 +600,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Alto’s Adventure",
@@ -651,7 +667,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Alto’s Odyssey",
@@ -717,7 +735,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Amazing Breaker",
@@ -779,7 +799,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Amnesia: A Machine for Pigs",
@@ -847,7 +869,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Amnesia: Rebirth",
@@ -914,7 +938,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": 78,
+   "opencritic_id": 10381
   },
   {
    "title": "Amnesia: The Bunker",
@@ -981,7 +1007,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": 77,
+   "opencritic_id": 15036
   },
   {
    "title": "Amnesia: The Dark Descent",
@@ -1049,7 +1077,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Among the Sleep",
@@ -1116,7 +1146,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": 66,
+   "opencritic_id": 645
   },
   {
    "title": "Among Trees",
@@ -1181,7 +1213,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": 9695
   },
   {
    "title": "Anodyne 2: Return to Dust",
@@ -1252,7 +1286,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": 72,
+   "opencritic_id": 8138
   },
   {
    "title": "Anomaly Inspector Simulator",
@@ -1317,7 +1353,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Another World",
@@ -1333,22 +1371,22 @@
    "Ambientazione": "Fantascienza aliena",
    "Saga": "Another World",
    "Anno": 1991,
-   "ID IGDB": null,
-   "igdb_id": 430660,
-   "igdb_match": "media",
+   "ID IGDB": 4348,
+   "igdb_id": 4348,
+   "igdb_match": "notion",
    "igdb": {
-    "name": "Another World",
-    "url": "https://www.igdb.com/games/another-world--8",
-    "year": null,
+    "name": "Out of This World",
+    "url": "https://www.igdb.com/games/out-of-this-world",
+    "year": 1991,
     "developers": [
-     "Maelstrom"
+     "Delphine Software"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codez7.jpg",
-    "rating": null,
-    "rating_count": null,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ssg.jpg",
+    "rating": 84.32136492108725,
+    "rating_count": 200,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": null
+    "total_rating": 84.32136492108725
    },
    "rows": [
     {
@@ -1388,7 +1426,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "ARC Raiders",
@@ -1487,7 +1527,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "ASTRO BOT",
@@ -1583,7 +1625,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "ASTRO’s PLAYROOM",
@@ -1609,7 +1653,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9hb4.jpg",
     "rating": 83.95076261057082,
-    "rating_count": 327,
+    "rating_count": 328,
     "critic_rating": 80.83333333333333,
     "critic_count": 6,
     "total_rating": 82.39204797195208
@@ -1649,7 +1693,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": 84,
+   "opencritic_id": 10482
   },
   {
    "title": "Avatar: Frontiers of Pandora",
@@ -1717,7 +1763,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Aven Colony",
@@ -1784,7 +1832,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": 72,
+   "opencritic_id": 4589
   },
   {
    "title": "Back to Bed",
@@ -1851,7 +1901,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": 63,
+   "opencritic_id": 960
   },
   {
    "title": "Back to the Future: The Game",
@@ -1917,7 +1969,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Bad North",
@@ -2016,7 +2070,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Banana Kong",
@@ -2083,7 +2139,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Batman: The Telltale Series",
@@ -2181,7 +2239,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Batman: The Telltale Series - The Enemy Within",
@@ -2266,7 +2326,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Beholder",
@@ -2333,7 +2395,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "BELOW",
@@ -2398,7 +2462,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Beyond Blue",
@@ -2464,7 +2530,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Beyond: Due Anime",
@@ -2528,7 +2596,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Beyond The Plastic Wall",
@@ -2591,7 +2661,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "BioShock",
@@ -2619,7 +2691,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mli.jpg",
     "rating": 86.70917046424941,
-    "rating_count": 3261,
+    "rating_count": 3262,
     "critic_rating": 92.625,
     "critic_count": 8,
     "total_rating": 89.6670852321247
@@ -2661,7 +2733,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "BioShock 2",
@@ -2690,7 +2764,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mlj.jpg",
     "rating": 80.87775112184625,
-    "rating_count": 1124,
+    "rating_count": 1125,
     "critic_rating": 87.0,
     "critic_count": 6,
     "total_rating": 83.93887556092312
@@ -2732,7 +2806,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "BioShock Infinite",
@@ -2758,11 +2834,11 @@
      "Irrational Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2n12.jpg",
-    "rating": 85.64372068776287,
-    "rating_count": 2713,
+    "rating": 85.64424745796393,
+    "rating_count": 2715,
     "critic_rating": 93.21428571428571,
     "critic_count": 14,
-    "total_rating": 89.42900320102429
+    "total_rating": 89.42926658612481
    },
    "rows": [
     {
@@ -2799,7 +2875,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Bit City",
@@ -2863,7 +2941,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Black Book",
@@ -2929,7 +3009,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Blair Witch",
@@ -2995,7 +3077,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Borderlands",
@@ -3063,7 +3147,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Borderlands 2",
@@ -3092,7 +3178,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ba3.jpg",
     "rating": 83.64184215120079,
-    "rating_count": 1880,
+    "rating_count": 1881,
     "critic_rating": 80.70588235294117,
     "critic_count": 17,
     "total_rating": 82.17386225207099
@@ -3132,7 +3218,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Borderlands 3",
@@ -3160,11 +3248,11 @@
      "Gearbox Software"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20r3.jpg",
-    "rating": 76.21397430571977,
-    "rating_count": 600,
+    "rating": 76.23625627159997,
+    "rating_count": 601,
     "critic_rating": 81.0,
     "critic_count": 14,
-    "total_rating": 78.60698715285989
+    "total_rating": 78.61812813579999
    },
    "rows": [
     {
@@ -3202,7 +3290,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Borderlands: The Pre-Sequel",
@@ -3272,7 +3362,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Boxes: Lost Fragments",
@@ -3334,7 +3426,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Braid",
@@ -3399,7 +3493,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Brawlhalla",
@@ -3469,7 +3565,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Breathedge",
@@ -3536,7 +3634,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Bring You Home",
@@ -3601,7 +3701,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Brink",
@@ -3672,7 +3774,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Brothers - A Tale of Two Sons",
@@ -3739,7 +3843,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Bugs Bunny: Lost in Time",
@@ -3803,7 +3909,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Burn It Down",
@@ -3866,7 +3974,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Call of the Sea",
@@ -3933,7 +4043,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Carcassonne",
@@ -4002,7 +4114,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cart Life",
@@ -4064,7 +4178,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Casper: Friends Around the World",
@@ -4126,7 +4242,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Castlevania",
@@ -4141,22 +4259,23 @@
    "Ambientazione": "Gotico / horror vampiri",
    "Saga": "Castlevania",
    "Anno": null,
-   "ID IGDB": null,
-   "igdb_id": 323636,
-   "igdb_match": "alta",
+   "ID IGDB": 1114,
+   "igdb_id": 1114,
+   "igdb_match": "notion",
    "igdb": {
     "name": "Castlevania",
-    "url": "https://www.igdb.com/games/castlevania--7",
-    "year": null,
+    "url": "https://www.igdb.com/games/castlevania",
+    "year": 1986,
     "developers": [
+     "Konami",
      "Konami"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc1uh.jpg",
-    "rating": null,
-    "rating_count": null,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba2o.jpg",
+    "rating": 78.81535195880899,
+    "rating_count": 350,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": null
+    "total_rating": 78.81535195880899
    },
    "rows": [
     {
@@ -4193,7 +4312,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Castlevania: Bloodlines",
@@ -4260,7 +4381,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Castlevania: Dracula X",
@@ -4275,9 +4398,9 @@
    "Ambientazione": "Gotico / horror vampiri",
    "Saga": "Castlevania",
    "Anno": 1995,
-   "ID IGDB": null,
+   "ID IGDB": 16476,
    "igdb_id": 16476,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Castlevania: Dracula X",
     "url": "https://www.igdb.com/games/castlevania-dracula-x",
@@ -4327,7 +4450,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Castlevania II: Belmont's Revenge",
@@ -4394,7 +4519,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Castlevania II: Simon's Quest",
@@ -4462,7 +4589,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Castlevania III: Dracula's Curse",
@@ -4477,9 +4606,9 @@
    "Ambientazione": "Gotico / horror vampiri",
    "Saga": "Castlevania",
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 1119,
    "igdb_id": 1119,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Castlevania III: Dracula's Curse",
     "url": "https://www.igdb.com/games/castlevania-iii-dracula-s-curse",
@@ -4529,7 +4658,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Castlevania: The Adventure",
@@ -4596,7 +4727,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cave Story+",
@@ -4663,7 +4796,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Celeste",
@@ -4762,7 +4897,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Championship Soccer ’94",
@@ -4828,7 +4965,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Chess.com",
@@ -4898,7 +5037,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Chess Ultra",
@@ -4965,7 +5106,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Chuchel",
@@ -5033,7 +5176,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "City of Brass",
@@ -5100,7 +5245,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "COCOON",
@@ -5166,7 +5313,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Collezione Heavy Rain & Beyond: Due Anime",
@@ -5213,7 +5362,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Conarium",
@@ -5279,7 +5430,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Control",
@@ -5348,7 +5501,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "CONTROL Resonant",
@@ -5444,7 +5599,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cozy Grove",
@@ -5510,7 +5667,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Crash Bandicoot",
@@ -5574,7 +5733,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Crash Bandicoot 3: Warped",
@@ -5638,7 +5799,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Crash Team Racing",
@@ -5706,7 +5869,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Crop",
@@ -5768,7 +5933,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cube Escape: Arles",
@@ -5835,7 +6002,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cube Escape: Birthday",
@@ -5902,7 +6071,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cube Escape: Case 23",
@@ -5969,7 +6140,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cube Escape: Harvey’s Box",
@@ -6036,7 +6209,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cube Escape: Paradox",
@@ -6103,7 +6278,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cube Escape: Seasons",
@@ -6170,7 +6347,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cube Escape: The Cave",
@@ -6237,7 +6416,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cube Escape: The Lake",
@@ -6304,7 +6485,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cube Escape: The Mill",
@@ -6371,7 +6554,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cube Escape: Theatre",
@@ -6438,7 +6623,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cult of the Lamb",
@@ -6505,7 +6692,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cuphead",
@@ -6565,7 +6754,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cuphead & The Delicious Last Course",
@@ -6575,9 +6766,9 @@
    "Ambientazione": null,
    "Saga": "Cuphead",
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 210917,
    "igdb_id": 210917,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Cuphead & The Delicious Last Course",
     "url": "https://www.igdb.com/games/cuphead-and-the-delicious-last-course",
@@ -6625,7 +6816,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Cyberpunk 2077",
@@ -6695,7 +6888,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Dakar Desert Rally",
@@ -6763,7 +6958,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Dark Echo",
@@ -6831,7 +7028,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Darkwood",
@@ -6898,7 +7097,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "DARQ",
@@ -6965,7 +7166,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Datura",
@@ -7031,7 +7234,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Dead Cells",
@@ -7058,11 +7263,11 @@
      "Evil Empire"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7jfv.jpg",
-    "rating": 82.88885166020476,
-    "rating_count": 648,
+    "rating": 82.86823248119752,
+    "rating_count": 649,
     "critic_rating": 90.08333333333333,
     "critic_count": 12,
-    "total_rating": 86.48609249676905
+    "total_rating": 86.47578290726543
    },
    "rows": [
     {
@@ -7098,7 +7303,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Dead Format",
@@ -7163,7 +7370,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Dead Island 2",
@@ -7267,7 +7476,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Dead Island: Riptide",
@@ -7336,7 +7547,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Dead Island Series Bundle",
@@ -7384,7 +7597,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Death Coming",
@@ -7451,7 +7666,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Death Stranding",
@@ -7582,7 +7799,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Death Stranding 2: on the Beach",
@@ -7681,7 +7900,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Delores: A Thimbleweed Park Mini-Adventure",
@@ -7750,7 +7971,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Destiny",
@@ -7818,7 +8041,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Destiny 2",
@@ -7892,7 +8117,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Dino Crisis",
@@ -7957,7 +8184,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Directive 8020",
@@ -8056,7 +8285,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Disney Dinosauri",
@@ -8121,7 +8352,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Disney Paperino Operazione Papero",
@@ -8172,7 +8405,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Disney/Pixar Monsters & Co. L’Isola dello Spavento",
@@ -8187,23 +8422,20 @@
    "Ambientazione": "Mostri / Disney Pixar",
    "Saga": null,
    "Anno": 2002,
-   "ID IGDB": null,
-   "igdb_id": 6514,
-   "igdb_match": "bassa",
+   "ID IGDB": 23463,
+   "igdb_id": 23463,
+   "igdb_match": "notion",
    "igdb": {
-    "name": "Monsters, Inc. Scream Team",
-    "url": "https://www.igdb.com/games/monsters-inc-scream-team",
-    "year": 2001,
-    "developers": [
-     "Disney Interactive Studios",
-     "Artificial Mind & Movement"
-    ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3dey.jpg",
-    "rating": 66.7750971582428,
-    "rating_count": 20,
-    "critic_rating": 54.0,
+    "name": "Monsters, Inc.",
+    "url": "https://www.igdb.com/games/monsters-inc",
+    "year": 2002,
+    "developers": [],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1oxd.jpg",
+    "rating": 66.83760492654665,
+    "rating_count": 11,
+    "critic_rating": 55.0,
     "critic_count": 1,
-    "total_rating": 60.3875485791214
+    "total_rating": 60.91880246327332
    },
    "rows": [
     {
@@ -8238,7 +8470,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Disney Speedstorm",
@@ -8307,7 +8541,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Disney’s Aladdin",
@@ -8373,7 +8609,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Disney’s The Jungle Book",
@@ -8440,7 +8678,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Donkey Kong Country",
@@ -8506,7 +8746,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Donkey Kong Country 2: Diddy’s Kong Quest",
@@ -8572,7 +8814,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Doodle God",
@@ -8636,7 +8880,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Doors: Paradox",
@@ -8662,11 +8908,11 @@
      "Big Loop Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coah6d.jpg",
-    "rating": 83.10161833973554,
-    "rating_count": 21,
+    "rating": 77.48881869291358,
+    "rating_count": 22,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 83.10161833973554
+    "total_rating": 77.48881869291358
    },
    "rows": [
     {
@@ -8703,7 +8949,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Dots",
@@ -8768,7 +9016,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Down in Bermuda",
@@ -8836,7 +9086,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Draw With Buddies",
@@ -8890,7 +9142,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Drawful 2",
@@ -8957,7 +9211,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Dreamcage Escape: Two Towers",
@@ -9011,7 +9267,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "DREDGE",
@@ -9147,7 +9405,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Dumb Ways to Die 2: The Games",
@@ -9212,7 +9472,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "EA SPORTS FC Mobile",
@@ -9266,7 +9528,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "El Hijo - A Wild West Tale",
@@ -9331,7 +9595,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "End of Abyss",
@@ -9394,7 +9660,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Escape Funky Island",
@@ -9448,7 +9716,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Escape Logan Estate",
@@ -9513,7 +9783,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Escape Machine City",
@@ -9580,7 +9852,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Everything",
@@ -9646,7 +9920,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "ExeKiller",
@@ -9711,7 +9987,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Extreme Exorcism",
@@ -9813,7 +10091,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "F-Zero",
@@ -9879,7 +10159,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Fallout 2: A Post Nuclear Role Playing Game",
@@ -9934,7 +10216,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Fallout 3",
@@ -9963,11 +10247,11 @@
      "Bethesda Game Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ycw.jpg",
-    "rating": 83.32599770570665,
-    "rating_count": 1792,
+    "rating": 83.32923816778212,
+    "rating_count": 1793,
     "critic_rating": 89.1,
     "critic_count": 10,
-    "total_rating": 86.21299885285333
+    "total_rating": 86.21461908389105
    },
    "rows": [
     {
@@ -10004,7 +10288,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Fallout: A Post Nuclear Role Playing Game",
@@ -10073,7 +10359,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Fallout Tactics: Brotherhood of Steel",
@@ -10140,7 +10428,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Far Cry 2",
@@ -10167,11 +10457,11 @@
      "Ubisoft Montreal"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vpo.jpg",
-    "rating": 72.2348353639203,
-    "rating_count": 573,
+    "rating": 72.07904562794498,
+    "rating_count": 574,
     "critic_rating": 57.66666666666666,
     "critic_count": 6,
-    "total_rating": 64.95075101529348
+    "total_rating": 64.87285614730582
    },
    "rows": [
     {
@@ -10206,7 +10496,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Far Cry 3",
@@ -10233,11 +10525,11 @@
      "Ubisoft Montreal"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vpd.jpg",
-    "rating": 83.42703739438636,
-    "rating_count": 2255,
+    "rating": 83.427160354157,
+    "rating_count": 2257,
     "critic_rating": 89.53333333333333,
     "critic_count": 15,
-    "total_rating": 86.48018536385985
+    "total_rating": 86.48024684374516
    },
    "rows": [
     {
@@ -10274,7 +10566,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Far Cry 3 Blood Dragon",
@@ -10344,7 +10638,9 @@
       "Espansione autonoma"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Far Cry Classic",
@@ -10415,7 +10711,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Faraway 2",
@@ -10482,7 +10780,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Faraway 3",
@@ -10549,7 +10849,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Faraway 4",
@@ -10616,7 +10918,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Faraway 6: Galactic Escape",
@@ -10683,7 +10987,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Faraway: Puzzle Escape",
@@ -10750,7 +11056,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Faraway: Tropic Escape",
@@ -10817,7 +11125,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Farsight",
@@ -10881,7 +11191,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Feist",
@@ -10948,7 +11260,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "FEZ",
@@ -11019,7 +11333,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "FIFA 08",
@@ -11084,7 +11400,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "FIFA 09",
@@ -11149,7 +11467,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "FIFA 10",
@@ -11214,7 +11534,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "FIFA 13",
@@ -11279,7 +11601,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "FIFA 2000",
@@ -11344,7 +11668,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "FIFA 2001",
@@ -11409,7 +11735,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "FIFA 98",
@@ -11475,7 +11803,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "FIFA 99",
@@ -11540,7 +11870,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "FIFA: Road to World Cup 98",
@@ -11608,7 +11940,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Filament",
@@ -11674,7 +12008,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Final Fantasy II",
@@ -11740,7 +12076,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Final Fantasy III",
@@ -11806,7 +12144,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Final Fantasy VII",
@@ -11870,7 +12210,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Final Fantasy VII Rebirth",
@@ -11970,7 +12312,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Final Fantasy VII Rebirth Twin Pack",
@@ -12036,7 +12380,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Final Fantasy VII Remake",
@@ -12235,7 +12581,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Final Fantasy VII Remake & Rebirth Twin Pack",
@@ -12302,7 +12650,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Firewatch",
@@ -12401,7 +12751,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "First Class Trouble",
@@ -12470,7 +12822,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Five Nights at Freddy’s: Into the Pit",
@@ -12495,11 +12849,11 @@
      "Mega Cat Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8rf0.jpg",
-    "rating": 73.04668321998808,
-    "rating_count": 24,
+    "rating": 72.94050514643732,
+    "rating_count": 25,
     "critic_rating": 95.0,
     "critic_count": 1,
-    "total_rating": 84.02334160999405
+    "total_rating": 83.97025257321866
    },
    "rows": [
     {
@@ -12536,7 +12890,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Flat Pack",
@@ -12600,7 +12956,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "For The King",
@@ -12617,22 +12975,22 @@
    "Ambientazione": "Fantasy",
    "Saga": "For The King",
    "Anno": 2017,
-   "ID IGDB": null,
-   "igdb_id": 7528,
-   "igdb_match": "bassa",
+   "ID IGDB": 20331,
+   "igdb_id": 20331,
+   "igdb_match": "notion",
    "igdb": {
-    "name": "King's Quest VIII: The Mask of Eternity",
-    "url": "https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity",
-    "year": 1998,
+    "name": "For the King",
+    "url": "https://www.igdb.com/games/for-the-king",
+    "year": 2018,
     "developers": [
-     "Sierra On-Line"
+     "IronOak Games"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co81eo.jpg",
-    "rating": 84.7505716751522,
-    "rating_count": 15,
-    "critic_rating": null,
-    "critic_count": null,
-    "total_rating": 84.7505716751522
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1hxc.jpg",
+    "rating": 69.35338940267427,
+    "rating_count": 84,
+    "critic_rating": 76.0,
+    "critic_count": 3,
+    "total_rating": 72.67669470133714
    },
    "rows": [
     {
@@ -12669,7 +13027,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "forma.8",
@@ -12737,7 +13097,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "forma.8 GO",
@@ -12804,7 +13166,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Fortnite",
@@ -12876,7 +13240,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "From Dust",
@@ -12939,7 +13305,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Full of Stars",
@@ -13004,7 +13372,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Gear Up",
@@ -13075,7 +13445,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "gen ATLAS",
@@ -13140,7 +13512,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Get aCC_e55",
@@ -13206,7 +13580,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Ghostbusters: The Video Game",
@@ -13276,7 +13652,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Ghost’n Brothers 1-Bit",
@@ -13327,7 +13705,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Ghostrunner 2",
@@ -13394,7 +13774,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Gibbon: Beyond the Trees",
@@ -13460,7 +13842,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "GNOG",
@@ -13524,7 +13908,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Godus",
@@ -13591,7 +13977,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Gone Home",
@@ -13658,7 +14046,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Gran Turismo 2",
@@ -13723,7 +14113,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Gran Turismo 5",
@@ -13788,7 +14180,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Grand Theft Auto",
@@ -13854,7 +14248,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Grand Theft Auto II",
@@ -13881,11 +14277,11 @@
      "DMA Design"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb2.jpg",
-    "rating": 78.47456006018793,
-    "rating_count": 554,
+    "rating": 78.4646360908688,
+    "rating_count": 555,
     "critic_rating": 70.0,
     "critic_count": 1,
-    "total_rating": 74.23728003009396
+    "total_rating": 74.2323180454344
    },
    "rows": [
     {
@@ -13920,7 +14316,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Grand Theft Auto: The Trilogy",
@@ -13988,7 +14386,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Grand Theft Auto V",
@@ -14016,11 +14416,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.5443328441645,
-    "rating_count": 6090,
+    "rating": 89.54355365717936,
+    "rating_count": 6093,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.84113193932363
+    "total_rating": 88.84074234583106
    },
    "rows": [
     {
@@ -14091,7 +14491,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Grand Theft Auto VI",
@@ -14120,11 +14522,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 96.32637347093164,
-    "rating_count": 396,
+    "rating": 96.32941028260083,
+    "rating_count": 398,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 96.49652006879916
+    "total_rating": 96.49803847463374
    },
    "rows": [
     {
@@ -14191,7 +14593,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Gravity Circuit",
@@ -14258,7 +14662,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "GRIS",
@@ -14356,7 +14762,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "GRIS + Neva Bundle",
@@ -14371,9 +14779,9 @@
    "Ambientazione": "Lutto / acquerello / surreale / fiaba / natura",
    "Saga": "GRIS,Neva",
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 320697,
    "igdb_id": 320697,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Gris + Neva Bundle",
     "url": "https://www.igdb.com/games/gris-plus-neva-bundle",
@@ -14422,7 +14830,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "GTA Mission Pack #1: London 1969",
@@ -14490,7 +14900,9 @@
       "Espansione autonoma"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Guacamelee!",
@@ -14557,7 +14969,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Guacamelee! 2",
@@ -14624,7 +15038,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Guacamelee! Super Turbo Championship Edition",
@@ -14691,7 +15107,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Hades",
@@ -14757,7 +15175,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Hades II",
@@ -14783,11 +15203,11 @@
      "Supergiant Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaknx.jpg",
-    "rating": 88.59707375711444,
-    "rating_count": 183,
+    "rating": 88.5974932741587,
+    "rating_count": 184,
     "critic_rating": 93.0,
     "critic_count": 4,
-    "total_rating": 90.79853687855723
+    "total_rating": 90.79874663707935
    },
    "rows": [
     {
@@ -14822,7 +15242,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Haex",
@@ -14889,7 +15311,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Happy Game",
@@ -14955,7 +15379,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Harry Potter e la Pietra Filosofale",
@@ -15020,7 +15446,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Haven",
@@ -15086,7 +15514,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Heavy Rain",
@@ -15096,9 +15526,9 @@
    "Ambientazione": null,
    "Saga": "Heavy Rain",
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 493,
    "igdb_id": 493,
-   "igdb_match": "alta",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Heavy Rain",
     "url": "https://www.igdb.com/games/heavy-rain",
@@ -15148,7 +15578,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "HELI 100",
@@ -15212,7 +15644,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Hell Express",
@@ -15279,7 +15713,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Hoarder",
@@ -15342,7 +15778,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Hob",
@@ -15409,7 +15847,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "hocus",
@@ -15474,7 +15914,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Hogwarts Legacy",
@@ -15543,7 +15985,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Holstin",
@@ -15608,7 +16052,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Home",
@@ -15672,7 +16118,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Homeworld: Deserts of Kharak",
@@ -15738,7 +16186,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Hopetown",
@@ -15802,7 +16252,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Horizon Call of the Mountain",
@@ -15867,7 +16319,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Horizon Forbidden West",
@@ -15895,11 +16349,11 @@
      "Guerrilla Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gvu.jpg",
-    "rating": 85.41400302134241,
-    "rating_count": 388,
+    "rating": 85.40210480759558,
+    "rating_count": 389,
     "critic_rating": 91.8,
     "critic_count": 10,
-    "total_rating": 88.60700151067121
+    "total_rating": 88.60105240379778
    },
    "rows": [
     {
@@ -16000,7 +16454,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Horizon Zero Dawn",
@@ -16028,11 +16484,11 @@
      "Guerrilla Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2una.jpg",
-    "rating": 87.27427781392608,
-    "rating_count": 2497,
+    "rating": 87.266515325079,
+    "rating_count": 2499,
     "critic_rating": 88.84615384615384,
     "critic_count": 26,
-    "total_rating": 88.06021583003997
+    "total_rating": 88.05633458561641
    },
    "rows": [
     {
@@ -16101,7 +16557,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "HUMANKIND",
@@ -16168,7 +16626,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Hyper Light Drifter",
@@ -16267,7 +16727,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Il Detective del lato Oscuro",
@@ -16321,7 +16783,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "In Sound Mind",
@@ -16389,7 +16853,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "inFAMOUS",
@@ -16457,7 +16923,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "inFAMOUS 2",
@@ -16525,7 +16993,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Ingress",
@@ -16592,7 +17062,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "InnerSpace",
@@ -16659,7 +17131,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "INSIDE",
@@ -16731,7 +17205,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Insurmountable",
@@ -16796,7 +17272,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Intergalactic: The Heretic Prophet",
@@ -16859,7 +17337,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Into The Breach",
@@ -16926,7 +17406,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Into the Dim",
@@ -16993,7 +17475,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "ISLANDS: Non-Places",
@@ -17055,7 +17539,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Islets",
@@ -17122,7 +17608,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "It Takes Two",
@@ -17150,11 +17638,11 @@
      "Hazelight Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
-    "rating": 88.39953281891749,
-    "rating_count": 1200,
+    "rating": 88.39956424292886,
+    "rating_count": 1201,
     "critic_rating": 90.26666666666667,
     "critic_count": 15,
-    "total_rating": 89.33309974279209
+    "total_rating": 89.33311545479776
    },
    "rows": [
     {
@@ -17192,7 +17680,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "JELLIES!",
@@ -17256,7 +17746,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Jelly Splash",
@@ -17308,7 +17800,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "JETT: La Sponda Lontana + Con il Tempo",
@@ -17361,7 +17855,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Jotun",
@@ -17429,7 +17925,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Journey",
@@ -17497,7 +17995,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Jurassic World Evolution 2",
@@ -17564,7 +18064,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Just Cause 4",
@@ -17632,7 +18134,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Just Die Already",
@@ -17699,7 +18203,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "KAMI 2",
@@ -17763,7 +18269,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Kenshō",
@@ -17825,7 +18333,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "KID A MNESIA EXHIBITION",
@@ -17925,7 +18435,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Kid Dracula",
@@ -17992,7 +18504,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "King Rabbit - Puzzle",
@@ -18060,7 +18574,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Kingdom Come: Deliverance",
@@ -18128,7 +18644,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Kingdom: New Lands",
@@ -18198,7 +18716,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Kingdom Two Crowns",
@@ -18267,7 +18787,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Last Day of June",
@@ -18333,7 +18855,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Last Harbor",
@@ -18398,7 +18922,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Last Voyage",
@@ -18462,7 +18988,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Leap Day",
@@ -18529,7 +19057,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "LEGO Builder’s Journey",
@@ -18595,7 +19125,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "LEGO Star Wars: La Saga Completa",
@@ -18665,7 +19197,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Let It Die",
@@ -18733,7 +19267,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "LET IT DIE",
@@ -18798,7 +19334,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Life Is Strange",
@@ -18866,7 +19404,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Life is Strange 2",
@@ -18932,7 +19472,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Lifeless Moon",
@@ -18996,7 +19538,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Lifeless Planet",
@@ -19062,7 +19606,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Light No Fire",
@@ -19129,7 +19675,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Limbo",
@@ -19156,11 +19704,11 @@
      "Playdead"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qrs.jpg",
-    "rating": 80.94203866846264,
-    "rating_count": 1636,
+    "rating": 80.93862994670869,
+    "rating_count": 1637,
     "critic_rating": 84.0,
     "critic_count": 10,
-    "total_rating": 82.47101933423133
+    "total_rating": 82.46931497335434
    },
    "rows": [
     {
@@ -19199,7 +19747,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Linea: Illuminazione interior",
@@ -19250,7 +19800,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Little Devil Inside",
@@ -19311,7 +19863,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Little Nightmares",
@@ -19445,7 +19999,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Little Nightmares I & II Bundle",
@@ -19498,7 +20054,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Little Nightmares II",
@@ -19599,7 +20157,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Little Nightmares III",
@@ -19702,7 +20262,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "LittleBigPlanet",
@@ -19769,7 +20331,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Lofsöng",
@@ -19832,7 +20396,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Logos Quiz",
@@ -19894,7 +20460,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Lorelei and the Laser Eyes",
@@ -19960,7 +20528,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "LOVE",
@@ -20025,7 +20595,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Luto",
@@ -20091,7 +20663,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Maneater",
@@ -20161,7 +20735,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mario Kart Tour",
@@ -20229,7 +20805,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mark of the Deep",
@@ -20296,7 +20874,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mars: Mars",
@@ -20362,7 +20942,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Marvel’s Spider-Man",
@@ -20391,7 +20973,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.jpg",
     "rating": 87.08640682143209,
-    "rating_count": 2215,
+    "rating_count": 2216,
     "critic_rating": 89.6875,
     "critic_count": 16,
     "total_rating": 88.38695341071605
@@ -20463,7 +21045,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Marvel’s Spider-Man 2",
@@ -20491,11 +21075,11 @@
      "Insomniac Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg1k.jpg",
-    "rating": 84.47486870728741,
-    "rating_count": 399,
+    "rating": 84.47448662076877,
+    "rating_count": 400,
     "critic_rating": 82.33333333333333,
     "critic_count": 12,
-    "total_rating": 83.40410102031038
+    "total_rating": 83.40390997705106
    },
    "rows": [
     {
@@ -20562,7 +21146,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Marvel’s Spider-Man: Miles Morales",
@@ -20579,22 +21165,22 @@
    "Ambientazione": "New York / supereroi / Marvel",
    "Saga": "Spider-Man",
    "Anno": null,
-   "ID IGDB": null,
-   "igdb_id": 134581,
-   "igdb_match": "bassa",
+   "ID IGDB": 139968,
+   "igdb_id": 139968,
+   "igdb_match": "notion",
    "igdb": {
-    "name": "Marvel's Spider-Man: Miles Morales",
-    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales",
+    "name": "Marvel's Spider-Man: Miles Morales - Launch Edition",
+    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-launch-edition",
     "year": 2020,
     "developers": [
      "Insomniac Games"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg1j.jpg",
-    "rating": 79.69316329293434,
-    "rating_count": 593,
-    "critic_rating": 88.625,
-    "critic_count": 16,
-    "total_rating": 84.15908164646717
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ujf.jpg",
+    "rating": 88.56744741000107,
+    "rating_count": 18,
+    "critic_rating": null,
+    "critic_count": null,
+    "total_rating": 88.56744741000107
    },
    "rows": [
     {
@@ -20630,7 +21216,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Marvel’s Spider-Man: Miles Morales Ultimate Edition",
@@ -20647,9 +21235,9 @@
    "Ambientazione": "New York / supereroi / Marvel",
    "Saga": "Spider-Man",
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 138947,
    "igdb_id": 138947,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Marvel's Spider-Man: Miles Morales - Ultimate Edition",
     "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition",
@@ -20699,7 +21287,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mass Effect",
@@ -20727,7 +21317,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x7o.jpg",
     "rating": 86.1582882968669,
-    "rating_count": 2572,
+    "rating_count": 2573,
     "critic_rating": 88.5,
     "critic_count": 4,
     "total_rating": 87.32914414843344
@@ -20765,7 +21355,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mass Effect 2",
@@ -20792,11 +21384,11 @@
      "BioWare Edmonton"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20ac.jpg",
-    "rating": 91.19215840158967,
-    "rating_count": 2807,
+    "rating": 91.1922359867362,
+    "rating_count": 2808,
     "critic_rating": 95.6,
     "critic_count": 9,
-    "total_rating": 93.39607920079483
+    "total_rating": 93.3961179933681
    },
    "rows": [
     {
@@ -20831,7 +21423,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mass Effect 3",
@@ -20858,11 +21452,11 @@
      "BioWare Edmonton"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x7q.jpg",
-    "rating": 85.22346770385161,
-    "rating_count": 1863,
+    "rating": 85.2277140009363,
+    "rating_count": 1864,
     "critic_rating": 90.8125,
     "critic_count": 14,
-    "total_rating": 88.0179838519258
+    "total_rating": 88.02010700046816
    },
    "rows": [
     {
@@ -20897,7 +21491,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mega Zombie",
@@ -20964,7 +21560,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "METAL SLUG 2",
@@ -21032,7 +21630,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "METAL SLUG 3",
@@ -21099,7 +21699,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Midnight Ghost Hunt",
@@ -21168,7 +21770,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Midnight Scenes: A Safe Place",
@@ -21233,7 +21837,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Midnight Scenes Episode 2",
@@ -21302,7 +21908,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Midnight Scenes: From the Woods",
@@ -21367,7 +21975,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Midnight Scenes: The Highway",
@@ -21436,7 +22046,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Midnight Scenes: The Nanny",
@@ -21501,7 +22113,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mindsweeper: Puzzle Adventure",
@@ -21552,7 +22166,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Minute Of Islands",
@@ -21619,7 +22235,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "MIO: Memories in Orbit",
@@ -21683,7 +22301,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mixtape",
@@ -21747,7 +22367,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mondiali FIFA 2002",
@@ -21799,7 +22421,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Monster Racer",
@@ -21863,7 +22487,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Monument Valley",
@@ -21888,11 +22514,11 @@
      "Ustwo Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaeoe.jpg",
-    "rating": 76.25823629039998,
-    "rating_count": 232,
+    "rating": 76.26456375693625,
+    "rating_count": 233,
     "critic_rating": 89.66666666666667,
     "critic_count": 3,
-    "total_rating": 82.96245147853332
+    "total_rating": 82.96561521180146
    },
    "rows": [
     {
@@ -21932,7 +22558,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Monument Valley 2",
@@ -22003,7 +22631,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Monument Valley 3",
@@ -22069,7 +22699,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Moto Racer",
@@ -22133,7 +22765,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Moving Out",
@@ -22201,7 +22835,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Moving Out 2",
@@ -22303,7 +22939,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Moving Out + Moving Out 2 Bundle",
@@ -22372,7 +23010,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mr. Square",
@@ -22423,7 +23063,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mushroom 11",
@@ -22487,7 +23129,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Mutazione",
@@ -22555,7 +23199,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "My First Gran Turismo",
@@ -22621,7 +23267,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "NBA Jam",
@@ -22690,7 +23338,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "NBA Live 98",
@@ -22754,7 +23404,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Neva",
@@ -22853,7 +23505,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Neva: Prologue",
@@ -22921,7 +23575,9 @@
       "Espansione autonoma"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Never Alone (Kisima Ingitchuna)",
@@ -22990,7 +23646,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "NEVER LOOK BACK",
@@ -23052,7 +23710,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "NO LAW",
@@ -23118,7 +23778,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "No Man’s Sky",
@@ -23189,7 +23851,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Nobody Wants to Die",
@@ -23287,7 +23951,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "NODE",
@@ -23352,7 +24018,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Nomi Cose Città",
@@ -23406,7 +24074,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Observation",
@@ -23470,7 +24140,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Occupy White Walls",
@@ -23534,7 +24206,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Oddworld: Abe’s Exoddus",
@@ -23601,7 +24275,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Oddworld: Abe’s Oddysee",
@@ -23668,7 +24344,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Old Man’s Journey",
@@ -23736,7 +24414,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Once Human",
@@ -23807,7 +24487,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Once Upon a Tower",
@@ -23873,7 +24555,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Only If",
@@ -23941,7 +24625,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Only One",
@@ -24003,7 +24689,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "ONTOS",
@@ -24067,7 +24755,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Out of Line",
@@ -24132,7 +24822,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Outer Wilds",
@@ -24159,11 +24851,11 @@
      "Mobius Digital"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65ac.jpg",
-    "rating": 89.28342617929337,
-    "rating_count": 901,
+    "rating": 89.26777164805367,
+    "rating_count": 902,
     "critic_rating": 84.71428571428571,
     "critic_count": 7,
-    "total_rating": 86.99885594678955
+    "total_rating": 86.9910286811697
    },
    "rows": [
     {
@@ -24199,7 +24891,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Overland",
@@ -24267,7 +24961,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Oxenfree",
@@ -24335,7 +25031,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Oxenfree II: Lost Signals",
@@ -24400,7 +25098,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Pacific Drive",
@@ -24467,7 +25167,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "PAKO 2",
@@ -24535,7 +25237,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "PAKO 3",
@@ -24637,7 +25341,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "PAKO 4",
@@ -24700,7 +25406,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "PAKO - Car Chase Simulator",
@@ -24768,7 +25476,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "PAKO Forever",
@@ -24835,7 +25545,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Pako Highway",
@@ -24902,7 +25614,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "PAKO Lite",
@@ -24956,7 +25670,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Palia",
@@ -25057,7 +25773,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Pathfinder: Kingmaker",
@@ -25124,7 +25842,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Pathway",
@@ -25191,7 +25911,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Pavilion",
@@ -25259,7 +25981,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Peak",
@@ -25324,7 +26048,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Peregrin",
@@ -25388,7 +26114,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Pilgrims",
@@ -25455,7 +26183,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Pixel People",
@@ -25519,7 +26249,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Planet of Lana",
@@ -25587,7 +26319,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Planet of Lana II",
@@ -25653,7 +26387,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Platform Panic",
@@ -25720,7 +26456,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Pode",
@@ -25787,7 +26525,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "PRAGMATA",
@@ -25886,7 +26626,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Pretentious Game",
@@ -25949,7 +26691,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Prey",
@@ -26082,7 +26826,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Prince of Persia",
@@ -26148,7 +26894,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Prince of Persia 2: The Shadow and the Flame",
@@ -26216,7 +26964,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Prince of Persia The Lost Crown",
@@ -26282,7 +27032,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Project Shadowglass",
@@ -26347,7 +27099,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Project Winter 2.0: Cabin Fever",
@@ -26403,7 +27157,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "PUSH & POP",
@@ -26454,7 +27210,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Quake III Arena",
@@ -26521,7 +27279,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Quite a Ride",
@@ -26585,7 +27345,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Rain",
@@ -26653,7 +27415,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Rayman 2: The Great Escape",
@@ -26717,7 +27481,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Rayman Legends",
@@ -26785,7 +27551,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "RECUR",
@@ -26848,7 +27616,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Red Dead Redemption",
@@ -26917,7 +27687,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Red Dead Redemption 2",
@@ -26944,11 +27716,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.32209887742705,
-    "rating_count": 3982,
+    "rating": 93.32217316128549,
+    "rating_count": 3983,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.6904612034194
+    "total_rating": 93.69049834534863
    },
    "rows": [
     {
@@ -26985,7 +27757,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Red Dead Redemption: Terrore dall’Oltretomba",
@@ -27054,7 +27828,9 @@
       "Espansione autonoma"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Redungeon",
@@ -27119,7 +27895,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Resident Evil Revelations 2",
@@ -27186,7 +27964,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Return to Monkey Island",
@@ -27251,7 +28031,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Returnal",
@@ -27316,7 +28098,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "RGB Express",
@@ -27382,7 +28166,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "RiME",
@@ -27481,7 +28267,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Rinthine",
@@ -27546,7 +28334,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Rise of the Tomb Raider: 20 Years Celebration",
@@ -27613,7 +28403,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Rising Storm 2: Vietnam",
@@ -27683,7 +28475,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Risk of Rain 2",
@@ -27753,7 +28547,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Road 96",
@@ -27818,7 +28614,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Robocraft",
@@ -27889,7 +28687,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Rust Bucket",
@@ -27953,7 +28753,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Ruzzle",
@@ -28017,7 +28819,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Sable",
@@ -28117,7 +28921,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Sackboy: una grande avventura",
@@ -28144,11 +28950,11 @@
      "Sumo Digital"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4522.jpg",
-    "rating": 77.84836876152845,
-    "rating_count": 93,
+    "rating": 77.86191800678927,
+    "rating_count": 94,
     "critic_rating": 85.3,
     "critic_count": 10,
-    "total_rating": 81.57418438076422
+    "total_rating": 81.58095900339464
    },
    "rows": [
     {
@@ -28183,7 +28989,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Sail Forth",
@@ -28250,7 +29058,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Samorost 1",
@@ -28317,7 +29127,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Samorost 2",
@@ -28384,7 +29196,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Samorost 3",
@@ -28453,7 +29267,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "ScourgeBringer",
@@ -28521,7 +29337,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Seashine",
@@ -28586,7 +29404,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Security 51",
@@ -28651,7 +29471,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Shadow of the Tomb Raider",
@@ -28678,11 +29500,11 @@
      "Crystal Dynamics"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vcn.jpg",
-    "rating": 77.51896105143655,
-    "rating_count": 699,
+    "rating": 77.51845666684547,
+    "rating_count": 700,
     "critic_rating": 80.0,
     "critic_count": 17,
-    "total_rating": 78.75948052571827
+    "total_rating": 78.75922833342273
    },
    "rows": [
     {
@@ -28721,7 +29543,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "She Remembered Caterpillars",
@@ -28788,7 +29612,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Sid Meier’s Civilization VI",
@@ -28814,7 +29640,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaqr.jpg",
     "rating": 79.89738744181754,
-    "rating_count": 638,
+    "rating_count": 639,
     "critic_rating": 87.4,
     "critic_count": 20,
     "total_rating": 83.64869372090877
@@ -28854,7 +29680,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "SimCity 3000",
@@ -28918,7 +29746,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "SimCity BuildIt",
@@ -28984,7 +29814,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "SimCity Societies",
@@ -29048,7 +29880,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Skull and Bones",
@@ -29108,7 +29942,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Sky: Figli della Luce",
@@ -29180,7 +30016,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Smash Hit",
@@ -29246,7 +30084,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Somerville",
@@ -29311,7 +30151,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Spirit of the North",
@@ -29377,7 +30219,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Splitgate",
@@ -29444,7 +30288,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "SPLITGATE: Arena Reloaded",
@@ -29514,7 +30360,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "STALCRAFT: X",
@@ -29582,7 +30430,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "STALZONE",
@@ -29652,7 +30502,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "STAR WARS: Squadrons",
@@ -29722,7 +30574,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Starfield",
@@ -29751,11 +30605,11 @@
      "Bethesda Game Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co39vv.jpg",
-    "rating": 71.37272939742648,
+    "rating": 71.3259690470072,
     "rating_count": 353,
     "critic_rating": 85.4,
     "critic_count": 10,
-    "total_rating": 78.38636469871324
+    "total_rating": 78.3629845235036
    },
    "rows": [
     {
@@ -29822,7 +30676,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Starman",
@@ -29887,7 +30743,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Stealth Inc 2: A Game of Clones",
@@ -29958,7 +30816,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Stealth Inc: A Clone in the Dark",
@@ -30027,7 +30887,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Stories Untold",
@@ -30094,7 +30956,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Stranger Cases",
@@ -30157,7 +31021,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Styx: Master of Shadows",
@@ -30223,7 +31089,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Styx: Shards of Darkness",
@@ -30289,7 +31157,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Subnautica",
@@ -30357,7 +31227,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Subnautica: Below Zero",
@@ -30374,9 +31246,9 @@
    "Ambientazione": "Pianeta alieno ghiacciato / oceano",
    "Saga": "Subnautica",
    "Anno": null,
-   "ID IGDB": null,
+   "ID IGDB": 107315,
    "igdb_id": 107315,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Subnautica: Below Zero",
     "url": "https://www.igdb.com/games/subnautica-below-zero",
@@ -30425,7 +31297,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "SUPER BUILD",
@@ -30489,7 +31363,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Super Castlevania IV",
@@ -30556,7 +31432,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Super Dangerous Dungeons",
@@ -30621,7 +31499,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Super Mario Kart",
@@ -30689,7 +31569,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Super Mario Run",
@@ -30756,7 +31638,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Super Mario World",
@@ -30822,7 +31706,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Super Meat Boy Forever",
@@ -30889,7 +31775,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Super Space Club",
@@ -30956,7 +31844,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "SUPERHOT",
@@ -31020,7 +31910,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Supraland",
@@ -31088,7 +31980,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Sword & Sworcery",
@@ -31155,7 +32049,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Sword of the Sea",
@@ -31219,7 +32115,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Battle of Polytopia",
@@ -31286,7 +32184,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Birdcage",
@@ -31350,7 +32250,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Bridge",
@@ -31420,7 +32322,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Captain",
@@ -31489,7 +32393,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Cave",
@@ -31560,7 +32466,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Darkside Detective: A Fumble in the Dark",
@@ -31628,7 +32536,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The End is Nigh",
@@ -31695,7 +32605,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Forest Quartet",
@@ -31763,7 +32675,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Frostrune",
@@ -31828,7 +32742,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Gardens Between",
@@ -31895,7 +32811,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Invincible",
@@ -31961,7 +32879,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Last of Us",
@@ -31988,11 +32908,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
-    "rating": 92.752391245816,
-    "rating_count": 3665,
+    "rating": 92.75248197094719,
+    "rating_count": 3666,
     "critic_rating": 91.53846153846153,
     "critic_count": 13,
-    "total_rating": 92.14542639213877
+    "total_rating": 92.14547175470436
    },
    "rows": [
     {
@@ -32027,7 +32947,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Last of Us Complete",
@@ -32093,7 +33015,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Last of Us Parte I",
@@ -32120,11 +33044,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1gq.jpg",
-    "rating": 92.8386640885946,
-    "rating_count": 829,
+    "rating": 92.83784584912682,
+    "rating_count": 830,
     "critic_rating": 77.33333333333333,
     "critic_count": 12,
-    "total_rating": 85.08599871096396
+    "total_rating": 85.08558959123008
    },
    "rows": [
     {
@@ -32195,7 +33119,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Last of Us Parte II",
@@ -32223,7 +33149,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ziw.jpg",
     "rating": 90.39119528092151,
-    "rating_count": 1855,
+    "rating_count": 1856,
     "critic_rating": 95.18181818181819,
     "critic_count": 11,
     "total_rating": 92.78650673136985
@@ -32329,7 +33255,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Last Stand: Aftermath",
@@ -32397,7 +33325,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Legend of Zelda: Link’s Awakening DX",
@@ -32464,7 +33394,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Librarian",
@@ -32529,7 +33461,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Lift",
@@ -32595,7 +33529,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Lost Wild",
@@ -32658,7 +33594,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Midnight Walk",
@@ -32721,7 +33659,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Mooseman",
@@ -32792,7 +33732,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Sandbox",
@@ -32858,7 +33800,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Silent Age",
@@ -32926,7 +33870,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Stone of Madness",
@@ -32994,7 +33940,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Supper",
@@ -33060,7 +34008,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Trail",
@@ -33125,7 +34075,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Vanishing of Ethan Carter",
@@ -33193,7 +34145,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "The Witness",
@@ -33262,7 +34216,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Through Abandoned",
@@ -33327,7 +34283,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Ticket to Ride",
@@ -33397,7 +34355,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Timelie",
@@ -33457,7 +34417,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Tiny Hero Courier",
@@ -33522,7 +34484,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Tiny Thief",
@@ -33588,7 +34552,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "To the Moon",
@@ -33655,7 +34621,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "TOEM",
@@ -33723,7 +34691,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Tom Clancy’s Ghost Recon Advanced Warfighter 2",
@@ -33790,7 +34760,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Tomb of the Mask",
@@ -33854,7 +34826,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Tomb Raider",
@@ -33880,11 +34854,11 @@
      "Crystal Dynamics"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rbu.jpg",
-    "rating": 81.54458746031638,
-    "rating_count": 2410,
+    "rating": 81.54444528681131,
+    "rating_count": 2411,
     "critic_rating": 84.64285714285714,
     "critic_count": 14,
-    "total_rating": 83.09372230158675
+    "total_rating": 83.09365121483422
    },
    "rows": [
     {
@@ -33924,7 +34898,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Tomb Raider I",
@@ -33939,9 +34915,9 @@
    "Ambientazione": "Avventura archeologica",
    "Saga": "Tomb Raider",
    "Anno": 1996,
-   "ID IGDB": null,
+   "ID IGDB": 912,
    "igdb_id": 912,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Tomb Raider",
     "url": "https://www.igdb.com/games/tomb-raider",
@@ -33991,7 +34967,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Tomb Raider II",
@@ -34059,7 +35037,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Tomb Raider III",
@@ -34074,9 +35054,9 @@
    "Ambientazione": "Avventura archeologica",
    "Saga": "Tomb Raider",
    "Anno": 1998,
-   "ID IGDB": null,
+   "ID IGDB": 1157,
    "igdb_id": 1157,
-   "igdb_match": "bassa",
+   "igdb_match": "notion",
    "igdb": {
     "name": "Tomb Raider III: Adventures of Lara Croft",
     "url": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft",
@@ -34126,7 +35106,9 @@
       "Rimasterizzato"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Tomb Raider: Legacy of Atlantis",
@@ -34224,7 +35206,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Tower Fortress",
@@ -34290,7 +35274,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Towers of Aghasba",
@@ -34356,7 +35342,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Transistor",
@@ -34425,7 +35413,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Triple Town",
@@ -34489,7 +35479,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Trivia Crack",
@@ -34556,7 +35548,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Twelve Minutes",
@@ -34622,7 +35616,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Two Dots",
@@ -34686,7 +35682,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Universe for Sale",
@@ -34752,7 +35750,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Unrailed!",
@@ -34820,7 +35820,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Unravel",
@@ -34885,7 +35887,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Unravel Two",
@@ -34954,7 +35958,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Untitled Goose Game",
@@ -35019,7 +36025,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Unturned",
@@ -35091,7 +36099,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Viewfinder",
@@ -35156,7 +36166,9 @@
       "Demo"
      ]
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Virtual City Playground",
@@ -35222,7 +36234,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Void Bastards",
@@ -35289,7 +36303,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Warcraft II: Tides of Darkness",
@@ -35353,7 +36369,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "WARP",
@@ -35422,7 +36440,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "What Never Was",
@@ -35491,7 +36511,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "WHAT THE GOLF?",
@@ -35557,7 +36579,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Wild Arms",
@@ -35622,7 +36646,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Wild n Chill",
@@ -35687,7 +36713,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "WipEout HD",
@@ -35755,7 +36783,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Words By Post",
@@ -35819,7 +36849,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "World Cup 98",
@@ -35844,11 +36876,11 @@
      "EA Canada"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co207z.jpg",
-    "rating": 78.85684972633736,
-    "rating_count": 38,
+    "rating": 78.87062890538016,
+    "rating_count": 39,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 78.85684972633736
+    "total_rating": 78.87062890538016
    },
    "rows": [
     {
@@ -35883,7 +36915,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "World of Anterra",
@@ -35948,7 +36982,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Worms World Party",
@@ -36018,7 +37054,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Worse Than Death",
@@ -36084,7 +37122,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   },
   {
    "title": "Yeah Bunny 2",
@@ -36149,7 +37189,9 @@
      "Trailer": null,
      "Tipo": []
     }
-   ]
+   ],
+   "critica": null,
+   "opencritic_id": null
   }
  ]
 }

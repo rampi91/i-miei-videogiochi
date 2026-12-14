@@ -1,0 +1,292 @@
+{
+ "2 Dreams": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 8786,
+    "name": "Dreams",
+    "dist": 0.22222221
+   },
+   {
+    "oc_id": 10098,
+    "name": "Dreams VR",
+    "dist": 0.4166667
+   },
+   {
+    "oc_id": 3267,
+    "name": "Mimpi Dreams",
+    "dist": 0.5333333
+   }
+  ],
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "A Short Hike": {
+  "status": "ok",
+  "oc_id": 8025,
+  "name": "A Short Hike",
+  "year": 2019,
+  "score": 87,
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "ABZÛ": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 1607,
+    "name": "Abzu",
+    "dist": 0.57142854
+   },
+   {
+    "oc_id": 15469,
+    "name": "ABRISS",
+    "dist": 0.8
+   },
+   {
+    "oc_id": 14967,
+    "name": "Abalon",
+    "dist": 0.8
+   }
+  ],
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "AER Memories of Old": {
+  "status": "ok",
+  "oc_id": 5051,
+  "name": "AER: Memories of Old",
+  "year": 2017,
+  "score": 67,
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "ASTRO’s PLAYROOM": {
+  "status": "ok",
+  "oc_id": 10482,
+  "name": "Astro's Playroom",
+  "year": 2020,
+  "score": 84,
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Age of Empires II: The Age of Kings": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 21468,
+    "name": "Age of Empires II: The Viking Sagas",
+    "dist": 0.38461536
+   },
+   {
+    "oc_id": 11623,
+    "name": "Age of Empires IV",
+    "dist": 0.46666664
+   },
+   {
+    "oc_id": 3679,
+    "name": "Age of Empires 2 HD: Rise of the Rajas",
+    "dist": 0.55813956
+   }
+  ],
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Alien Hominid": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 15778,
+    "name": "Alien Hominid HD",
+    "dist": 0.125
+   },
+   {
+    "oc_id": 15783,
+    "name": "Alien Hominid Invasion",
+    "dist": 0.39130437
+   },
+   {
+    "oc_id": 3897,
+    "name": "Aliens Go Home Run",
+    "dist": 0.68
+   }
+  ],
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Alto’s Adventure": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 13195,
+    "name": "Peppy's Adventure",
+    "dist": 0.45454544
+   },
+   {
+    "oc_id": 20392,
+    "name": "Spica Adventure",
+    "dist": 0.47619045
+   },
+   {
+    "oc_id": 18147,
+    "name": "Tsetseg's Adventure",
+    "dist": 0.47826087
+   }
+  ],
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Alto’s Odyssey": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 15403,
+    "name": "Orbo's Odyssey",
+    "dist": 0.4736842
+   },
+   {
+    "oc_id": 1407,
+    "name": "Abyss Odyssey",
+    "dist": 0.5263158
+   },
+   {
+    "oc_id": 14048,
+    "name": "Harmony's Odyssey",
+    "dist": 0.5652174
+   }
+  ],
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Amazing Breaker": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 8705,
+    "name": "Amazing Brick Breaker",
+    "dist": 0.19999999
+   },
+   {
+    "oc_id": 14382,
+    "name": "Altair Breaker",
+    "dist": 0.5909091
+   },
+   {
+    "oc_id": 2257,
+    "name": "Blitz Breaker",
+    "dist": 0.61904764
+   }
+  ],
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Amnesia: A Machine for Pigs": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 21097,
+    "name": "Machine Party",
+    "dist": 0.70967746
+   },
+   {
+    "oc_id": 6457,
+    "name": "Meme Machine",
+    "dist": 0.73333335
+   },
+   {
+    "oc_id": 1912,
+    "name": "Amnesia: Memories",
+    "dist": 0.7352941
+   }
+  ],
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Amnesia: Rebirth": {
+  "status": "ok",
+  "oc_id": 10381,
+  "name": "Amnesia: Rebirth",
+  "year": 2020,
+  "score": 78,
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Amnesia: The Bunker": {
+  "status": "ok",
+  "oc_id": 15036,
+  "name": "Amnesia: The Bunker",
+  "year": 2023,
+  "score": 77,
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Amnesia: The Dark Descent": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 11834,
+    "name": "Descent: Legends of the Dark",
+    "dist": 0.54285717
+   },
+   {
+    "oc_id": 15096,
+    "name": "Aliens: Dark Descent",
+    "dist": 0.56666666
+   },
+   {
+    "oc_id": 15036,
+    "name": "Amnesia: The Bunker",
+    "dist": 0.61290324
+   }
+  ],
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Among Trees": {
+  "status": "ok",
+  "oc_id": 9695,
+  "name": "Among Trees",
+  "year": 2021,
+  "score": null,
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Among the Sleep": {
+  "status": "ok",
+  "oc_id": 645,
+  "name": "Among the Sleep",
+  "year": 2014,
+  "score": 66,
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Anodyne 2: Return to Dust": {
+  "status": "ok",
+  "oc_id": 8138,
+  "name": "Anodyne 2: Return to Dust",
+  "year": 2019,
+  "score": 72,
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Another World": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 20684,
+    "name": "Another World Mahjong Girl",
+    "dist": 0.4814815
+   },
+   {
+    "oc_id": 14092,
+    "name": "Her World",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 11450,
+    "name": "The World After",
+    "dist": 0.57142854
+   }
+  ],
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Aven Colony": {
+  "status": "ok",
+  "oc_id": 4589,
+  "name": "Aven Colony",
+  "year": 2017,
+  "score": 72,
+  "checked": "2026-12-14T00:33:09+00:00"
+ },
+ "Back to Bed": {
+  "status": "ok",
+  "oc_id": 960,
+  "name": "Back to Bed",
+  "year": 2014,
+  "score": 63,
+  "checked": "2026-12-14T00:33:09+00:00"
+ }
+}

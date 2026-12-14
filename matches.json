@@ -1341,38 +1341,7 @@
  },
  "Tomb Raider III": {
   "igdb_id": 1157,
-  "name": "Tomb Raider III: Adventures of Lara Croft",
-  "year": 1998,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 1157,
-    "name": "Tomb Raider III: Adventures of Lara Croft",
-    "year": 1998,
-    "url": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft",
-    "type": "Main Game",
-    "platforms": "PS3, PC, Mac, PS1, PSP"
-   },
-   {
-    "igdb_id": 266699,
-    "name": "Tomb Raider III",
-    "year": 2024,
-    "url": "https://www.igdb.com/games/tomb-raider-iii",
-    "type": "Remaster",
-    "platforms": "Series X|S, PS4, PC, PS5, XONE, Switch"
-   },
-   {
-    "igdb_id": 43689,
-    "name": "Tomb Raider III: Adventures of Lara Croft - Collector's Edition",
-    "year": 2012,
-    "url": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft-collectors-edition",
-    "type": "Main Game",
-    "platforms": "PC"
-   }
-  ],
-  "v": 4
+  "confidence": "notion"
  },
  "Tomb Raider II": {
   "igdb_id": 1156,
@@ -1380,54 +1349,7 @@
  },
  "Tomb Raider I": {
   "igdb_id": 912,
-  "name": "Tomb Raider",
-  "year": 1996,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/tomb-raider",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 912,
-    "name": "Tomb Raider",
-    "year": 1996,
-    "url": "https://www.igdb.com/games/tomb-raider",
-    "type": "Main Game",
-    "platforms": "?, PS3, N64, PC, DOS, Saturn, PS1, PSP"
-   },
-   {
-    "igdb_id": 315978,
-    "name": "The Rescue 1-4",
-    "year": 2001,
-    "url": "https://www.igdb.com/games/the-rescue-1-4",
-    "type": "Mod",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 315366,
-    "name": "Tomb Raider: The Kurtis Trent Chronicles - Chapter 1",
-    "year": 2020,
-    "url": "https://www.igdb.com/games/tomb-raider-the-kurtis-trent-chronicles-chapter-1",
-    "type": "Mod",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 154439,
-    "name": "Tomb Raider 1+2+3",
-    "year": 2012,
-    "url": "https://www.igdb.com/games/tomb-raider-1-plus-2-plus-3",
-    "type": "Bundle",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 299439,
-    "name": "Tomb Raider Collection 1",
-    "year": 2024,
-    "url": "https://www.igdb.com/games/tomb-raider-collection-1",
-    "type": "Bundle",
-    "platforms": "Evercade"
-   }
-  ],
-  "v": 4
+  "confidence": "notion"
  },
  "Little Nightmares": {
   "igdb_id": 9174,
@@ -1506,22 +1428,7 @@
  },
  "GRIS + Neva Bundle": {
   "igdb_id": 320697,
-  "name": "Gris + Neva Bundle",
-  "year": 2024,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/gris-plus-neva-bundle",
-  "type": "Bundle",
-  "candidates": [
-   {
-    "igdb_id": 320697,
-    "name": "Gris + Neva Bundle",
-    "year": 2024,
-    "url": "https://www.igdb.com/games/gris-plus-neva-bundle",
-    "type": "Bundle",
-    "platforms": "Series X|S, PS4, PC, PS5, XONE, Switch"
-   }
-  ],
-  "v": 4
+  "confidence": "notion"
  },
  "GRIS": {
   "igdb_id": 22917,
@@ -1869,47 +1776,8 @@
   "v": 4
  },
  "Marvel’s Spider-Man: Miles Morales": {
-  "igdb_id": 134581,
-  "name": "Marvel's Spider-Man: Miles Morales",
-  "year": 2020,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales",
-  "type": "Standalone Expansion",
-  "candidates": [
-   {
-    "igdb_id": 134581,
-    "name": "Marvel's Spider-Man: Miles Morales",
-    "year": 2020,
-    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales",
-    "type": "Standalone Expansion",
-    "platforms": "PS4, PC, PS5"
-   },
-   {
-    "igdb_id": 139968,
-    "name": "Marvel's Spider-Man: Miles Morales - Launch Edition",
-    "year": 2020,
-    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-launch-edition",
-    "type": "Main Game",
-    "platforms": "PS4, PS5"
-   },
-   {
-    "igdb_id": 138947,
-    "name": "Marvel's Spider-Man: Miles Morales - Ultimate Edition",
-    "year": 2020,
-    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition",
-    "type": "Bundle",
-    "platforms": "PS5"
-   },
-   {
-    "igdb_id": 262164,
-    "name": "Marvel's Spider-Man: Miles Morales - Ultimate Launch Edition",
-    "year": 2020,
-    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-launch-edition",
-    "type": "Bundle",
-    "platforms": "PS5"
-   }
-  ],
-  "v": 4
+  "igdb_id": 139968,
+  "confidence": "notion"
  },
  "Horizon Forbidden West": {
   "igdb_id": 112874,
@@ -2009,30 +1877,7 @@
  },
  "Marvel’s Spider-Man: Miles Morales Ultimate Edition": {
   "igdb_id": 138947,
-  "name": "Marvel's Spider-Man: Miles Morales - Ultimate Edition",
-  "year": 2020,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition",
-  "type": "Bundle",
-  "candidates": [
-   {
-    "igdb_id": 138947,
-    "name": "Marvel's Spider-Man: Miles Morales - Ultimate Edition",
-    "year": 2020,
-    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-edition",
-    "type": "Bundle",
-    "platforms": "PS5"
-   },
-   {
-    "igdb_id": 262164,
-    "name": "Marvel's Spider-Man: Miles Morales - Ultimate Launch Edition",
-    "year": 2020,
-    "url": "https://www.igdb.com/games/marvels-spider-man-miles-morales-ultimate-launch-edition",
-    "type": "Bundle",
-    "platforms": "PS5"
-   }
-  ],
-  "v": 4
+  "confidence": "notion"
  },
  "Grand Theft Auto V": {
   "igdb_id": 1020,
@@ -2071,30 +1916,7 @@
  },
  "Subnautica: Below Zero": {
   "igdb_id": 107315,
-  "name": "Subnautica: Below Zero",
-  "year": 2021,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/subnautica-below-zero",
-  "type": "Standalone Expansion",
-  "candidates": [
-   {
-    "igdb_id": 107315,
-    "name": "Subnautica: Below Zero",
-    "year": 2021,
-    "url": "https://www.igdb.com/games/subnautica-below-zero",
-    "type": "Standalone Expansion",
-    "platforms": "Series X|S, PS4, Switch 2, PC, PS5, Mac, XONE, Switch"
-   },
-   {
-    "igdb_id": 143025,
-    "name": "Subnautica + Subnautica Below Zero Double Pack",
-    "year": 2021,
-    "url": "https://www.igdb.com/games/subnautica-plus-subnautica-below-zero-double-pack",
-    "type": "Bundle",
-    "platforms": "PS4, PC, PS5, XONE, Switch"
-   }
-  ],
-  "v": 4
+  "confidence": "notion"
  },
  "Subnautica": {
   "igdb_id": 9254,
@@ -2927,23 +2749,8 @@
   "v": 4
  },
  "Disney/Pixar Monsters & Co. L’Isola dello Spavento": {
-  "igdb_id": 6514,
-  "name": "Monsters, Inc. Scream Team",
-  "year": 2001,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/monsters-inc-scream-team",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 6514,
-    "name": "Monsters, Inc. Scream Team",
-    "year": 2001,
-    "url": "https://www.igdb.com/games/monsters-inc-scream-team",
-    "type": "Main Game",
-    "platforms": "PS3, PC, PS1, PSP, PS2"
-   }
-  ],
-  "v": 4
+  "igdb_id": 23463,
+  "confidence": "notion"
  },
  "Disney Paperino Operazione Papero": {
   "igdb_id": null,
@@ -3006,55 +2813,8 @@
   "confidence": "notion"
  },
  "For The King": {
-  "igdb_id": 7528,
-  "name": "King's Quest VIII: The Mask of Eternity",
-  "year": 1998,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 7528,
-    "name": "King's Quest VIII: The Mask of Eternity",
-    "year": 1998,
-    "url": "https://www.igdb.com/games/king-s-quest-viii-the-mask-of-eternity",
-    "type": "Main Game",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 48148,
-    "name": "King of Kings: The Early Years",
-    "year": 1991,
-    "url": "https://www.igdb.com/games/king-of-kings-the-early-years",
-    "type": "Main Game",
-    "platforms": "NES"
-   },
-   {
-    "igdb_id": 15429,
-    "name": "The King of Fighters '98",
-    "year": 1998,
-    "url": "https://www.igdb.com/games/the-king-of-fighters-98",
-    "type": "Main Game",
-    "platforms": "Arcade, neogeoaes, PS3, Wii, Android, iOS, PS1, PSP, ?"
-   },
-   {
-    "igdb_id": 113104,
-    "name": "The King of Fighters XV",
-    "year": 2022,
-    "url": "https://www.igdb.com/games/the-king-of-fighters-xv",
-    "type": "Main Game",
-    "platforms": "Series X|S, PS4, PC, PS5, XONE"
-   },
-   {
-    "igdb_id": 7514,
-    "name": "King's Quest VII: The Princeless Bride",
-    "year": 1994,
-    "url": "https://www.igdb.com/games/king-s-quest-vii-the-princeless-bride--1",
-    "type": "Main Game",
-    "platforms": "PC, Mac, DOS"
-   }
-  ],
-  "v": 4
+  "igdb_id": 20331,
+  "confidence": "notion"
  },
  "Everything": {
   "igdb_id": 27910,
@@ -3307,46 +3067,7 @@
  },
  "Castlevania: Dracula X": {
   "igdb_id": 16476,
-  "name": "Castlevania: Dracula X",
-  "year": 1995,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/castlevania-dracula-x",
-  "type": "Remake",
-  "candidates": [
-   {
-    "igdb_id": 16476,
-    "name": "Castlevania: Dracula X",
-    "year": 1995,
-    "url": "https://www.igdb.com/games/castlevania-dracula-x",
-    "type": "Remake",
-    "platforms": "?, SNES, 3DS, WiiU, SFAM"
-   },
-   {
-    "igdb_id": 222418,
-    "name": "Castlevania: Dracula X",
-    "year": 2021,
-    "url": "https://www.igdb.com/games/castlevania-dracula-x--1",
-    "type": "Port",
-    "platforms": "PS4, PC, XONE, Switch"
-   },
-   {
-    "igdb_id": 21888,
-    "name": "Castlevania: The Dracula X Chronicles",
-    "year": 2007,
-    "url": "https://www.igdb.com/games/castlevania-the-dracula-x-chronicles",
-    "type": "Remake",
-    "platforms": "PSP"
-   },
-   {
-    "igdb_id": 45508,
-    "name": "Akumajou Dracula X: Gekka no Yasoukyoku",
-    "year": 1998,
-    "url": "https://www.igdb.com/games/akumajou-dracula-x-gekka-no-yasoukyoku",
-    "type": "Expanded Game",
-    "platforms": "Saturn"
-   }
-  ],
-  "v": 4
+  "confidence": "notion"
  },
  "The Witness": {
   "igdb_id": 5601,
@@ -3437,55 +3158,8 @@
   "confidence": "notion"
  },
  "Another World": {
-  "igdb_id": 430660,
-  "name": "Another World",
-  "year": null,
-  "confidence": "media",
-  "url": "https://www.igdb.com/games/another-world--8",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 430660,
-    "name": "Another World",
-    "year": null,
-    "url": "https://www.igdb.com/games/another-world--8",
-    "type": "Main Game",
-    "platforms": "Android, PC, Mac"
-   },
-   {
-    "igdb_id": 392454,
-    "name": "Another World",
-    "year": 2019,
-    "url": "https://www.igdb.com/games/another-world--6",
-    "type": "Main Game",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 252601,
-    "name": "Another World",
-    "year": null,
-    "url": "https://www.igdb.com/games/another-world--3",
-    "type": "Main Game",
-    "platforms": ""
-   },
-   {
-    "igdb_id": 283618,
-    "name": "Another World",
-    "year": 2021,
-    "url": "https://www.igdb.com/games/another-world--4",
-    "type": "Main Game",
-    "platforms": "browser"
-   },
-   {
-    "igdb_id": 224180,
-    "name": "Another_World",
-    "year": 2020,
-    "url": "https://www.igdb.com/games/another-world--2",
-    "type": "Main Game",
-    "platforms": "PC"
-   }
-  ],
-  "v": 4
+  "igdb_id": 4348,
+  "confidence": "notion"
  },
  "WARP": {
   "igdb_id": 2347,
@@ -3584,54 +3258,7 @@
  },
  "Heavy Rain": {
   "igdb_id": 493,
-  "name": "Heavy Rain",
-  "year": 2010,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/heavy-rain",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 493,
-    "name": "Heavy Rain",
-    "year": 2010,
-    "url": "https://www.igdb.com/games/heavy-rain",
-    "type": "Main Game",
-    "platforms": "PS3, PS4, PC"
-   },
-   {
-    "igdb_id": 14668,
-    "name": "Heavy Rain: The Taxidermist",
-    "year": 2010,
-    "url": "https://www.igdb.com/games/heavy-rain-the-taxidermist",
-    "type": "DLC",
-    "platforms": "PS3"
-   },
-   {
-    "igdb_id": 103386,
-    "name": "Heavy Rain: Special Edition",
-    "year": 2010,
-    "url": "https://www.igdb.com/games/heavy-rain-special-edition",
-    "type": "Main Game",
-    "platforms": "PS3"
-   },
-   {
-    "igdb_id": 44547,
-    "name": "Heavy Rain & Beyond: Two Souls - Collection",
-    "year": 2016,
-    "url": "https://www.igdb.com/games/heavy-rain-and-beyond-two-souls-collection",
-    "type": "Bundle",
-    "platforms": "PS4"
-   },
-   {
-    "igdb_id": 144777,
-    "name": "Heavy Rain: Move Edition",
-    "year": 2010,
-    "url": "https://www.igdb.com/games/heavy-rain-move-edition",
-    "type": "Bundle",
-    "platforms": "PS3"
-   }
-  ],
-  "v": 4
+  "confidence": "notion"
  },
  "Castlevania: The Adventure": {
   "igdb_id": 1118,
@@ -3798,55 +3425,8 @@
   "v": 4
  },
  "Castlevania": {
-  "igdb_id": 323636,
-  "name": "Castlevania",
-  "year": null,
-  "confidence": "alta",
-  "url": "https://www.igdb.com/games/castlevania--7",
-  "type": "Main Game",
-  "candidates": [
-   {
-    "igdb_id": 323636,
-    "name": "Castlevania",
-    "year": null,
-    "url": "https://www.igdb.com/games/castlevania--7",
-    "type": "Main Game",
-    "platforms": "PS3, X360"
-   },
-   {
-    "igdb_id": 1130,
-    "name": "Castlevania",
-    "year": 1999,
-    "url": "https://www.igdb.com/games/castlevania--2",
-    "type": "Main Game",
-    "platforms": "N64"
-   },
-   {
-    "igdb_id": 1114,
-    "name": "Castlevania",
-    "year": 1986,
-    "url": "https://www.igdb.com/games/castlevania",
-    "type": "Main Game",
-    "platforms": "fds, Arcade, 3DS, Wii, Android, PC, iOS, WiiU, NES"
-   },
-   {
-    "igdb_id": 1134,
-    "name": "Castlevania: Aria of Sorrow",
-    "year": 2003,
-    "url": "https://www.igdb.com/games/castlevania-aria-of-sorrow",
-    "type": "Main Game",
-    "platforms": "WiiU, GBA"
-   },
-   {
-    "igdb_id": 1116,
-    "name": "Castlevania II: Simon's Quest",
-    "year": 1987,
-    "url": "https://www.igdb.com/games/castlevania-ii-simon-s-quest",
-    "type": "Main Game",
-    "platforms": "fds, 3DS, Wii, WiiU, NES"
-   }
-  ],
-  "v": 4
+  "igdb_id": 1114,
+  "confidence": "notion"
  },
  "Castlevania: Bloodlines": {
   "igdb_id": 1127,
@@ -3896,38 +3476,7 @@
  },
  "Castlevania III: Dracula's Curse": {
   "igdb_id": 1119,
-  "name": "Castlevania III: Dracula's Curse",
-  "year": 1990,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/castlevania-iii-dracula-s-curse",
-  "type": "Port",
-  "candidates": [
-   {
-    "igdb_id": 1119,
-    "name": "Castlevania III: Dracula's Curse",
-    "year": 1990,
-    "url": "https://www.igdb.com/games/castlevania-iii-dracula-s-curse",
-    "type": "Port",
-    "platforms": "3DS, Wii, WiiU, NES"
-   },
-   {
-    "igdb_id": 300595,
-    "name": "Castlevania Chronicles III: Dracula's Curse",
-    "year": 2024,
-    "url": "https://www.igdb.com/games/castlevania-chronicles-iii-draculas-curse--1",
-    "type": "Main Game",
-    "platforms": "PC"
-   },
-   {
-    "igdb_id": 342089,
-    "name": "Castlevania III: Dracula's Curse 2020",
-    "year": 2021,
-    "url": "https://www.igdb.com/games/castlevania-iii-draculas-curse-2020",
-    "type": "Mod",
-    "platforms": "Android, PC"
-   }
-  ],
-  "v": 4
+  "confidence": "notion"
  },
  "Cuphead": {
   "igdb_id": 9061,
@@ -3982,30 +3531,7 @@
  },
  "Cuphead & The Delicious Last Course": {
   "igdb_id": 210917,
-  "name": "Cuphead & The Delicious Last Course",
-  "year": 2022,
-  "confidence": "bassa",
-  "url": "https://www.igdb.com/games/cuphead-and-the-delicious-last-course",
-  "type": "Bundle",
-  "candidates": [
-   {
-    "igdb_id": 210917,
-    "name": "Cuphead & The Delicious Last Course",
-    "year": 2022,
-    "url": "https://www.igdb.com/games/cuphead-and-the-delicious-last-course",
-    "type": "Bundle",
-    "platforms": "PS4, PC, XONE, Switch"
-   },
-   {
-    "igdb_id": 103287,
-    "name": "Cuphead: The Delicious Last Course",
-    "year": 2022,
-    "url": "https://www.igdb.com/games/cuphead-the-delicious-last-course",
-    "type": "DLC",
-    "platforms": "PS4, PC, Mac, XONE, Switch"
-   }
-  ],
-  "v": 4
+  "confidence": "notion"
  },
  "Collezione Heavy Rain & Beyond: Due Anime": {
   "igdb_id": null,
