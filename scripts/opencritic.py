@@ -11,7 +11,7 @@ import requests
 KEY = os.environ.get("RAPIDAPI_KEY")
 HOST = "opencritic-api.p.rapidapi.com"
 BASE = f"https://{HOST}"
-MAX_SEARCHES = int(os.environ.get("OC_MAX_SEARCHES", "20"))    # piano Basic: 25 ricerche al giorno
+MAX_SEARCHES = int(os.environ.get("OC_MAX_SEARCHES", "24"))    # piano Basic: 25 ricerche al giorno
 MAX_REQUESTS = int(os.environ.get("OC_MAX_REQUESTS", "150"))   # piano Basic: 200 richieste al giorno
 MIN_SIM = 0.90      # somiglianza minima (0-1) tra il titolo in Notion e quello trovato, calcolata da noi sui nomi senza accenti
 RETRY_DAYS = 90     # i giochi senza risultato o dubbi si riprovano dopo questi giorni
