@@ -3,7 +3,7 @@
 Legge games.json (creato da build.py), aggiorna opencritic.json (cache) e
 opencritic_report.md. Non scrive mai su Notion. Rispetta i limiti del piano
 gratuito: ogni giorno cerca solo pochi giochi nuovi e aggiorna i voti più vecchi."""
-import json, os, sys, time
+import difflib, json, os, re, sys, time, unicodedata
 from datetime import datetime, timezone
 
 import requests
@@ -13,7 +13,7 @@ HOST = "opencritic-api.p.rapidapi.com"
 BASE = f"https://{HOST}"
 MAX_SEARCHES = int(os.environ.get("OC_MAX_SEARCHES", "20"))    # piano Basic: 25 ricerche al giorno
 MAX_REQUESTS = int(os.environ.get("OC_MAX_REQUESTS", "150"))   # piano Basic: 200 richieste al giorno
-MAX_DIST = 0.1      # distanza massima tra il titolo cercato e quello trovato (0 = identico)
+MIN_SIM = 0.90      # somiglianza minima (0-1) tra il titolo in Notion e quello trovato, calcolata da noi sui nomi senza accenti
 RETRY_DAYS = 90     # i giochi senza risultato o dubbi si riprovano dopo questi giorni
 REFRESH_DAYS = 60   # i voti già trovati si aggiornano dopo questi giorni
 NOW = datetime.now(timezone.utc)
@@ -44,6 +44,17 @@ class Api:
             return None
         r.raise_for_status()
         return r.json()
+
+
+def norm(s):
+    s = (s or "").replace("’", "").replace("'", "")
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", s.replace("&", "and")).strip()
+
+
+def sim(a, b):
+    a, b = norm(a), norm(b)
+    return 1.0 if a == b else difflib.SequenceMatcher(None, a, b).ratio()
 
 
 def days_since(iso):
@@ -80,10 +91,13 @@ def eligible(g):
 
 
 def find(api, title, year):
-    """Cerca il gioco; accetta solo risultati con nome quasi identico e anno coerente."""
-    res = api.get("/game/search", {"criteria": title.replace("’", "'")}, search=True) or []
-    res = sorted(res, key=lambda x: x.get("dist", 1))
-    close = [x for x in res if x.get("dist", 1) <= MAX_DIST][:3]
+    """Cerca il gioco; accetta solo risultati con nome molto simile e anno coerente."""
+    q = norm(title)      # senza accenti né segni: la distanza dell'API con ABZÛ, ad esempio, sale a 0,57
+    res = api.get("/game/search", {"criteria": q}, search=True) or []
+    for x in res[:3]:
+        print(f"   ricerca '{title}': {x.get('name')} (ID {x.get('id')}, distanza API {x.get('dist')})")
+    res = sorted(res, key=lambda x: -sim(title, x.get("name")))
+    close = [x for x in res if sim(title, x.get("name")) >= MIN_SIM][:3]
     cands = []
     for x in close:
         d = api.get(f"/game/{x['id']}")
