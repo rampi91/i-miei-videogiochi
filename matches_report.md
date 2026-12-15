@@ -230,7 +230,7 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 ## Gruppo F: il nome su IGDB non assomiglia al titolo in Notion (possibile ID sbagliato o refuso) (12)
 
 - **Another World**: ID 4348 «Out of This World» (1991), tipo Main Game, piattaforme Atari-ST, Amiga, GBA https://www.igdb.com/games/out-of-this-world
-    gioco principale 1: ID 430660 «Another World» (?), piattaforme Android, PC, Mac https://www.igdb.com/games/another-world--8
+    gioco principale 1: ID 430660 «Another World» (2023), piattaforme Android, PC, Mac https://www.igdb.com/games/another-world--8
     gioco principale 2: ID 392454 «Another World» (2019), piattaforme PC https://www.igdb.com/games/another-world--6
     gioco principale 3: ID 283618 «Another World» (2021), piattaforme browser https://www.igdb.com/games/another-world--4
 - **Beyond: Due Anime**: ID 1342 «Beyond: Two Souls» (2013), tipo Main Game, piattaforme PS3, PS4, PC https://www.igdb.com/games/beyond-two-souls

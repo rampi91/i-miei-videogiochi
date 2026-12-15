@@ -367,5 +367,363 @@
   "year": 2016,
   "score": 76,
   "checked": "2026-12-14T05:59:41+00:00"
+ },
+ "Beyond Blue": {
+  "status": "ok",
+  "oc_id": 9619,
+  "name": "Beyond Blue",
+  "year": 2020,
+  "score": 73,
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "BioShock": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 9482,
+    "name": "Tidal Shock",
+    "dist": 0.7647059
+   },
+   {
+    "oc_id": 9556,
+    "name": "BioShock Remastered",
+    "dist": 0.55
+   },
+   {
+    "oc_id": 10366,
+    "name": "Biomass",
+    "dist": 0.78571427
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "BioShock 2": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 9556,
+    "name": "BioShock Remastered",
+    "dist": 0.5909091
+   },
+   {
+    "oc_id": 9482,
+    "name": "Tidal Shock",
+    "dist": 0.78947365
+   },
+   {
+    "oc_id": 2975,
+    "name": "BioShock: The Collection",
+    "dist": 0.65384614
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "BioShock Infinite": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 8214,
+    "name": "Lines Infinite",
+    "dist": 0.625
+   },
+   {
+    "oc_id": 12088,
+    "name": "Halo Infinite",
+    "dist": 0.6086956
+   },
+   {
+    "oc_id": 3379,
+    "name": "Rez Infinite",
+    "dist": 0.5909091
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Bit City": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 3165,
+    "name": "Fat City",
+    "dist": 0.6153846
+   },
+   {
+    "oc_id": 11796,
+    "name": "Button City",
+    "dist": 0.6
+   },
+   {
+    "oc_id": 11316,
+    "name": "Skate City",
+    "dist": 0.6666666
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Black Book": {
+  "status": "ok",
+  "oc_id": 11785,
+  "name": "Black Book",
+  "year": 2021,
+  "score": 81,
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Blair Witch": {
+  "status": "ok",
+  "oc_id": 8147,
+  "name": "Blair Witch",
+  "year": 2019,
+  "score": 67,
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Borderlands": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 7656,
+    "name": "Borderlands 3",
+    "year": 2019,
+    "dist": 0.14285713,
+    "score": 80
+   },
+   {
+    "oc_id": 18111,
+    "name": "Borderlands 4",
+    "year": 2025,
+    "dist": 0.14285713,
+    "score": 82
+   },
+   {
+    "oc_id": 9755,
+    "name": "Borderlands 2",
+    "year": 2012,
+    "dist": 0.14285713,
+    "score": 86
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Borderlands 2": {
+  "status": "ok",
+  "oc_id": 9755,
+  "name": "Borderlands 2",
+  "year": 2012,
+  "score": 86,
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Borderlands 3": {
+  "status": "ok",
+  "oc_id": 7656,
+  "name": "Borderlands 3",
+  "year": 2019,
+  "score": 80,
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Borderlands: The Pre-Sequel": {
+  "status": "ok",
+  "oc_id": 942,
+  "name": "Borderlands: The Pre-Sequel",
+  "year": 2014,
+  "score": 74,
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Brawlhalla": {
+  "status": "ok",
+  "oc_id": 5034,
+  "name": "Brawlhalla",
+  "year": 2017,
+  "score": 68,
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Breathedge": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 10984,
+    "name": "Breathedge",
+    "year": 2018,
+    "dist": 0,
+    "score": 69
+   },
+   {
+    "oc_id": 21251,
+    "name": "Breathedge 2",
+    "year": null,
+    "dist": 0.15384614,
+    "score": null
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Bring You Home": {
+  "status": "ok",
+  "oc_id": 19106,
+  "name": "Bring You Home",
+  "year": 2025,
+  "score": null,
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Brink": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 4199,
+    "name": "Blink",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 1882,
+    "name": "INK",
+    "dist": 0.75
+   },
+   {
+    "oc_id": 5399,
+    "name": "Briks 2",
+    "dist": 0.72727275
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Brothers - A Tale of Two Sons": {
+  "status": "ok",
+  "oc_id": 1867,
+  "name": "Brothers: A Tale of Two Sons",
+  "year": 2013,
+  "score": 77,
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Bugs Bunny: Lost in Time": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 4944,
+    "name": "A Hat in Time",
+    "dist": 0.71428573
+   },
+   {
+    "oc_id": 21037,
+    "name": "Lost in Tandem",
+    "dist": 0.67857146
+   },
+   {
+    "oc_id": 16890,
+    "name": "Lost in Tropics",
+    "dist": 0.6896552
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Burn It Down": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 12971,
+    "name": "Our Way Down",
+    "dist": 0.7619048
+   },
+   {
+    "oc_id": 21629,
+    "name": "Burn With Me",
+    "dist": 0.7619048
+   },
+   {
+    "oc_id": 13223,
+    "name": "Burnit Quest",
+    "dist": 0.7619048
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Call of the Sea": {
+  "status": "ok",
+  "oc_id": 10651,
+  "name": "Call of the Sea",
+  "year": 2020,
+  "score": 77,
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Carcassonne": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 19272,
+    "name": "Canine",
+    "dist": 0.8125
+   },
+   {
+    "oc_id": 9846,
+    "name": "CARRION",
+    "dist": 0.8235294
+   },
+   {
+    "oc_id": 14878,
+    "name": "Carbage",
+    "dist": 0.8235294
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Casper: Friends Around the World": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 20369,
+    "name": "Hidden around the World",
+    "dist": 0.56410253
+   },
+   {
+    "oc_id": 17423,
+    "name": "Runman: Race Around The World",
+    "dist": 0.60465115
+   },
+   {
+    "oc_id": 12027,
+    "name": "Bubble Bobble 4 Friends: The Baron's Workshop",
+    "dist": 0.71428573
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Castlevania: Dracula X": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 12017,
+    "name": "Castlevania Advance Collection",
+    "dist": 0.6923077
+   },
+   {
+    "oc_id": 1425,
+    "name": "Castlevania: Lords of Shadow 2",
+    "dist": 0.7
+   },
+   {
+    "oc_id": 20804,
+    "name": "Castlevania: Belmont's Curse",
+    "dist": 0.6756757
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Cave Story+": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 4442,
+    "name": "Cave Story+",
+    "year": 2011,
+    "dist": 0,
+    "score": 88
+   }
+  ],
+  "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Celeste": {
+  "status": "ok",
+  "oc_id": 5403,
+  "name": "Celeste",
+  "year": 2018,
+  "score": 92,
+  "checked": "2026-12-15T05:55:05+00:00"
  }
 }

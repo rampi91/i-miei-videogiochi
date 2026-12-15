@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (13)
+## Nessun risultato (23)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -56,8 +56,57 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - BATMAN - The Telltale Series - Season One (?), ID OpenCritic 3676, distanza 0.4583333
     - BATMAN - The Telltale Series - Episode 5: City of Light (?), ID OpenCritic 3675, distanza 0.5645161
     - BATMAN - The Telltale Series - Episode 3: New World Order (?), ID OpenCritic 3470, distanza 0.5555556
+- **BioShock** (anno 2013)
+    - Tidal Shock (?), ID OpenCritic 9482, distanza 0.7647059
+    - BioShock Remastered (?), ID OpenCritic 9556, distanza 0.55
+    - Biomass (?), ID OpenCritic 10366, distanza 0.78571427
+- **BioShock 2** (anno 2010)
+    - BioShock Remastered (?), ID OpenCritic 9556, distanza 0.5909091
+    - Tidal Shock (?), ID OpenCritic 9482, distanza 0.78947365
+    - BioShock: The Collection (?), ID OpenCritic 2975, distanza 0.65384614
+- **BioShock Infinite** (anno 2013)
+    - Lines Infinite (?), ID OpenCritic 8214, distanza 0.625
+    - Halo Infinite (?), ID OpenCritic 12088, distanza 0.6086956
+    - Rez Infinite (?), ID OpenCritic 3379, distanza 0.5909091
+- **Bit City** (anno 2017)
+    - Fat City (?), ID OpenCritic 3165, distanza 0.6153846
+    - Button City (?), ID OpenCritic 11796, distanza 0.6
+    - Skate City (?), ID OpenCritic 11316, distanza 0.6666666
+- **Brink** (anno 2011)
+    - Blink (?), ID OpenCritic 4199, distanza 0.6666666
+    - INK (?), ID OpenCritic 1882, distanza 0.75
+    - Briks 2 (?), ID OpenCritic 5399, distanza 0.72727275
+- **Bugs Bunny: Lost in Time** (anno 1999)
+    - A Hat in Time (?), ID OpenCritic 4944, distanza 0.71428573
+    - Lost in Tandem (?), ID OpenCritic 21037, distanza 0.67857146
+    - Lost in Tropics (?), ID OpenCritic 16890, distanza 0.6896552
+- **Burn It Down** (anno 2017)
+    - Our Way Down (?), ID OpenCritic 12971, distanza 0.7619048
+    - Burn With Me (?), ID OpenCritic 21629, distanza 0.7619048
+    - Burnit Quest (?), ID OpenCritic 13223, distanza 0.7619048
+- **Carcassonne** (anno 2002)
+    - Canine (?), ID OpenCritic 19272, distanza 0.8125
+    - CARRION (?), ID OpenCritic 9846, distanza 0.8235294
+    - Carbage (?), ID OpenCritic 14878, distanza 0.8235294
+- **Casper: Friends Around the World** (anno 2000)
+    - Hidden around the World (?), ID OpenCritic 20369, distanza 0.56410253
+    - Runman: Race Around The World (?), ID OpenCritic 17423, distanza 0.60465115
+    - Bubble Bobble 4 Friends: The Baron's Workshop (?), ID OpenCritic 12027, distanza 0.71428573
+- **Castlevania: Dracula X** (anno 1995)
+    - Castlevania Advance Collection (?), ID OpenCritic 12017, distanza 0.6923077
+    - Castlevania: Lords of Shadow 2 (?), ID OpenCritic 1425, distanza 0.7
+    - Castlevania: Belmont's Curse (?), ID OpenCritic 20804, distanza 0.6756757
 
-## Da controllare (anno diverso o più risultati) (0)
+## Da controllare (anno diverso o più risultati) (3)
 
+- **Borderlands** (anno 2009)
+    - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
+    - Borderlands 4 (2025), ID OpenCritic 18111, distanza 0.14285713
+    - Borderlands 2 (2012), ID OpenCritic 9755, distanza 0.14285713
+- **Breathedge** (anno 2021)
+    - Breathedge (2018), ID OpenCritic 10984, distanza 0
+    - Breathedge 2 (?), ID OpenCritic 21251, distanza 0.15384614
+- **Cave Story+** (anno 2004)
+    - Cave Story+ (2011), ID OpenCritic 4442, distanza 0
 
-Riepilogo: voti trovati 11, abbinati senza voto 1, ancora da cercare 369. Richieste oggi: 8 (ricerche 6). Fermato: limite giornaliero raggiunto (429).
+Riepilogo: voti trovati 21, abbinati senza voto 2, ancora da cercare 345. Richieste oggi: 41 (ricerche 24). Fermato: budget giornaliero esaurito.
