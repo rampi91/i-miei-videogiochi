@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (23)
+## Nessun risultato (38)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -96,6 +96,66 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Castlevania Advance Collection (?), ID OpenCritic 12017, distanza 0.6923077
     - Castlevania: Lords of Shadow 2 (?), ID OpenCritic 1425, distanza 0.7
     - Castlevania: Belmont's Curse (?), ID OpenCritic 20804, distanza 0.6756757
+- **Championship Soccer ’94** (anno 1994)
+    - World Championship Boxing Manager 2 (?), ID OpenCritic 14235, distanza 0.6888889
+    - PAC-MAN Championship Edition 2 (?), ID OpenCritic 3212, distanza 0.675
+    - Exo Rally Championship (?), ID OpenCritic 20874, distanza 0.6060606
+- **Chess.com** (anno 2009)
+    - Chessarama (?), ID OpenCritic 15941, distanza 0.6666666
+    - Chess Ultra (?), ID OpenCritic 4478, distanza 0.6
+    - Chessaria (?), ID OpenCritic 5830, distanza 0.64285713
+- **Crash Bandicoot** (anno 1996)
+    - Crash Bandicoot N. Sane Trilogy (?), ID OpenCritic 4131, distanza 0.48387098
+    - Crashlands (?), ID OpenCritic 2173, distanza 0.71428573
+    - Crash Bandicoot 4: It's About Time (?), ID OpenCritic 9900, distanza 0.5294118
+- **Crash Bandicoot 3: Warped** (anno 1998)
+    - Crash Bandicoot N. Sane Trilogy (?), ID OpenCritic 4131, distanza 0.6
+    - Crash Bandicoot 4: It's About Time (?), ID OpenCritic 9900, distanza 0.627907
+    - Crash Drive 3 (?), ID OpenCritic 11662, distanza 0.7419355
+- **Crash Team Racing** (anno 1999)
+    - Crash Team Racing: Nitro-Fueled (?), ID OpenCritic 7709, distanza 0.41935486
+    - Crash Team Rumble (?), ID OpenCritic 15115, distanza 0.5
+    - Team Sonic Racing (?), ID OpenCritic 7124, distanza 0.5
+- **Cube Escape: Arles** (anno 2015)
+    - Brave Escape (?), ID OpenCritic 21330, distanza 0.7083334
+    - Avenue Escape (?), ID OpenCritic 20231, distanza 0.6666666
+    - Ape Escape (?), ID OpenCritic 13420, distanza 0.57894737
+- **Cube Escape: Birthday** (anno 2016)
+    - Bittersweet Birthday (?), ID OpenCritic 19722, distanza 0.70967746
+    - Happy Birthdays (?), ID OpenCritic 6150, distanza 0.7241379
+    - Brave Escape (?), ID OpenCritic 21330, distanza 0.6923077
+- **Cube Escape: Case 23** (anno 2015)
+    - Escape Goat 2 (?), ID OpenCritic 993, distanza 0.68
+    - TETRA's Escape 2 (?), ID OpenCritic 18780, distanza 0.71428573
+    - Brave Escape (?), ID OpenCritic 21330, distanza 0.72
+- **Cube Escape: Harvey’s Box** (anno 2015)
+    - Escape Game Fort Boyard (?), ID OpenCritic 9921, distanza 0.7692308
+    - Brave Escape (?), ID OpenCritic 21330, distanza 0.7241379
+    - Escape the Cradle (?), ID OpenCritic 19533, distanza 0.7647059
+- **Cube Escape: Paradox** (anno 2018)
+    - Escape Plan (?), ID OpenCritic 299, distanza 0.6666666
+    - Duck Paradox (?), ID OpenCritic 17497, distanza 0.68
+    - Doors: Paradox (?), ID OpenCritic 17753, distanza 0.6923077
+- **Cube Escape: Seasons** (anno 2015)
+    - Escape Plan (?), ID OpenCritic 299, distanza 0.72
+    - Escape Simulator (?), ID OpenCritic 12224, distanza 0.7241379
+    - Escape String (?), ID OpenCritic 14624, distanza 0.6923077
+- **Cube Escape: The Cave** (anno 2017)
+    - Escape the Cradle (?), ID OpenCritic 19533, distanza 0.53846157
+    - Escape the Backrooms (?), ID OpenCritic 20962, distanza 0.6333333
+    - Brave Escape (?), ID OpenCritic 21330, distanza 0.625
+- **Cube Escape: The Lake** (anno 2015)
+    - Escape the Cradle (?), ID OpenCritic 19533, distanza 0.5555556
+    - Escape the Backrooms (?), ID OpenCritic 20962, distanza 0.6451613
+    - Escape the Baby Alarm (?), ID OpenCritic 21874, distanza 0.65625
+- **Cube Escape: The Mill** (anno 2015)
+    - Escape the Cradle (?), ID OpenCritic 19533, distanza 0.5555556
+    - Forward: Escape the Fold (?), ID OpenCritic 12974, distanza 0.65625
+    - Escape the Backrooms (?), ID OpenCritic 20962, distanza 0.6451613
+- **Cube Escape: Theatre** (anno 2016)
+    - Escape the Cradle (?), ID OpenCritic 19533, distanza 0.5925926
+    - Escape the Backrooms (?), ID OpenCritic 20962, distanza 0.67741936
+    - War Theatre (?), ID OpenCritic 7482, distanza 0.6666666
 
 ## Da controllare (anno diverso o più risultati) (3)
 
@@ -109,4 +169,4 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
 - **Cave Story+** (anno 2004)
     - Cave Story+ (2011), ID OpenCritic 4442, distanza 0
 
-Riepilogo: voti trovati 21, abbinati senza voto 2, ancora da cercare 345. Richieste oggi: 41 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 30, abbinati senza voto 2, ancora da cercare 321. Richieste oggi: 33 (ricerche 24). Fermato: budget giornaliero esaurito.

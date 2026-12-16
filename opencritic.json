@@ -725,5 +725,392 @@
   "year": 2018,
   "score": 92,
   "checked": "2026-12-15T05:55:05+00:00"
+ },
+ "Championship Soccer ’94": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 14235,
+    "name": "World Championship Boxing Manager 2",
+    "dist": 0.6888889
+   },
+   {
+    "oc_id": 3212,
+    "name": "PAC-MAN Championship Edition 2",
+    "dist": 0.675
+   },
+   {
+    "oc_id": 20874,
+    "name": "Exo Rally Championship",
+    "dist": 0.6060606
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Chess Ultra": {
+  "status": "ok",
+  "oc_id": 4478,
+  "name": "Chess Ultra",
+  "year": 2017,
+  "score": 83,
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Chess.com": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 15941,
+    "name": "Chessarama",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 4478,
+    "name": "Chess Ultra",
+    "dist": 0.6
+   },
+   {
+    "oc_id": 5830,
+    "name": "Chessaria",
+    "dist": 0.64285713
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Chuchel": {
+  "status": "ok",
+  "oc_id": 5684,
+  "name": "CHUCHEL",
+  "year": 2018,
+  "score": 80,
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "City of Brass": {
+  "status": "ok",
+  "oc_id": 5984,
+  "name": "City of Brass",
+  "year": 2018,
+  "score": 69,
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Conarium": {
+  "status": "ok",
+  "oc_id": 4456,
+  "name": "Conarium",
+  "year": 2017,
+  "score": 70,
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Control": {
+  "status": "ok",
+  "oc_id": 7858,
+  "name": "Control",
+  "year": 2019,
+  "score": 84,
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Cozy Grove": {
+  "status": "ok",
+  "oc_id": 11178,
+  "name": "Cozy Grove",
+  "year": 2021,
+  "score": 75,
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Crash Bandicoot": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 4131,
+    "name": "Crash Bandicoot N. Sane Trilogy",
+    "dist": 0.48387098
+   },
+   {
+    "oc_id": 2173,
+    "name": "Crashlands",
+    "dist": 0.71428573
+   },
+   {
+    "oc_id": 9900,
+    "name": "Crash Bandicoot 4: It's About Time",
+    "dist": 0.5294118
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Crash Bandicoot 3: Warped": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 4131,
+    "name": "Crash Bandicoot N. Sane Trilogy",
+    "dist": 0.6
+   },
+   {
+    "oc_id": 9900,
+    "name": "Crash Bandicoot 4: It's About Time",
+    "dist": 0.627907
+   },
+   {
+    "oc_id": 11662,
+    "name": "Crash Drive 3",
+    "dist": 0.7419355
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Crash Team Racing": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 7709,
+    "name": "Crash Team Racing: Nitro-Fueled",
+    "dist": 0.41935486
+   },
+   {
+    "oc_id": 15115,
+    "name": "Crash Team Rumble",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 7124,
+    "name": "Team Sonic Racing",
+    "dist": 0.5
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Cube Escape: Arles": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 21330,
+    "name": "Brave Escape",
+    "dist": 0.7083334
+   },
+   {
+    "oc_id": 20231,
+    "name": "Avenue Escape",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 13420,
+    "name": "Ape Escape",
+    "dist": 0.57894737
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Cube Escape: Birthday": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 19722,
+    "name": "Bittersweet Birthday",
+    "dist": 0.70967746
+   },
+   {
+    "oc_id": 6150,
+    "name": "Happy Birthdays",
+    "dist": 0.7241379
+   },
+   {
+    "oc_id": 21330,
+    "name": "Brave Escape",
+    "dist": 0.6923077
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Cube Escape: Case 23": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 993,
+    "name": "Escape Goat 2",
+    "dist": 0.68
+   },
+   {
+    "oc_id": 18780,
+    "name": "TETRA's Escape 2",
+    "dist": 0.71428573
+   },
+   {
+    "oc_id": 21330,
+    "name": "Brave Escape",
+    "dist": 0.72
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Cube Escape: Harvey’s Box": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 9921,
+    "name": "Escape Game Fort Boyard",
+    "dist": 0.7692308
+   },
+   {
+    "oc_id": 21330,
+    "name": "Brave Escape",
+    "dist": 0.7241379
+   },
+   {
+    "oc_id": 19533,
+    "name": "Escape the Cradle",
+    "dist": 0.7647059
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Cube Escape: Paradox": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 299,
+    "name": "Escape Plan",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 17497,
+    "name": "Duck Paradox",
+    "dist": 0.68
+   },
+   {
+    "oc_id": 17753,
+    "name": "Doors: Paradox",
+    "dist": 0.6923077
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Cube Escape: Seasons": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 299,
+    "name": "Escape Plan",
+    "dist": 0.72
+   },
+   {
+    "oc_id": 12224,
+    "name": "Escape Simulator",
+    "dist": 0.7241379
+   },
+   {
+    "oc_id": 14624,
+    "name": "Escape String",
+    "dist": 0.6923077
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Cube Escape: The Cave": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 19533,
+    "name": "Escape the Cradle",
+    "dist": 0.53846157
+   },
+   {
+    "oc_id": 20962,
+    "name": "Escape the Backrooms",
+    "dist": 0.6333333
+   },
+   {
+    "oc_id": 21330,
+    "name": "Brave Escape",
+    "dist": 0.625
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Cube Escape: The Lake": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 19533,
+    "name": "Escape the Cradle",
+    "dist": 0.5555556
+   },
+   {
+    "oc_id": 20962,
+    "name": "Escape the Backrooms",
+    "dist": 0.6451613
+   },
+   {
+    "oc_id": 21874,
+    "name": "Escape the Baby Alarm",
+    "dist": 0.65625
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Cube Escape: The Mill": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 19533,
+    "name": "Escape the Cradle",
+    "dist": 0.5555556
+   },
+   {
+    "oc_id": 12974,
+    "name": "Forward: Escape the Fold",
+    "dist": 0.65625
+   },
+   {
+    "oc_id": 20962,
+    "name": "Escape the Backrooms",
+    "dist": 0.6451613
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Cube Escape: Theatre": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 19533,
+    "name": "Escape the Cradle",
+    "dist": 0.5925926
+   },
+   {
+    "oc_id": 20962,
+    "name": "Escape the Backrooms",
+    "dist": 0.67741936
+   },
+   {
+    "oc_id": 7482,
+    "name": "War Theatre",
+    "dist": 0.6666666
+   }
+  ],
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Cyberpunk 2077": {
+  "status": "ok",
+  "oc_id": 8525,
+  "name": "Cyberpunk 2077",
+  "year": 2020,
+  "score": 76,
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "DARQ": {
+  "status": "ok",
+  "oc_id": 8118,
+  "name": "Darq",
+  "year": 2019,
+  "score": 73,
+  "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "DREDGE": {
+  "status": "ok",
+  "oc_id": 14348,
+  "name": "Dredge",
+  "year": 2023,
+  "score": 82,
+  "checked": "2026-12-16T04:52:43+00:00"
  }
 }
