@@ -1112,5 +1112,389 @@
   "year": 2023,
   "score": 82,
   "checked": "2026-12-16T04:52:43+00:00"
+ },
+ "Dakar Desert Rally": {
+  "status": "ok",
+  "oc_id": 13780,
+  "name": "Dakar Desert Rally",
+  "year": 2022,
+  "score": 66,
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Dark Echo": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 21795,
+    "name": "Dead Echo",
+    "dist": 0.57142854
+   },
+   {
+    "oc_id": 15711,
+    "name": "Dark Envoy",
+    "dist": 0.6
+   },
+   {
+    "oc_id": 21150,
+    "name": "Dream Echo",
+    "dist": 0.6
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Darkwood": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 4738,
+    "name": "Darkwood",
+    "year": 2017,
+    "dist": 0,
+    "score": 77
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Datura": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 11385,
+    "name": "Papetura",
+    "dist": 0.7692308
+   },
+   {
+    "oc_id": 5480,
+    "name": "Dandara",
+    "dist": 0.75
+   },
+   {
+    "oc_id": 8118,
+    "name": "Darq",
+    "dist": 0.8
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Dead Format": {
+  "status": "ok",
+  "oc_id": 19878,
+  "name": "Dead Format",
+  "year": 2025,
+  "score": 68,
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Dead Island 2": {
+  "status": "ok",
+  "oc_id": 1551,
+  "name": "Dead Island 2",
+  "year": 2023,
+  "score": 75,
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Dead Island: Riptide": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 1551,
+    "name": "Dead Island 2",
+    "dist": 0.45454544
+   },
+   {
+    "oc_id": 2786,
+    "name": "Dead Island Retro Revenge",
+    "dist": 0.5806452
+   },
+   {
+    "oc_id": 16634,
+    "name": "Dead Island 2 - SoLA",
+    "dist": 0.5555556
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Death Coming": {
+  "status": "ok",
+  "oc_id": 5155,
+  "name": "Death Coming",
+  "year": 2017,
+  "score": 71,
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Delores: A Thimbleweed Park Mini-Adventure": {
+  "status": "ok",
+  "oc_id": 10239,
+  "name": "Delores: A Thimbleweed Park Mini-Adventure",
+  "year": 2020,
+  "score": null,
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Destiny 2": {
+  "status": "ok",
+  "oc_id": 4139,
+  "name": "Destiny 2",
+  "year": 2017,
+  "score": 84,
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Dino Crisis": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 8556,
+    "name": "Xeno Crisis",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 13178,
+    "name": "Soda Crisis",
+    "dist": 0.58823526
+   },
+   {
+    "oc_id": 6268,
+    "name": "Coffee Crisis",
+    "dist": 0.6111111
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Directive 8020": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 20658,
+    "name": "Pictective",
+    "dist": 0.7619048
+   },
+   {
+    "oc_id": 19950,
+    "name": "Direction Quad",
+    "dist": 0.6956522
+   },
+   {
+    "oc_id": 6511,
+    "name": "Detective Gallo",
+    "dist": 0.76
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Disney Dinosauri": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 9867,
+    "name": "Explosive Dinosaurs",
+    "dist": 0.7037037
+   },
+   {
+    "oc_id": 16521,
+    "name": "There's No Dinosaurs",
+    "dist": 0.71428573
+   },
+   {
+    "oc_id": 14798,
+    "name": "Disney Speedstorm",
+    "dist": 0.7307692
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Disney Paperino Operazione Papero": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 10290,
+    "name": "Prinny 2: Dawn of Operation Panties, Dood!",
+    "dist": 0.8181818
+   },
+   {
+    "oc_id": 5355,
+    "name": "Operation Apex",
+    "dist": 0.8055556
+   },
+   {
+    "oc_id": 15274,
+    "name": "Disney Illusion Island",
+    "dist": 0.8095238
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Disney Speedstorm": {
+  "status": "ok",
+  "oc_id": 14798,
+  "name": "Disney Speedstorm",
+  "year": 2023,
+  "score": 68,
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Disney/Pixar Monsters & Co. L’Isola dello Spavento": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 21535,
+    "name": "Disney/Pixar Toy Story 3 Complete Edition",
+    "dist": 0.78947365
+   },
+   {
+    "oc_id": 21534,
+    "name": "Disney/Pixar Toy Story: Retro Roundup!",
+    "dist": 0.8055556
+   },
+   {
+    "oc_id": 5104,
+    "name": "Rush: A Disney-Pixar Adventure",
+    "dist": 0.74603176
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Disney’s Aladdin": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 2730,
+    "name": "Disney Art Academy",
+    "dist": 0.7407408
+   },
+   {
+    "oc_id": 15274,
+    "name": "Disney Illusion Island",
+    "dist": 0.8125
+   },
+   {
+    "oc_id": 5127,
+    "name": "Disneyland Adventures",
+    "dist": 0.7741935
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Disney’s The Jungle Book": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 16728,
+    "name": "Die by the Blade",
+    "dist": 0.78787875
+   },
+   {
+    "oc_id": 20627,
+    "name": "Dave the Diver: In the Jungle",
+    "dist": 0.6285714
+   },
+   {
+    "oc_id": 19858,
+    "name": "Dunjungle",
+    "dist": 0.78571427
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Donkey Kong Country": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 16874,
+    "name": "Donkey Kong Country Returns HD",
+    "dist": 0.35483873
+   },
+   {
+    "oc_id": 750,
+    "name": "Donkey Kong Country: Tropical Freeze",
+    "dist": 0.44444442
+   },
+   {
+    "oc_id": 18340,
+    "name": "Donkey Kong Bananza",
+    "dist": 0.57142854
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Donkey Kong Country 2: Diddy’s Kong Quest": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 16874,
+    "name": "Donkey Kong Country Returns HD",
+    "dist": 0.5555556
+   },
+   {
+    "oc_id": 750,
+    "name": "Donkey Kong Country: Tropical Freeze",
+    "dist": 0.6
+   },
+   {
+    "oc_id": 18340,
+    "name": "Donkey Kong Bananza",
+    "dist": 0.71428573
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Doodle God": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 3303,
+    "name": "Doodle Kingdom",
+    "dist": 0.6315789
+   },
+   {
+    "oc_id": 10204,
+    "name": "Doodle Derby",
+    "dist": 0.5625
+   },
+   {
+    "oc_id": 10351,
+    "name": "Doodle God: Evolution",
+    "dist": 0.47619045
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Doors: Paradox": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 17753,
+    "name": "Doors: Paradox",
+    "year": 2024,
+    "dist": 0,
+    "score": null
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Dots": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 2297,
+    "name": "Doors",
+    "dist": 0.7777778
+   },
+   {
+    "oc_id": 3195,
+    "name": "DOGOS",
+    "dist": 0.7777778
+   },
+   {
+    "oc_id": 9753,
+    "name": "Dota 2",
+    "dist": 0.6666666
+   }
+  ],
+  "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Down in Bermuda": {
+  "status": "ok",
+  "oc_id": 10767,
+  "name": "Down in Bermuda",
+  "year": 2021,
+  "score": 64,
+  "checked": "2026-12-17T04:54:45+00:00"
  }
 }

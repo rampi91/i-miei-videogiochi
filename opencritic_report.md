@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (38)
+## Nessun risultato (52)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -156,8 +156,64 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Escape the Cradle (?), ID OpenCritic 19533, distanza 0.5925926
     - Escape the Backrooms (?), ID OpenCritic 20962, distanza 0.67741936
     - War Theatre (?), ID OpenCritic 7482, distanza 0.6666666
+- **Dark Echo** (anno 2015)
+    - Dead Echo (?), ID OpenCritic 21795, distanza 0.57142854
+    - Dark Envoy (?), ID OpenCritic 15711, distanza 0.6
+    - Dream Echo (?), ID OpenCritic 21150, distanza 0.6
+- **Datura** (anno 2012)
+    - Papetura (?), ID OpenCritic 11385, distanza 0.7692308
+    - Dandara (?), ID OpenCritic 5480, distanza 0.75
+    - Darq (?), ID OpenCritic 8118, distanza 0.8
+- **Dead Island: Riptide** (anno 2013)
+    - Dead Island 2 (?), ID OpenCritic 1551, distanza 0.45454544
+    - Dead Island Retro Revenge (?), ID OpenCritic 2786, distanza 0.5806452
+    - Dead Island 2 - SoLA (?), ID OpenCritic 16634, distanza 0.5555556
+- **Dino Crisis** (anno 1999)
+    - Xeno Crisis (?), ID OpenCritic 8556, distanza 0.5
+    - Soda Crisis (?), ID OpenCritic 13178, distanza 0.58823526
+    - Coffee Crisis (?), ID OpenCritic 6268, distanza 0.6111111
+- **Directive 8020** (anno 2026)
+    - Pictective (?), ID OpenCritic 20658, distanza 0.7619048
+    - Direction Quad (?), ID OpenCritic 19950, distanza 0.6956522
+    - Detective Gallo (?), ID OpenCritic 6511, distanza 0.76
+- **Disney Dinosauri** (anno 2000)
+    - Explosive Dinosaurs (?), ID OpenCritic 9867, distanza 0.7037037
+    - There's No Dinosaurs (?), ID OpenCritic 16521, distanza 0.71428573
+    - Disney Speedstorm (?), ID OpenCritic 14798, distanza 0.7307692
+- **Disney Paperino Operazione Papero** (anno 2000)
+    - Prinny 2: Dawn of Operation Panties, Dood! (?), ID OpenCritic 10290, distanza 0.8181818
+    - Operation Apex (?), ID OpenCritic 5355, distanza 0.8055556
+    - Disney Illusion Island (?), ID OpenCritic 15274, distanza 0.8095238
+- **Disney/Pixar Monsters & Co. L’Isola dello Spavento** (anno 2002)
+    - Disney/Pixar Toy Story 3 Complete Edition (?), ID OpenCritic 21535, distanza 0.78947365
+    - Disney/Pixar Toy Story: Retro Roundup! (?), ID OpenCritic 21534, distanza 0.8055556
+    - Rush: A Disney-Pixar Adventure (?), ID OpenCritic 5104, distanza 0.74603176
+- **Disney’s Aladdin** (anno 1993)
+    - Disney Art Academy (?), ID OpenCritic 2730, distanza 0.7407408
+    - Disney Illusion Island (?), ID OpenCritic 15274, distanza 0.8125
+    - Disneyland Adventures (?), ID OpenCritic 5127, distanza 0.7741935
+- **Disney’s The Jungle Book** (anno 1993)
+    - Die by the Blade (?), ID OpenCritic 16728, distanza 0.78787875
+    - Dave the Diver: In the Jungle (?), ID OpenCritic 20627, distanza 0.6285714
+    - Dunjungle (?), ID OpenCritic 19858, distanza 0.78571427
+- **Donkey Kong Country** (anno 1994)
+    - Donkey Kong Country Returns HD (?), ID OpenCritic 16874, distanza 0.35483873
+    - Donkey Kong Country: Tropical Freeze (?), ID OpenCritic 750, distanza 0.44444442
+    - Donkey Kong Bananza (?), ID OpenCritic 18340, distanza 0.57142854
+- **Donkey Kong Country 2: Diddy’s Kong Quest** (anno 1995)
+    - Donkey Kong Country Returns HD (?), ID OpenCritic 16874, distanza 0.5555556
+    - Donkey Kong Country: Tropical Freeze (?), ID OpenCritic 750, distanza 0.6
+    - Donkey Kong Bananza (?), ID OpenCritic 18340, distanza 0.71428573
+- **Doodle God** (anno 2010)
+    - Doodle Kingdom (?), ID OpenCritic 3303, distanza 0.6315789
+    - Doodle Derby (?), ID OpenCritic 10204, distanza 0.5625
+    - Doodle God: Evolution (?), ID OpenCritic 10351, distanza 0.47619045
+- **Dots** (anno 2013)
+    - Doors (?), ID OpenCritic 2297, distanza 0.7777778
+    - DOGOS (?), ID OpenCritic 3195, distanza 0.7777778
+    - Dota 2 (?), ID OpenCritic 9753, distanza 0.6666666
 
-## Da controllare (anno diverso o più risultati) (3)
+## Da controllare (anno diverso o più risultati) (5)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -168,5 +224,9 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Breathedge 2 (?), ID OpenCritic 21251, distanza 0.15384614
 - **Cave Story+** (anno 2004)
     - Cave Story+ (2011), ID OpenCritic 4442, distanza 0
+- **Darkwood** (anno 2014)
+    - Darkwood (2017), ID OpenCritic 4738, distanza 0
+- **Doors: Paradox** (anno 2022)
+    - Doors: Paradox (2024), ID OpenCritic 17753, distanza 0
 
-Riepilogo: voti trovati 30, abbinati senza voto 2, ancora da cercare 321. Richieste oggi: 33 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 37, abbinati senza voto 3, ancora da cercare 297. Richieste oggi: 34 (ricerche 24). Fermato: budget giornaliero esaurito.

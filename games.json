@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:52:35+00:00",
+ "updated": "2026-12-17T04:54:39+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -1456,11 +1456,11 @@
      "Embark Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9rk1.jpg",
-    "rating": 81.84366798178431,
-    "rating_count": 277,
+    "rating": 81.84096138644256,
+    "rating_count": 278,
     "critic_rating": 89.25,
     "critic_count": 4,
-    "total_rating": 85.54683399089215
+    "total_rating": 85.54548069322128
    },
    "rows": [
     {
@@ -3523,11 +3523,11 @@
      "Blue Mammoth Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6i3u.jpg",
-    "rating": 65.99821162268837,
-    "rating_count": 292,
+    "rating": 66.00214754322474,
+    "rating_count": 293,
     "critic_rating": 75.0,
     "critic_count": 1,
-    "total_rating": 70.49910581134418
+    "total_rating": 70.50107377161237
    },
    "rows": [
     {
@@ -6846,11 +6846,11 @@
      "CD Projekt RED"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaih8.jpg",
-    "rating": 83.50631132390326,
-    "rating_count": 1692,
+    "rating": 83.50616607753383,
+    "rating_count": 1693,
     "critic_rating": 75.23809523809524,
     "critic_count": 21,
-    "total_rating": 79.37220328099926
+    "total_rating": 79.37213065781454
    },
    "rows": [
     {
@@ -6959,8 +6959,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 66,
+   "opencritic_id": 13780
   },
   {
    "title": "Dark Echo",
@@ -7371,8 +7371,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 68,
+   "opencritic_id": 19878
   },
   {
    "title": "Dead Island 2",
@@ -7477,8 +7477,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 75,
+   "opencritic_id": 1551
   },
   {
    "title": "Dead Island: Riptide",
@@ -7667,8 +7667,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 71,
+   "opencritic_id": 5155
   },
   {
    "title": "Death Stranding",
@@ -7973,7 +7973,7 @@
     }
    ],
    "critica": null,
-   "opencritic_id": null
+   "opencritic_id": 10239
   },
   {
    "title": "Destiny",
@@ -8118,8 +8118,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 84,
+   "opencritic_id": 4139
   },
   {
    "title": "Dino Crisis",
@@ -8499,11 +8499,11 @@
      "Gameloft"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6dth.jpg",
-    "rating": 57.29573122268798,
-    "rating_count": 37,
+    "rating": 57.09530534832761,
+    "rating_count": 38,
     "critic_rating": 69.66666666666667,
     "critic_count": 3,
-    "total_rating": 63.48119894467732
+    "total_rating": 63.38098600749714
    },
    "rows": [
     {
@@ -8542,8 +8542,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 68,
+   "opencritic_id": 14798
   },
   {
    "title": "Disney’s Aladdin",
@@ -9087,8 +9087,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 64,
+   "opencritic_id": 10767
   },
   {
    "title": "Draw With Buddies",
@@ -13229,7 +13229,7 @@
       "Non installato"
      ],
      "Lista dei desideri": null,
-     "Completamento": "Da iniziare",
+     "Completamento": "Abbandonato",
      "Ricerca": null,
      "Edizione": [
       "Standard"
@@ -14416,11 +14416,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.54302530756317,
-    "rating_count": 6098,
+    "rating": 89.54286603555909,
+    "rating_count": 6099,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.84047817102297
+    "total_rating": 88.84039853502092
    },
    "rows": [
     {
@@ -14522,11 +14522,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 95.2263019453717,
-    "rating_count": 411,
+    "rating": 95.19146204438269,
+    "rating_count": 413,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 95.94648430601919
+    "total_rating": 95.92906435552467
    },
    "rows": [
     {
@@ -15944,11 +15944,11 @@
      "Avalanche Software"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaav6.jpg",
-    "rating": 78.54149000852044,
-    "rating_count": 715,
+    "rating": 78.71902609920787,
+    "rating_count": 716,
     "critic_rating": 84.88888888888889,
     "critic_count": 9,
-    "total_rating": 81.71518944870466
+    "total_rating": 81.80395749404838
    },
    "rows": [
     {
@@ -17364,11 +17364,11 @@
      "Subset Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gjp.jpg",
-    "rating": 82.45645810406614,
-    "rating_count": 272,
+    "rating": 82.4577184503545,
+    "rating_count": 273,
     "critic_rating": 90.0,
     "critic_count": 10,
-    "total_rating": 86.22822905203307
+    "total_rating": 86.22885922517725
    },
    "rows": [
     {
@@ -22514,11 +22514,11 @@
      "Ustwo Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaeoe.jpg",
-    "rating": 76.26456375693625,
-    "rating_count": 233,
+    "rating": 76.43428638561798,
+    "rating_count": 234,
     "critic_rating": 89.66666666666667,
     "critic_count": 3,
-    "total_rating": 82.96561521180146
+    "total_rating": 83.05047652614232
    },
    "rows": [
     {
@@ -22808,7 +22808,7 @@
       "PlayStation Store"
      ],
      "Durata": null,
-     "Proprietà": "Non in possesso",
+     "Proprietà": "In possesso",
      "Fine dello sconto": "2026-12-22",
      "Copertina": null,
      "Critica": null,
@@ -22821,10 +22821,12 @@
      "Piattaforma": [
       "PS4"
      ],
-     "Note": "Con Ilaria",
-     "Dispositivo": [],
-     "Lista dei desideri": "Da valutare",
-     "Completamento": "Da iniziare",
+     "Note": null,
+     "Dispositivo": [
+      "Installato su PS5"
+     ],
+     "Lista dei desideri": null,
+     "Completamento": "In corso",
      "Ricerca": null,
      "Edizione": [
       "Standard"
@@ -25700,11 +25702,11 @@
      "Singularity 6"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codulr.jpg",
-    "rating": 60.80182380356084,
-    "rating_count": 70,
+    "rating": 60.83467348536598,
+    "rating_count": 71,
     "critic_rating": 87.0,
     "critic_count": 2,
-    "total_rating": 73.90091190178042
+    "total_rating": 73.91733674268299
    },
    "rows": [
     {
@@ -26142,11 +26144,11 @@
      "Amanita Design"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co26cn.jpg",
-    "rating": 75.34319999077925,
-    "rating_count": 75,
+    "rating": 75.79358553749124,
+    "rating_count": 76,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 75.34319999077925
+    "total_rating": 75.79358553749124
    },
    "rows": [
     {
@@ -26720,7 +26722,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9aoh.jpg",
     "rating": 80.54930660321244,
-    "rating_count": 703,
+    "rating_count": 704,
     "critic_rating": 75.8125,
     "critic_count": 16,
     "total_rating": 78.18090330160622
@@ -27646,11 +27648,11 @@
      "Rockstar San Diego"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lcv.jpg",
-    "rating": 89.061422816033,
-    "rating_count": 2605,
+    "rating": 89.06150099168278,
+    "rating_count": 2606,
     "critic_rating": 91.8,
     "critic_count": 8,
-    "total_rating": 90.43071140801649
+    "total_rating": 90.43075049584138
    },
    "rows": [
     {
@@ -27717,7 +27719,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
     "rating": 93.3223115534444,
-    "rating_count": 3990,
+    "rating_count": 3991,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
     "total_rating": 93.69056754142808
@@ -28646,7 +28648,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctqp.jpg",
     "rating": 67.41365694725877,
-    "rating_count": 39,
+    "rating_count": 40,
     "critic_rating": null,
     "critic_count": null,
     "total_rating": 67.41365694725877
@@ -29501,7 +29503,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vcn.jpg",
     "rating": 77.51980910441293,
-    "rating_count": 702,
+    "rating_count": 703,
     "critic_rating": 80.0,
     "critic_count": 17,
     "total_rating": 78.75990455220646
@@ -30534,7 +30536,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wlz.jpg",
     "rating": 69.31341864010066,
-    "rating_count": 144,
+    "rating_count": 145,
     "critic_rating": 80.75,
     "critic_count": 12,
     "total_rating": 75.03170932005034
@@ -31187,11 +31189,11 @@
      "Unknown Worlds"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa938.jpg",
-    "rating": 83.00157908089653,
-    "rating_count": 626,
+    "rating": 83.00072312043883,
+    "rating_count": 627,
     "critic_rating": 83.9090909090909,
     "critic_count": 11,
-    "total_rating": 83.45533499499372
+    "total_rating": 83.45490701476487
    },
    "rows": [
     {
@@ -31257,11 +31259,11 @@
      "Unknown Worlds Entertainment"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co39ve.jpg",
-    "rating": 75.91261051085297,
-    "rating_count": 143,
+    "rating": 75.90700743791099,
+    "rating_count": 144,
     "critic_rating": 85.2,
     "critic_count": 5,
-    "total_rating": 80.55630525542648
+    "total_rating": 80.5535037189555
    },
    "rows": [
     {
@@ -34854,11 +34856,11 @@
      "Crystal Dynamics"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rbu.jpg",
-    "rating": 81.54444528681131,
-    "rating_count": 2412,
+    "rating": 81.53544001686456,
+    "rating_count": 2414,
     "critic_rating": 84.64285714285714,
     "critic_count": 14,
-    "total_rating": 83.09365121483422
+    "total_rating": 83.08914857986085
    },
    "rows": [
     {
@@ -34927,7 +34929,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3hfx.jpg",
     "rating": 80.51801826740318,
-    "rating_count": 490,
+    "rating_count": 491,
     "critic_rating": 84.6,
     "critic_count": 1,
     "total_rating": 82.55900913370158
