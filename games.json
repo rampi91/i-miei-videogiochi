@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:54:39+00:00",
+ "updated": "2026-12-18T04:55:32+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -966,11 +966,11 @@
      "Frictional Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5us3.jpg",
-    "rating": 72.98970966630989,
-    "rating_count": 85,
+    "rating": 72.9871723949716,
+    "rating_count": 86,
     "critic_rating": 84.5,
     "critic_count": 4,
-    "total_rating": 78.74485483315495
+    "total_rating": 78.7435861974858
    },
    "rows": [
     {
@@ -1554,11 +1554,11 @@
      "Team Asobi"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba3k.jpg",
-    "rating": 90.5058916113341,
-    "rating_count": 176,
+    "rating": 90.50637452187438,
+    "rating_count": 177,
     "critic_rating": 94.14285714285714,
     "critic_count": 7,
-    "total_rating": 92.32437437709562
+    "total_rating": 92.32461583236577
    },
    "rows": [
     {
@@ -2690,11 +2690,11 @@
      "2K Australia"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mli.jpg",
-    "rating": 86.70935863802353,
-    "rating_count": 3263,
+    "rating": 86.70892352409948,
+    "rating_count": 3264,
     "critic_rating": 92.625,
     "critic_count": 8,
-    "total_rating": 89.66717931901177
+    "total_rating": 89.66696176204974
    },
    "rows": [
     {
@@ -4002,11 +4002,11 @@
      "Out of the Blue Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ir4.jpg",
-    "rating": 71.56703337847793,
-    "rating_count": 132,
+    "rating": 71.56657543752394,
+    "rating_count": 133,
     "critic_rating": 72.5,
     "critic_count": 6,
-    "total_rating": 72.03351668923897
+    "total_rating": 72.03328771876197
    },
    "rows": [
     {
@@ -8002,11 +8002,11 @@
      "Bungie"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rco.jpg",
-    "rating": 72.3557886202978,
-    "rating_count": 491,
+    "rating": 72.35561585674026,
+    "rating_count": 492,
     "critic_rating": 78.29411764705883,
     "critic_count": 17,
-    "total_rating": 75.32495313367832
+    "total_rating": 75.32486675189955
    },
    "rows": [
     {
@@ -8073,11 +8073,11 @@
      "Bungie"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc89g.jpg",
-    "rating": 74.44454730381595,
-    "rating_count": 641,
+    "rating": 74.44441622888084,
+    "rating_count": 642,
     "critic_rating": 82.44,
     "critic_count": 25,
-    "total_rating": 78.44227365190798
+    "total_rating": 78.44220811444042
    },
    "rows": [
     {
@@ -8146,7 +8146,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co530k.jpg",
     "rating": 78.62773127819624,
-    "rating_count": 173,
+    "rating_count": 174,
     "critic_rating": 60.0,
     "critic_count": 1,
     "total_rating": 69.31386563909811
@@ -9212,8 +9212,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 68,
+   "opencritic_id": 2866
   },
   {
    "title": "Dreamcage Escape: Two Towers",
@@ -9921,8 +9921,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 73,
+   "opencritic_id": 4091
   },
   {
    "title": "ExeKiller",
@@ -10092,8 +10092,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 73,
+   "opencritic_id": 1700
   },
   {
    "title": "F-Zero",
@@ -11334,8 +11334,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 88,
+   "opencritic_id": 276
   },
   {
    "title": "FIFA 08",
@@ -13197,11 +13197,11 @@
      "Epic Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvcy.jpg",
-    "rating": 70.92179769698862,
-    "rating_count": 1034,
+    "rating": 70.92060789562711,
+    "rating_count": 1035,
     "critic_rating": 82.6,
     "critic_count": 5,
-    "total_rating": 76.7608988484943
+    "total_rating": 76.76030394781355
    },
    "rows": [
     {
@@ -14416,11 +14416,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.54286603555909,
-    "rating_count": 6099,
+    "rating": 89.54237786474476,
+    "rating_count": 6101,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.84039853502092
+    "total_rating": 88.84015444961376
    },
    "rows": [
     {
@@ -14522,11 +14522,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 95.19146204438269,
-    "rating_count": 413,
+    "rating": 95.1880431962981,
+    "rating_count": 420,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 95.92906435552467
+    "total_rating": 95.92735493148238
    },
    "rows": [
     {
@@ -16484,11 +16484,11 @@
      "Guerrilla Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2una.jpg",
-    "rating": 87.26667824878808,
-    "rating_count": 2500,
+    "rating": 87.26605495993185,
+    "rating_count": 2501,
     "critic_rating": 88.84615384615384,
     "critic_count": 26,
-    "total_rating": 88.05641604747096
+    "total_rating": 88.05610440304284
    },
    "rows": [
     {
@@ -20972,11 +20972,11 @@
      "Insomniac Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.jpg",
-    "rating": 87.08660530142494,
-    "rating_count": 2219,
+    "rating": 87.08569322439735,
+    "rating_count": 2220,
     "critic_rating": 89.6875,
     "critic_count": 16,
-    "total_rating": 88.38705265071246
+    "total_rating": 88.38659661219867
    },
    "rows": [
     {
@@ -23435,7 +23435,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8x5c.jpg",
     "rating": 82.86087033060211,
-    "rating_count": 68,
+    "rating_count": 69,
     "critic_rating": 92.5,
     "critic_count": 2,
     "total_rating": 87.68043516530105
@@ -23881,7 +23881,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7w0e.jpg",
     "rating": 73.90196397874762,
-    "rating_count": 79,
+    "rating_count": 80,
     "critic_rating": 78.0,
     "critic_count": 3,
     "total_rating": 75.95098198937382
@@ -27648,11 +27648,11 @@
      "Rockstar San Diego"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lcv.jpg",
-    "rating": 89.06150099168278,
-    "rating_count": 2606,
+    "rating": 89.06165377547683,
+    "rating_count": 2609,
     "critic_rating": 91.8,
     "critic_count": 8,
-    "total_rating": 90.43075049584138
+    "total_rating": 90.43082688773842
    },
    "rows": [
     {
@@ -27718,11 +27718,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.3223115534444,
-    "rating_count": 3991,
+    "rating": 93.32262874394445,
+    "rating_count": 3992,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.69056754142808
+    "total_rating": 93.69072613667811
    },
    "rows": [
     {
@@ -32910,11 +32910,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
-    "rating": 92.75212641886306,
-    "rating_count": 3669,
+    "rating": 92.72472074466953,
+    "rating_count": 3671,
     "critic_rating": 91.53846153846153,
     "critic_count": 13,
-    "total_rating": 92.1452939786623
+    "total_rating": 92.13159114156554
    },
    "rows": [
     {
@@ -33150,11 +33150,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ziw.jpg",
-    "rating": 90.3911788731601,
-    "rating_count": 1857,
+    "rating": 90.39117222739449,
+    "rating_count": 1860,
     "critic_rating": 95.18181818181819,
     "critic_count": 11,
-    "total_rating": 92.78649852748914
+    "total_rating": 92.78649520460634
    },
    "rows": [
     {

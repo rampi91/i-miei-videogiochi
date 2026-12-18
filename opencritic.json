@@ -1496,5 +1496,449 @@
   "year": 2021,
   "score": 64,
   "checked": "2026-12-17T04:54:45+00:00"
+ },
+ "Draw With Buddies": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 8435,
+    "name": "OUTBUDDIES",
+    "dist": 0.73913044
+   },
+   {
+    "oc_id": 15706,
+    "name": "Garden Buddies",
+    "dist": 0.68
+   },
+   {
+    "oc_id": 12780,
+    "name": "Birds With Guns",
+    "dist": 0.78571427
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "Drawful 2": {
+  "status": "ok",
+  "oc_id": 2866,
+  "name": "Drawful 2",
+  "year": 2016,
+  "score": 68,
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "Dreamcage Escape: Two Towers": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 10004,
+    "name": "Dreamscaper",
+    "dist": 0.7419355
+   },
+   {
+    "oc_id": 13420,
+    "name": "Ape Escape",
+    "dist": 0.7586207
+   },
+   {
+    "oc_id": 12619,
+    "name": "Aery - Dreamscape",
+    "dist": 0.7352941
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "Dumb Ways to Die 2: The Games": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 1575,
+    "name": "Back to the Future: The Game",
+    "dist": 0.75
+   },
+   {
+    "oc_id": 21355,
+    "name": "Dumb Ways to Build",
+    "dist": 0.6060606
+   },
+   {
+    "oc_id": 17673,
+    "name": "Dumb Ways: Free For All",
+    "dist": 0.74358976
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "EA SPORTS FC Mobile": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 17121,
+    "name": "EA Sports FC 25",
+    "dist": 0.43478262
+   },
+   {
+    "oc_id": 15502,
+    "name": "EA Sports FC 24",
+    "dist": 0.43478262
+   },
+   {
+    "oc_id": 18960,
+    "name": "EA Sports FC 26",
+    "dist": 0.43478262
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "End of Abyss": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 21450,
+    "name": "End of Abyss",
+    "year": null,
+    "dist": 0,
+    "score": 72
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "Escape Funky Island": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 377,
+    "name": "Escape Dead Island",
+    "dist": 0.44
+   },
+   {
+    "oc_id": 299,
+    "name": "Escape Plan",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 2144,
+    "name": "Pony Island",
+    "dist": 0.72
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "Escape Logan Estate": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 299,
+    "name": "Escape Plan",
+    "dist": 0.6363636
+   },
+   {
+    "oc_id": 993,
+    "name": "Escape Goat 2",
+    "dist": 0.72
+   },
+   {
+    "oc_id": 20975,
+    "name": "Dead Estate",
+    "dist": 0.6956522
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "Escape Machine City": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 15519,
+    "name": "Escape from Terror City",
+    "dist": 0.625
+   },
+   {
+    "oc_id": 6457,
+    "name": "Meme Machine",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 20371,
+    "name": "Machine Child",
+    "dist": 0.625
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "Everything": {
+  "status": "ok",
+  "oc_id": 4091,
+  "name": "Everything",
+  "year": 2017,
+  "score": 73,
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "Extreme Exorcism": {
+  "status": "ok",
+  "oc_id": 1700,
+  "name": "Extreme Exorcism",
+  "year": 2015,
+  "score": 73,
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "F-Zero": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 12882,
+    "name": "F-Zero X",
+    "dist": 0.22222221
+   },
+   {
+    "oc_id": 15499,
+    "name": "F-Zero 99",
+    "dist": 0.3
+   },
+   {
+    "oc_id": 10183,
+    "name": "Golf Zero",
+    "dist": 0.5833334
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "FEZ": {
+  "status": "ok",
+  "oc_id": 276,
+  "name": "Fez",
+  "year": 2012,
+  "score": 88,
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "FIFA 08": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 7399,
+    "name": "FIFA 20",
+    "dist": 0.5454545
+   },
+   {
+    "oc_id": 4501,
+    "name": "FIFA 18",
+    "dist": 0.5454545
+   },
+   {
+    "oc_id": 318,
+    "name": "FIFA 14",
+    "dist": 0.5454545
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "FIFA 09": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 7399,
+    "name": "FIFA 20",
+    "dist": 0.5454545
+   },
+   {
+    "oc_id": 6214,
+    "name": "FIFA 19",
+    "dist": 0.5454545
+   },
+   {
+    "oc_id": 318,
+    "name": "FIFA 14",
+    "dist": 0.5454545
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "FIFA 10": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 318,
+    "name": "FIFA 14",
+    "dist": 0.39999998
+   },
+   {
+    "oc_id": 2836,
+    "name": "FIFA 17",
+    "dist": 0.39999998
+   },
+   {
+    "oc_id": 6214,
+    "name": "FIFA 19",
+    "dist": 0.39999998
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "FIFA 13": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 1522,
+    "name": "FIFA 16",
+    "dist": 0.39999998
+   },
+   {
+    "oc_id": 6214,
+    "name": "FIFA 19",
+    "dist": 0.39999998
+   },
+   {
+    "oc_id": 318,
+    "name": "FIFA 14",
+    "dist": 0.39999998
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "FIFA 2000": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 7399,
+    "name": "FIFA 20",
+    "dist": 0.36363637
+   },
+   {
+    "oc_id": 11684,
+    "name": "FIFA 22",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 9817,
+    "name": "FIFA 21",
+    "dist": 0.5
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "FIFA 2001": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 7399,
+    "name": "FIFA 20",
+    "dist": 0.36363637
+   },
+   {
+    "oc_id": 9817,
+    "name": "FIFA 21",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 13725,
+    "name": "FIFA 23",
+    "dist": 0.5
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "FIFA 98": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 6214,
+    "name": "FIFA 19",
+    "dist": 0.5454545
+   },
+   {
+    "oc_id": 4501,
+    "name": "FIFA 18",
+    "dist": 0.5454545
+   },
+   {
+    "oc_id": 7399,
+    "name": "FIFA 20",
+    "dist": 0.5454545
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "FIFA 99": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 6214,
+    "name": "FIFA 19",
+    "dist": 0.5454545
+   },
+   {
+    "oc_id": 11684,
+    "name": "FIFA 22",
+    "dist": 0.5454545
+   },
+   {
+    "oc_id": 7399,
+    "name": "FIFA 20",
+    "dist": 0.5454545
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "FIFA: Road to World Cup 98": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 10401,
+    "name": "Smoots World Cup Tennis",
+    "dist": 0.7179487
+   },
+   {
+    "oc_id": 1878,
+    "name": "Rugby World Cup 2015",
+    "dist": 0.6944444
+   },
+   {
+    "oc_id": 6472,
+    "name": "Curling World Cup",
+    "dist": 0.6875
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "Fallout 2: A Post Nuclear Role Playing Game": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 16019,
+    "name": "Colony Ship: A Post-Earth Role Playing Game",
+    "dist": 0.5762712
+   },
+   {
+    "oc_id": 19012,
+    "name": "Polity - Online Role Playing",
+    "dist": 0.7407408
+   },
+   {
+    "oc_id": 3178,
+    "name": "Fallout 4: Nuka World",
+    "dist": 0.8113208
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
+ },
+ "Fallout 3": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 1508,
+    "name": "Fallout 4",
+    "dist": 0.3333333
+   },
+   {
+    "oc_id": 6227,
+    "name": "Fallout 76",
+    "dist": 0.38461536
+   },
+   {
+    "oc_id": 4923,
+    "name": "Fallout 4 VR",
+    "dist": 0.46666664
+   }
+  ],
+  "checked": "2026-12-18T04:55:38+00:00"
  }
 }

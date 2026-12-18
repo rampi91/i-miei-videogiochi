@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (52)
+## Nessun risultato (71)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -212,8 +212,84 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Doors (?), ID OpenCritic 2297, distanza 0.7777778
     - DOGOS (?), ID OpenCritic 3195, distanza 0.7777778
     - Dota 2 (?), ID OpenCritic 9753, distanza 0.6666666
+- **Draw With Buddies** (anno 2021)
+    - OUTBUDDIES (?), ID OpenCritic 8435, distanza 0.73913044
+    - Garden Buddies (?), ID OpenCritic 15706, distanza 0.68
+    - Birds With Guns (?), ID OpenCritic 12780, distanza 0.78571427
+- **Dreamcage Escape: Two Towers** (anno 2017)
+    - Dreamscaper (?), ID OpenCritic 10004, distanza 0.7419355
+    - Ape Escape (?), ID OpenCritic 13420, distanza 0.7586207
+    - Aery - Dreamscape (?), ID OpenCritic 12619, distanza 0.7352941
+- **Dumb Ways to Die 2: The Games** (anno 2014)
+    - Back to the Future: The Game (?), ID OpenCritic 1575, distanza 0.75
+    - Dumb Ways to Build (?), ID OpenCritic 21355, distanza 0.6060606
+    - Dumb Ways: Free For All (?), ID OpenCritic 17673, distanza 0.74358976
+- **EA SPORTS FC Mobile** (anno 2016)
+    - EA Sports FC 25 (?), ID OpenCritic 17121, distanza 0.43478262
+    - EA Sports FC 24 (?), ID OpenCritic 15502, distanza 0.43478262
+    - EA Sports FC 26 (?), ID OpenCritic 18960, distanza 0.43478262
+- **Escape Funky Island** (anno 2019)
+    - Escape Dead Island (?), ID OpenCritic 377, distanza 0.44
+    - Escape Plan (?), ID OpenCritic 299, distanza 0.6666666
+    - Pony Island (?), ID OpenCritic 2144, distanza 0.72
+- **Escape Logan Estate** (anno 2021)
+    - Escape Plan (?), ID OpenCritic 299, distanza 0.6363636
+    - Escape Goat 2 (?), ID OpenCritic 993, distanza 0.72
+    - Dead Estate (?), ID OpenCritic 20975, distanza 0.6956522
+- **Escape Machine City** (anno 2017)
+    - Escape from Terror City (?), ID OpenCritic 15519, distanza 0.625
+    - Meme Machine (?), ID OpenCritic 6457, distanza 0.6666666
+    - Machine Child (?), ID OpenCritic 20371, distanza 0.625
+- **F-Zero** (anno 1990)
+    - F-Zero X (?), ID OpenCritic 12882, distanza 0.22222221
+    - F-Zero 99 (?), ID OpenCritic 15499, distanza 0.3
+    - Golf Zero (?), ID OpenCritic 10183, distanza 0.5833334
+- **FIFA 08** (anno 2007)
+    - FIFA 20 (?), ID OpenCritic 7399, distanza 0.5454545
+    - FIFA 18 (?), ID OpenCritic 4501, distanza 0.5454545
+    - FIFA 14 (?), ID OpenCritic 318, distanza 0.5454545
+- **FIFA 09** (anno 2008)
+    - FIFA 20 (?), ID OpenCritic 7399, distanza 0.5454545
+    - FIFA 19 (?), ID OpenCritic 6214, distanza 0.5454545
+    - FIFA 14 (?), ID OpenCritic 318, distanza 0.5454545
+- **FIFA 10** (anno 2009)
+    - FIFA 14 (?), ID OpenCritic 318, distanza 0.39999998
+    - FIFA 17 (?), ID OpenCritic 2836, distanza 0.39999998
+    - FIFA 19 (?), ID OpenCritic 6214, distanza 0.39999998
+- **FIFA 13** (anno 2012)
+    - FIFA 16 (?), ID OpenCritic 1522, distanza 0.39999998
+    - FIFA 19 (?), ID OpenCritic 6214, distanza 0.39999998
+    - FIFA 14 (?), ID OpenCritic 318, distanza 0.39999998
+- **FIFA 2000** (anno 1999)
+    - FIFA 20 (?), ID OpenCritic 7399, distanza 0.36363637
+    - FIFA 22 (?), ID OpenCritic 11684, distanza 0.5
+    - FIFA 21 (?), ID OpenCritic 9817, distanza 0.5
+- **FIFA 2001** (anno 2000)
+    - FIFA 20 (?), ID OpenCritic 7399, distanza 0.36363637
+    - FIFA 21 (?), ID OpenCritic 9817, distanza 0.5
+    - FIFA 23 (?), ID OpenCritic 13725, distanza 0.5
+- **FIFA 98** (anno 1997)
+    - FIFA 19 (?), ID OpenCritic 6214, distanza 0.5454545
+    - FIFA 18 (?), ID OpenCritic 4501, distanza 0.5454545
+    - FIFA 20 (?), ID OpenCritic 7399, distanza 0.5454545
+- **FIFA 99** (anno 1998)
+    - FIFA 19 (?), ID OpenCritic 6214, distanza 0.5454545
+    - FIFA 22 (?), ID OpenCritic 11684, distanza 0.5454545
+    - FIFA 20 (?), ID OpenCritic 7399, distanza 0.5454545
+- **FIFA: Road to World Cup 98** (anno 1997)
+    - Smoots World Cup Tennis (?), ID OpenCritic 10401, distanza 0.7179487
+    - Rugby World Cup 2015 (?), ID OpenCritic 1878, distanza 0.6944444
+    - Curling World Cup (?), ID OpenCritic 6472, distanza 0.6875
+- **Fallout 2: A Post Nuclear Role Playing Game** (anno 1998)
+    - Colony Ship: A Post-Earth Role Playing Game (?), ID OpenCritic 16019, distanza 0.5762712
+    - Polity - Online Role Playing (?), ID OpenCritic 19012, distanza 0.7407408
+    - Fallout 4: Nuka World (?), ID OpenCritic 3178, distanza 0.8113208
+- **Fallout 3** (anno 2008)
+    - Fallout 4 (?), ID OpenCritic 1508, distanza 0.3333333
+    - Fallout 76 (?), ID OpenCritic 6227, distanza 0.38461536
+    - Fallout 4 VR (?), ID OpenCritic 4923, distanza 0.46666664
 
-## Da controllare (anno diverso o più risultati) (5)
+## Da controllare (anno diverso o più risultati) (6)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -228,5 +304,7 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Darkwood (2017), ID OpenCritic 4738, distanza 0
 - **Doors: Paradox** (anno 2022)
     - Doors: Paradox (2024), ID OpenCritic 17753, distanza 0
+- **End of Abyss** (anno 2026)
+    - End of Abyss (?), ID OpenCritic 21450, distanza 0
 
-Riepilogo: voti trovati 37, abbinati senza voto 3, ancora da cercare 297. Richieste oggi: 34 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 41, abbinati senza voto 3, ancora da cercare 273. Richieste oggi: 29 (ricerche 24). Fermato: budget giornaliero esaurito.
