@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:55:32+00:00",
+ "updated": "2026-12-19T10:00:50+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -4271,11 +4271,11 @@
      "Konami"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba2o.jpg",
-    "rating": 78.81535195880899,
-    "rating_count": 350,
+    "rating": 78.81433474844837,
+    "rating_count": 351,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 78.81535195880899
+    "total_rating": 78.81433474844837
    },
    "rows": [
     {
@@ -5694,11 +5694,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co555l.jpg",
-    "rating": 80.4119760433947,
-    "rating_count": 722,
+    "rating": 80.3890700894238,
+    "rating_count": 723,
     "critic_rating": 75.0,
     "critic_count": 1,
-    "total_rating": 77.70598802169735
+    "total_rating": 77.6945350447119
    },
    "rows": [
     {
@@ -11261,8 +11261,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 61,
+   "opencritic_id": 1851
   },
   {
    "title": "FEZ",
@@ -12009,8 +12009,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 80,
+   "opencritic_id": 8876
   },
   {
    "title": "Final Fantasy II",
@@ -12239,11 +12239,11 @@
      "Square Enix Creative Business Unit I"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9k6.jpg",
-    "rating": 89.69857000640062,
-    "rating_count": 158,
+    "rating": 89.71035509214008,
+    "rating_count": 159,
     "critic_rating": 88.66666666666667,
     "critic_count": 12,
-    "total_rating": 89.18261833653364
+    "total_rating": 89.18851087940337
    },
    "rows": [
     {
@@ -12752,8 +12752,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 80,
+   "opencritic_id": 2129
   },
   {
    "title": "First Class Trouble",
@@ -12824,7 +12824,7 @@
     }
    ],
    "critica": null,
-   "opencritic_id": null
+   "opencritic_id": 12310
   },
   {
    "title": "Five Nights at Freddy’s: Into the Pit",
@@ -13028,8 +13028,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 75,
+   "opencritic_id": 5927
   },
   {
    "title": "forma.8",
@@ -14416,11 +14416,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.54237786474476,
-    "rating_count": 6101,
+    "rating": 89.54238177508688,
+    "rating_count": 6102,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.84015444961376
+    "total_rating": 88.84015640478482
    },
    "rows": [
     {
@@ -14522,11 +14522,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 95.1880431962981,
-    "rating_count": 420,
+    "rating": 95.18471336575715,
+    "rating_count": 422,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 95.92735493148238
+    "total_rating": 95.92569001621192
    },
    "rows": [
     {
@@ -15944,11 +15944,11 @@
      "Avalanche Software"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaav6.jpg",
-    "rating": 78.71902609920787,
-    "rating_count": 716,
+    "rating": 78.72059822759758,
+    "rating_count": 717,
     "critic_rating": 84.88888888888889,
     "critic_count": 9,
-    "total_rating": 81.80395749404838
+    "total_rating": 81.80474355824323
    },
    "rows": [
     {
@@ -16484,11 +16484,11 @@
      "Guerrilla Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2una.jpg",
-    "rating": 87.26605495993185,
-    "rating_count": 2501,
+    "rating": 87.2659641482164,
+    "rating_count": 2502,
     "critic_rating": 88.84615384615384,
     "critic_count": 26,
-    "total_rating": 88.05610440304284
+    "total_rating": 88.05605899718512
    },
    "rows": [
     {
@@ -17638,11 +17638,11 @@
      "Hazelight Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
-    "rating": 88.3113740153384,
-    "rating_count": 1202,
+    "rating": 88.24820572116414,
+    "rating_count": 1203,
     "critic_rating": 90.26666666666667,
     "critic_count": 15,
-    "total_rating": 89.28902034100253
+    "total_rating": 89.2574361939154
    },
    "rows": [
     {
@@ -18023,11 +18023,11 @@
      "Frontier Developments"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabod.jpg",
-    "rating": 70.9326930050403,
-    "rating_count": 53,
+    "rating": 70.9410459408417,
+    "rating_count": 54,
     "critic_rating": 72.4,
     "critic_count": 5,
-    "total_rating": 71.66634650252016
+    "total_rating": 71.67052297042085
    },
    "rows": [
     {
@@ -28953,7 +28953,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4522.jpg",
     "rating": 77.86191800678927,
-    "rating_count": 94,
+    "rating_count": 95,
     "critic_rating": 85.3,
     "critic_count": 10,
     "total_rating": 81.58095900339464
@@ -34177,7 +34177,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3hih.jpg",
     "rating": 82.0640443043436,
-    "rating_count": 530,
+    "rating_count": 529,
     "critic_rating": 88.33333333333333,
     "critic_count": 12,
     "total_rating": 85.19868881883846

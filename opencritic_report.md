@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (71)
+## Nessun risultato (87)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -288,8 +288,72 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Fallout 4 (?), ID OpenCritic 1508, distanza 0.3333333
     - Fallout 76 (?), ID OpenCritic 6227, distanza 0.38461536
     - Fallout 4 VR (?), ID OpenCritic 4923, distanza 0.46666664
+- **Fallout Tactics: Brotherhood of Steel** (anno 2001)
+    - Max: The Curse of Brotherhood (?), ID OpenCritic 1450, distanza 0.6734694
+    - Brotherhood United (?), ID OpenCritic 9399, distanza 0.72727275
+    - Shadow Tactics: Blades of the Shogun (?), ID OpenCritic 3310, distanza 0.75
+- **Fallout: A Post Nuclear Role Playing Game** (anno 1997)
+    - Colony Ship: A Post-Earth Role Playing Game (?), ID OpenCritic 16019, distanza 0.5614035
+    - Polity - Online Role Playing (?), ID OpenCritic 19012, distanza 0.7307692
+    - Fallout 4: Nuka World (?), ID OpenCritic 3178, distanza 0.8039216
+- **Far Cry 2** (anno 2002)
+    - Far Cry 5 (?), ID OpenCritic 4384, distanza 0.3333333
+    - Far Cry 6 (?), ID OpenCritic 9783, distanza 0.3333333
+    - Far Cry 4 (?), ID OpenCritic 159, distanza 0.3333333
+- **Far Cry 3** (anno 2012)
+    - Far Cry 5 (?), ID OpenCritic 4384, distanza 0.3333333
+    - Far Cry 4 (?), ID OpenCritic 159, distanza 0.3333333
+    - Far Cry 6 (?), ID OpenCritic 9783, distanza 0.3333333
+- **Far Cry 3 Blood Dragon** (anno 2013)
+    - Far Cry 3: Blood Dragon Classic Edition (?), ID OpenCritic 21386, distanza 0.3783784
+    - Trials of the Blood Dragon (?), ID OpenCritic 2857, distanza 0.6388889
+    - Far Cry 3 Classic Edition (?), ID OpenCritic 6166, distanza 0.7027027
+- **Far Cry Classic** (anno 2004)
+    - Far Cry 3 Classic Edition (?), ID OpenCritic 6166, distanza 0.39999998
+    - Far Cry 4 (?), ID OpenCritic 159, distanza 0.5294118
+    - Far Cry 5 (?), ID OpenCritic 4384, distanza 0.5294118
+- **Faraway 2** (anno 2022)
+    - Faraway (?), ID OpenCritic 21587, distanza 0.19999999
+    - Tearaway (?), ID OpenCritic 2432, distanza 0.64285713
+    - Far Away From Home (?), ID OpenCritic 13566, distanza 0.72727275
+- **Faraway 3** (anno 2018)
+    - Faraway (?), ID OpenCritic 21587, distanza 0.19999999
+    - Tearaway (?), ID OpenCritic 2432, distanza 0.64285713
+    - Far Away From Home (?), ID OpenCritic 13566, distanza 0.72727275
+- **Faraway 4** (anno 2018)
+    - Faraway (?), ID OpenCritic 21587, distanza 0.19999999
+    - Tearaway (?), ID OpenCritic 2432, distanza 0.64285713
+    - Far Cry 4 (?), ID OpenCritic 159, distanza 0.6666666
+- **Faraway 6: Galactic Escape** (anno 2019)
+    - Galactic Delivery (?), ID OpenCritic 6622, distanza 0.7428571
+    - Galactic Vault (?), ID OpenCritic 20273, distanza 0.71875
+    - Galactic Glitch (?), ID OpenCritic 18692, distanza 0.71875
+- **Faraway: Puzzle Escape** (anno 2017)
+    - The Pillar: Puzzle Escape (?), ID OpenCritic 10772, distanza 0.5625
+    - Ape Escape (?), ID OpenCritic 13420, distanza 0.7083334
+    - One Escape (?), ID OpenCritic 11300, distanza 0.7307692
+- **Faraway: Tropic Escape** (anno 2019)
+    - Ape Escape (?), ID OpenCritic 13420, distanza 0.7083334
+    - Tetra's Escape (?), ID OpenCritic 6477, distanza 0.7241379
+    - One Escape (?), ID OpenCritic 11300, distanza 0.7307692
+- **Flat Pack** (anno 2017)
+    - Tilt Pack (?), ID OpenCritic 9086, distanza 0.6666666
+    - Flashback (?), ID OpenCritic 6233, distanza 0.6666666
+    - Parasite Pack (?), ID OpenCritic 14652, distanza 0.7058823
+- **Fortnite** (anno 2017)
+    - LEGO Fortnite (?), ID OpenCritic 15984, distanza 0.35714287
+    - Fortified (?), ID OpenCritic 2204, distanza 0.73333335
+    - Fortnite Festival (?), ID OpenCritic 15992, distanza 0.4705882
+- **From Dust** (anno 2011)
+    - Frost (?), ID OpenCritic 6390, distanza 0.6666666
+    - Phantom Dust (?), ID OpenCritic 4397, distanza 0.64705884
+    - From Space (?), ID OpenCritic 14024, distanza 0.6875
+- **Full of Stars** (anno 2017)
+    - A Sky Full of Stars (?), ID OpenCritic 5309, distanza 0.2631579
+    - Sea of Stars (?), ID OpenCritic 15003, distanza 0.4705882
+    - Ella Stars (?), ID OpenCritic 20061, distanza 0.68421054
 
-## Da controllare (anno diverso o più risultati) (6)
+## Da controllare (anno diverso o più risultati) (9)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -306,5 +370,15 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Doors: Paradox (2024), ID OpenCritic 17753, distanza 0
 - **End of Abyss** (anno 2026)
     - End of Abyss (?), ID OpenCritic 21450, distanza 0
+- **Final Fantasy II** (anno 1988)
+    - Final Fantasy III (2014), ID OpenCritic 529, distanza 0.058823526
+    - Final Fantasy VII (2013), ID OpenCritic 1566, distanza 0.2631579
+    - Final Fantasy XIII (2014), ID OpenCritic 11967, distanza 0.3
+- **Final Fantasy III** (anno 1990)
+    - Final Fantasy III (2014), ID OpenCritic 529, distanza 0
+    - Final Fantasy XIII (2014), ID OpenCritic 11967, distanza 0.25
+    - Final Fantasy VII (2013), ID OpenCritic 1566, distanza 0.3
+- **Five Nights at Freddy’s: Into the Pit** (anno 2024)
+    - Five Nights at Freddy's: Into the Pit (2019), ID OpenCritic 17144, distanza 0.13157892
 
-Riepilogo: voti trovati 41, abbinati senza voto 3, ancora da cercare 273. Richieste oggi: 29 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 45, abbinati senza voto 4, ancora da cercare 249. Richieste oggi: 36 (ricerche 24). Fermato: budget giornaliero esaurito.
